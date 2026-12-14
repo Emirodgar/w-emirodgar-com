@@ -87,6 +87,16 @@
   "hasCredential": [
     {
       "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "Technical SEO and AI Search Essentials with Semrush",
+      "url": "https://static.semrush.com/academy/certificates/02f87e9418/emilio-rodriguez-garcia_25.pdf",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Semrush"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
       "credentialCategory": "degree",
       "name": "Ingeniería Informática Superior"
     },

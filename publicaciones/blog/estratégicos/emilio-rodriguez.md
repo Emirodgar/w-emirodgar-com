@@ -187,6 +187,7 @@ La tecnología siempre ha sido un pilar fundamental en mis estrategias SEO. Dura
 ## Certificaciones {#certificaciones}
 A lo largo de los años he apostado por seguir formándome y aprendiendo. Estas son algunas de las certificaciones y formaciones que he cursado.
 
+- `2026` - Technical SEO and AI Search Essentials with Semrush / Semrush Academy ([ver credencial](https://static.semrush.com/academy/certificates/02f87e9418/emilio-rodriguez-garcia_25.pdf))
 - `2025` - Digital Growth Hacking / The Valley ([ver credencial](https://lms.thevalley.es/certificaciones/hash-e9f4dc1504d620bb0938c3901eb0d04c))
 - `2025` - Programa de IA Generativa para Marketing Digital ([ver credencial](https://eu.badgr.com/public/assertions/unwgh3pBS_6VzFPPOgHthw))
 - `2023` - Certificación SCRUM Manager ([ver credencial](https://www.scrummanager.com/website/c/profile/member.php?id=42726))
