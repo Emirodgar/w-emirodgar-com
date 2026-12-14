@@ -6,7 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 24/01/2022
-date_modified: 25/11/2026
+date_modified: 14/12/2026
 folder: estrategicos
 layout: emirodgar_post
 permalink: emilio-rodriguez
@@ -40,6 +40,7 @@ Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Sm
 
 - Experto invitado en el [Estudio Sector SEO 2026](https://estudio.soycarlosgonzalez.com/#/experts/emilio-rodriguez-garcia) y en [SEO Office Hours en Español](https://www.youtube.com/live/2zjdeoHraok) (noviembre 2025).
 - Experto invitado en el foro "El impacto de la IA en las empresas y las administraciones" de Tribuna Grupo (Ávila, 23 de noviembre de 2026), junto a consejeros de la Junta de Castilla y León y de la Comunidad de Madrid ([crónica en Tribuna Valladolid](https://www.tribunavalladolid.com/noticias/467758/tribuna-grupo-plantea-en-avila-los-desafios-y-retos-de-la-inteligencia-artificial)).
+- Ponente invitado como especialista en SEO y GEO para el sector turístico en los webinars de la [Universidad Rey Juan Carlos](https://cursoderevenuemanagement.es/evento/inteligencia-artificial-y-futuro-de-la-comercializacion-turistica-webinars-de-la-universidad-rey-juan-carlos/) sobre inteligencia artificial y futuro de la comercialización turística (mesa "GEO y visibilidad de la oferta turística", 14 de diciembre de 2026).
 - Autor de artículos de opinión sobre tecnología e IA en [Tribuna Salamanca](https://www.tribunasalamanca.com/blogs/conectados/posts/407199/la-ia-anestesia-la-mente) y [Tribuna Valladolid](https://www.tribunavalladolid.com/blogs/conectados/posts/403472/la-guerra-moderna-no-destruye-desconecta).
 - Ponente en mesas redondas de [CyLesMarketing 2024](https://emirodgar.es/congreso-cylesmarketing-2024-salamanca) y Tribuna Eventos 2026, y en formaciones para SEGITTUR y la Universidad Europea.
 - Entrevistado en [Onda Cero Valladolid](https://www.ondacero.es/emisoras/castilla-y-leon/valladolid/audios-podcast/castilla-leon-onda/castilla-leon-onda-2311202_202611236b044894f6da642efef8d2c0.html) (programa "Castilla y León en la Onda") y entrevistado por el [Club de Marketing de Castilla y León](https://open.spotify.com/episode/0RtgsLDmNWbfqufM7XvW9C) e [Indexando Marketing](https://www.indexandomarketing.com/experto-seo-emilio-rodriguez/).
@@ -50,6 +51,7 @@ Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Sm
 
 ## En medios {#en-medios}
 
+- `Noviembre 2026` - Tribuna Valladolid / [El talento tendrá que esperar](https://www.tribunavalladolid.com/noticias/468469/el-talento-tendra-que-esperar)
 - `Noviembre 2026` - Onda Cero Valladolid / [Entrevista en "Castilla y León en la Onda" (23/11/2026)](https://www.ondacero.es/emisoras/castilla-y-leon/valladolid/audios-podcast/castilla-leon-onda/castilla-leon-onda-2311202_202611236b044894f6da642efef8d2c0.html)
 - `Noviembre 2026` - Tribuna Valladolid / [Tribuna Grupo plantea en Ávila los desafíos y retos de la Inteligencia Artificial](https://www.tribunavalladolid.com/noticias/467758/tribuna-grupo-plantea-en-avila-los-desafios-y-retos-de-la-inteligencia-artificial)
 - `Noviembre 2026` - Tribuna Valladolid / [Lo que Tomás de Mercado preguntaría hoy a la IA](https://www.tribunavalladolid.com/noticias/467490/lo-que-tomas-de-mercado-preguntaria-hoy-a-la-ia)
@@ -96,95 +98,7 @@ Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Sm
         "https://emirodgar.com/publicaciones"
       ]
     },
-    {
-      "@type": "Person",
-      "@id": "https://emirodgar.com/#person",
-      "name": "Emilio Rodríguez García",
-      "alternateName": "Emirodgar",
-      "jobTitle": "Director SEO y Analítica Web",
-      "description": "Especialista en SEO técnico y GEO con más de 15 años de experiencia. Director SEO en Smartup y profesor en USAL, Deusto y UNIR.",
-      "url": "https://emirodgar.com/emilio-rodriguez",
-      "image": "https://emirodgar.com/assets/images/emirodgar.jpg",
-      "address": { "@type": "PostalAddress", "addressLocality": "Salamanca", "addressCountry": "ES" },
-      "worksFor": { "@id": "https://www.smartupdigital.com/#organization" },
-      "alumniOf": [
-        { "@type": "CollegeOrUniversity", "name": "Universidad Pontificia de Salamanca", "url": "https://www.upsa.es" },
-        { "@type": "CollegeOrUniversity", "name": "Universidad de Salamanca", "url": "https://www.usal.es" }
-      ],
-      "affiliation": [
-        { "@type": "EducationalOrganization", "name": "Universidad de Salamanca (USAL)", "url": "https://www.usal.es" },
-        { "@type": "EducationalOrganization", "name": "Universidad de Deusto", "url": "https://www.deusto.es" },
-        { "@type": "EducationalOrganization", "name": "UNIR", "url": "https://www.unir.net" },
-        { "@type": "GovernmentOrganization", "name": "ICEX España Exportación e Inversiones", "url": "https://www.icex.es" }
-      ],
-      "sameAs": [
-        "https://x.com/emirodgar",
-        "https://www.linkedin.com/in/emirodgar/",
-        "https://github.com/emirodgar",
-        "https://es.quora.com/profile/Emilio-Rodríguez-1",
-        "https://webmasters.stackexchange.com/users/86914/emirodgar",
-        "https://experts.woorank.com/en/experts/emilio-rodriguez-garcia",
-        "https://estudio.soycarlosgonzalez.com/#/experts/emilio-rodriguez-garcia"
-      ],
-      "knowsAbout": [
-        "Search Engine Optimization",
-        "Technical SEO",
-        "Generative Engine Optimization",
-        "Web Analytics",
-        "Google Analytics 4",
-        "Big Data",
-        "Growth Hacking",
-        "Generative AI"
-      ],
-      "hasOccupation": {
-        "@type": "Occupation",
-        "name": "Consultor SEO",
-        "experienceRequirements": "Más de 15 años en el sector",
-        "occupationLocation": { "@type": "City", "name": "Salamanca" }
-      },
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Digital Growth Hacking",
-          "url": "https://lms.thevalley.es/certificaciones/hash-e9f4dc1504d620bb0938c3901eb0d04c",
-          "recognizedBy": { "@type": "Organization", "name": "The Valley Digital Business School" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Programa de IA Generativa para Marketing Digital",
-          "url": "https://eu.badgr.com/public/assertions/unwgh3pBS_6VzFPPOgHthw",
-          "recognizedBy": { "@type": "Organization", "name": "Brain & Code" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Certificación SCRUM Manager",
-          "url": "https://www.scrummanager.com/website/c/profile/member.php?id=42726",
-          "recognizedBy": { "@type": "Organization", "name": "Scrum Manager" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Certificación de Google Analytics",
-          "url": "https://skillshop.exceedlms.com/student/award/u2PraBhQfWWhDpes6j8tzLug",
-          "recognizedBy": { "@type": "Organization", "name": "Google" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Certificación Woorank Expert",
-          "url": "https://experts.woorank.com/en/experts/emilio-rodriguez-garcia",
-          "recognizedBy": { "@type": "Organization", "name": "Woorank" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Asesor SEO homologado",
-          "recognizedBy": { "@type": "GovernmentOrganization", "name": "ICEX España Exportación e Inversiones" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Máster en Desarrollo de Sistemas para el Comercio Electrónico",
-          "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universidad de Salamanca" }
-        }
-      ]
-    },
+    {% endraw %}{{ site.data.person | jsonify }}{% raw %},
     {
       "@type": "Organization",
       "@id": "https://www.smartupdigital.com/#organization",
@@ -219,6 +133,28 @@ Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Sm
       },
       "organizer": { "@type": "Organization", "name": "Tribuna Grupo" },
       "performer": { "@id": "https://emirodgar.com/#person" }
+    },
+    {
+      "@type": "Event",
+      "name": "Inteligencia Artificial y Futuro de la Comercialización Turística - GEO y visibilidad de la oferta turística",
+      "description": "Webinar de la Universidad Rey Juan Carlos sobre Generative Engine Optimization (GEO) y la visibilidad de la oferta turística en buscadores y asistentes de IA.",
+      "startDate": "2026-12-14T16:00:00+01:00",
+      "endDate": "2026-12-14T17:30:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+      "isAccessibleForFree": true,
+      "url": "https://cursoderevenuemanagement.es/evento/inteligencia-artificial-y-futuro-de-la-comercializacion-turistica-webinars-de-la-universidad-rey-juan-carlos/",
+      "location": {
+        "@type": "VirtualLocation",
+        "url": "https://eventos.urjc.es/163794/detail/generative-engine-optimization-geo-y-visibilidad-de-la-oferta-turistica.html"
+      },
+      "organizer": { "@type": "CollegeOrUniversity", "name": "Universidad Rey Juan Carlos", "url": "https://www.urjc.es" },
+      "performer": [
+        { "@id": "https://emirodgar.com/#person" },
+        { "@type": "Person", "name": "Carlos Lopezosa" },
+        { "@type": "Person", "name": "Marco Tatta" },
+        { "@type": "Person", "name": "Jaime Campoamor" }
+      ]
     }
   ]
 }
@@ -271,6 +207,7 @@ A lo largo de los años he apostado por seguir formándome y aprendiendo. Estas 
 
 ## Ponencias y clases {#ponencias-y-clases}
 
+- `Diciembre 2026` - Universidad Rey Juan Carlos - Webinar / [Inteligencia Artificial y Futuro de la Comercialización Turística: GEO y visibilidad de la oferta turística](https://cursoderevenuemanagement.es/evento/inteligencia-artificial-y-futuro-de-la-comercializacion-turistica-webinars-de-la-universidad-rey-juan-carlos/) (14 de diciembre, online). Ciclo organizado por la URJC con CEITUR y la Comunidad de Madrid, dirigido por Pilar Talón Ballestero. Participé como especialista en SEO y GEO para el sector turístico junto a Carlos Lopezosa (Universidad de Barcelona), Marco Tatta (Mirai) y Jaime Campoamor (Omnicom Media).
 - `Noviembre 2026` - Tribuna Eventos - Mesa redonda / [El impacto de la Inteligencia Artificial en las empresas y las administraciones](https://emirodgar.es/evento-impacto-ia-empresas-administraciones-avila). Participé junto a Luis Collado (Google España), Juan Zafra (CEPYME) y la periodista Sara Martín como moderadora, con Cristina Sanchidrián Blázquez (Junta de Castilla y León) y Miguel López-Valverde Argüeso (Comunidad de Madrid). [Crónica del acto en Tribuna Valladolid](https://www.tribunavalladolid.com/noticias/467758/tribuna-grupo-plantea-en-avila-los-desafios-y-retos-de-la-inteligencia-artificial).
 - `Noviembre 2025` - EITB / GEO para Medios Digitales: el nuevo escenario (privada)
 - `Noviembre 2025` - SEGITTUR / [El SEO del futuro en el sector turismo](https://es.slideshare.net/slideshow/smartup-_-formacion-segittur-ia-seo-a-geo-pdf/284474183) - [Grabación en Youtube del evento](https://www.youtube.com/watch?v=Imvyzi7TJko)
