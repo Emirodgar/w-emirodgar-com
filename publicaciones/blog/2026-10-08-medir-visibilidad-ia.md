@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 24/11/2026
+date_modified: 14/12/2026
 folder: geo
 permalink: medir-visibilidad-ia
 
@@ -48,6 +48,7 @@ Aquí está lo medible en GA4, con una limitación: parte del tráfico de IA aca
 - **Aprovecha los UTM.** ChatGPT los añade en las respuestas basadas en fuentes web, y desde octubre de 2026 Google Gemini añade parámetros UTM a sus enlaces. Aún no está documentado en qué casos se aplica, así que contrasta con los logs del servidor, donde el UTM sí queda registrado.
 - **No des por estable el etiquetado.** Hacia el 9 de octubre de 2026, con el lanzamiento de GPT-6, ChatGPT dejó de añadir `utm_source=chatgpt.com` a sus enlaces. Según Cedric Huesler (Adobe), abría los enlaces con `noopener,noreferrer`, de modo que sin etiqueta ni referrer las visitas caían en "directo". En unas 500 páginas con al menos un 5 % de visitas desde ChatGPT, las visitas de ChatGPT bajaron unas 31.000 al día y el tráfico directo subió unas 26.000, mientras la búsqueda cayó un 7 %. El 15 de octubre Huesler indicó que fue un error y que ChatGPT vuelve a etiquetar. Lo útil para tu analítica: marca ese periodo en tus informes y no interpretes la bajada de ChatGPT ni la subida de directo como un cambio real de demanda. Los visitantes "directos" nuevos se comportaban como los de ChatGPT (por ejemplo, la proporción que veía el aviso de consentimiento en móvil pasó del 36 % al 44 %, frente al 55 % de ChatGPT), un indicio, no una confirmación.
 - **Comprueba qué mete cada canal.** Según la [guía GEO 2027 de GDdash](https://gddash.com/geo-optimization-guide/), que revisó la [documentación del grupo de canales por defecto](https://support.google.com/analytics/answer/9756891) el 13 de octubre de 2026, GA4 tiene un canal de asistentes de IA, pero AI Overviews y AI Mode siguen dentro de Orgánico. Verifica la definición vigente en tu propiedad y, si creas reglas propias, recuerda que se aplican por orden: la primera que coincide gana. Y no compares sin más sesiones, eventos y primer usuario, porque son ámbitos distintos.
+- **No leas el directo como visibilidad en IA.** Marco Giordano lo explica bien en [The Search Session](https://www.advancedwebranking.com/blog/operationalizing-seo-data-ai-search): "directo" es el cajón de lo que no se sabe de dónde viene, así que un directo muy alto suele apuntar a un problema de medición (consentimiento, móvil sin referrer, UTM que se pierden), no a que la IA te recomiende. Decir que sube el directo y por tanto se te ve más en la IA no se puede demostrar. Para él son más útiles como señal de dirección las búsquedas de marca (una subida del 20 % no es casual, aunque puede venir de una campaña, un anuncio exterior o un escándalo) y los datos de Search Console y Bing Webmaster Tools.
 - **Compáralo con la búsqueda tradicional**, no lo mires aislado. Ahrefs observó sobre unos 75.000 sitios que ChatGPT como fuente de tráfico directo sigue siendo minúsculo (un 0,32 %). Es un dato de una muestra concreta, pero sirve para no esperar un volumen que quizá no tengas.
 
 Marie Haynes llega a una conclusión parecida con datos de GA4 de 12 meses de 100 sitios (más de 145 millones de sesiones): las sesiones de ChatGPT equivalían al 0,62 % de las de Google orgánico, y al 0,73 % sumando el resto de asistentes. Además, según ella, el crecimiento de las visitas desde ChatGPT se frenó en agosto de 2025. Es una muestra pequeña y de una sola fuente, pero coincide con la de Ahrefs en el orden de magnitud: para la mayoría de webs, este canal pesa poco en volumen.
@@ -135,6 +136,8 @@ Todo lo anterior es un medio. Lo que decide si sigues invirtiendo es el impacto:
 - **Pregunta a los clientes.** El "¿cómo nos conociste?" en formularios es burdo y poco fiable, pero junto con el tráfico "directo" es una señal más. Abby Gleason (SEO en Compass, antes en Upwork y Scribd) lo defiende en [The Search Session](https://www.advancedwebranking.com/blog/measure-seo-beyond-traffic) con un argumento que comparto: si te quedas solo con el tráfico de referencia de los asistentes, puede parecer el 1 % de las visitas y, sin embargo, ser una parte mucho mayor de las razones que los clientes declaran. Es un ejemplo ilustrativo suyo, no un dato medido, pero explica por qué la analítica sola se queda corta cuando el recorrido empieza en YouTube, TikTok o ChatGPT y termina en Google.
 - **Que los prompts salgan de clientes reales.** Gleason construye su panel a partir de las palabras clave que más convierten, es decir, de los temas que ya sabe que generan ingresos, y los convierte en prompts. Lo reconoce como "no una ciencia exacta", y yo añadiría que las mismas encuestas y las conversaciones con atención al cliente son mejor punto de partida que dejar que la herramienta proponga sus propios prompts.
 
+Un recorrido típico que explica por qué: alguien descubre un hotel en ChatGPT, busca su nombre en Google, entra en la web y reserva. GA4 se lo atribuye a orgánico. Ausencia de tráfico desde la IA no significa ausencia de influencia de la IA. Por eso, junto al tráfico referido, sigue las búsquedas de marca y las conversiones directas. Y si la conversión ocurre en otro dominio, como un motor de reservas o una pasarela de pago, configura la medición multidominio, o cada venta parecerá venir de tu propia web.
+
 No te fíes de la correlación entre un porcentaje de visibilidad en una herramienta y las ventas. Yo nunca he visto un estudio serio y controlado que la demuestre.
 
 ### Calcular el ROI sin inventarte la precisión
@@ -209,6 +212,33 @@ Qué significa para tus informes:
 - **Un hueco o una caída brusca de datos en torno al 18 de noviembre puede ser del proveedor y no tuya.** Si tu tracker recoge Google sin sesión, contrasta esos días con Search Console antes de dar una alarma, y pregunta a tu proveedor cómo ha cubierto la recogida.
 
 Así que, si te cae una posición en un tracker, contrástala primero con Search Console y con el tráfico, como decía arriba.
+
+### Cuántas respuestas tienes que revisar
+
+Conviene hacer la cuenta antes de empezar, porque crece rápido. Para el [webinar de GEO turístico](https://emirodgar.com/geo-hoteles-turismo) puse el ejemplo de un hotel mediano: 50 consultas × 4 plataformas × 2 idiomas × 3 repeticiones = **1.200 respuestas por auditoría**. Si no puedes revisar ese volumen, recorta consultas, no repeticiones.
+
+Dos cosas más que apuntaría en cada ejecución:
+
+- **Las condiciones.** Fecha, ubicación, modelo, si la búsqueda web estaba activada y si había personalización. Sin eso no puedes comparar dos mediciones.
+- **El entorno.** Si montas tu propio sistema con las APIs de los modelos (Python, una base de datos y Looker Studio dan para mucho), recuerda que lo que devuelve la API no tiene por qué coincidir con lo que ve un usuario en la interfaz de ChatGPT o Gemini. Documenta qué estás midiendo.
+
+### Indicadores que conviene separar
+
+Si lo metes todo en un único porcentaje de "visibilidad", pierdes justo lo que te interesa saber:
+
+| Indicador | Qué mide |
+|---|---|
+| Tasa de mención | Porcentaje de respuestas que nombran la marca |
+| Tasa de recomendación | Porcentaje que la recomienda |
+| Primera recomendación | Frecuencia con la que eres la primera opción |
+| Tasa de cita | Porcentaje que usa tu web como fuente |
+| Tasa de enlace | Porcentaje que enlaza a tu web |
+| Cuota de voz | Tus menciones frente a las de competidores |
+| Exactitud | Si lo que dice de ti es correcto |
+| Cobertura de atributos | Si aparecen tus rasgos diferenciales |
+| Sentimiento | Contexto favorable, neutro o desfavorable |
+
+Una mención no es una recomendación, y una recomendación no es una venta.
 
 ## Un cuadro de mando mínimo
 

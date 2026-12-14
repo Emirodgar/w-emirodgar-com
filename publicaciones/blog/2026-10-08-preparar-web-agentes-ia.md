@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 24/11/2026
+date_modified: 14/12/2026
 folder: geo
 permalink: preparar-web-agentes-ia
 
@@ -29,6 +29,23 @@ En un ecommerce no hace falta renderizarlo todo en servidor: contenido, enlaces 
 Si tu sitio ofrece algo que un agente pueda usar (una API, un servidor MCP, un buscador), necesita encontrarlo. Lighthouse 13.5 ya incluye la auditoría **Agentic Resource Discovery**, que busca un catálogo en la directiva `Agentmap` de robots.txt, en una etiqueta `<link rel="ai-catalog">`, en una cabecera HTTP `Link` o en `/.well-known/ai-catalog.json`. Si no lo encuentra, aparece como "No aplicable". La especificación ARD está en borrador (v0.91), con `/.well-known/ard.json` como ruta propuesta.
 
 Mi criterio: si no expones nada a agentes, no tienes nada que publicar. Si lo haces, merece la pena un catálogo y vigilar cómo evoluciona la especificación. Más detalle en [SEO en la era de la IA](https://emirodgar.com/seo-inteligencia-artificial).
+
+### Un buscador para agentes con un interruptor: Search for Agents de Cloudflare
+
+Cloudflare ha lanzado [Search for Agents](https://blog.cloudflare.com/search-for-agents), que convierte el buscador interno en algo que cualquier web en su red puede ofrecer a los agentes sin programar nada. Lo activas en el panel de la zona (también en el plan gratuito, con límites) y Cloudflare indexa tu contenido y publica un endpoint de búsqueda en tu propio dominio, en `/.well-known/search`.
+
+Lo interesante es cómo resuelve el descubrimiento. En cada página HTML añade unas metaetiquetas `agent:instructions`, `agent:endpoint`, `agent:method` y `agent:documentation` que le dicen al agente que hay un buscador y cómo usarlo, en lugar de rastrear página a página. Si además tienes activado Markdown for Agents, la misma información llega en el front matter de la versión Markdown. El endpoint devuelve fragmentos en Markdown, no una respuesta generada: el agente ya tiene su modelo y solo necesita los datos de tu web.
+
+También acepta el nuevo método HTTP `QUERY` ([RFC 10008](https://www.rfc-editor.org/rfc/rfc10008.html), de junio de 2026), pensado para mandar una búsqueda en el cuerpo de la petición sin modificar nada en el servidor.
+
+Lo que me parece relevante para SEO:
+
+- **Es otra puerta de entrada a tu contenido**, distinta del rastreo. Lo que el agente lee viene de ese índice, así que lo que esté mal estructurado en tu web también lo estará ahí.
+- **Respeta tu configuración de bots**, WAF y AI Crawl Control. Si ya segmentas qué agentes entran, la decisión se aplica también al buscador.
+- **Las metaetiquetas `agent:*` son de Cloudflare**, no un estándar. Conviven con el catálogo ARD, pero no son lo mismo, y no sabemos todavía si los demás agentes las leerán de forma general. En su documentación técnica dicen que los agentes que han probado lo descubren y lo reutilizan dentro de la misma sesión.
+- **Tiene coste.** Se factura como AI Search (indexado, almacenamiento y consultas). En una web pequeña es poca cosa; en un catálogo grande conviene mirarlo antes.
+
+Si tu web ya está en Cloudflare y es de documentación, soporte o catálogo, lo probaría en una zona de pruebas y miraría en los logs si algún agente lo usa. En un blog pequeño no le veo prisa.
 
 ## 3. Que lo puedan usar: la interfaz importa
 
@@ -118,6 +135,7 @@ Tu interfaz ya es una interfaz de software para los agentes, aunque nadie la hay
 ## Más sobre este tema
 
 - [GEO para ecommerce, cómo aparecer en las compras con IA](https://emirodgar.com/geo-ecommerce)
+- [GEO para hoteles, que la IA te recomiende y que la reserva sea directa](https://emirodgar.com/geo-hoteles-turismo)
 - [Qué es el Protocolo de Contexto de Modelo (MCP)](https://emirodgar.com/que-es-mcp)
 - [Cómo montar tu primer agente de IA para SEO con Claude (paso a paso)](https://emirodgar.com/agente-seo-claude)
 - [Agentes IA](https://emirodgar.com/agentes-ia)

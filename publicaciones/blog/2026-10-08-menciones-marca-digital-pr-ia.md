@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 24/11/2026
+date_modified: 14/12/2026
 folder: geo
 permalink: menciones-marca-digital-pr-ia
 
@@ -147,6 +147,12 @@ Mi criterio para decidir si merece la pena una pieza:
 - ¿Se puede actualizar y refrescar con regularidad?
 
 Si la respuesta es no a las tres, es contenido, pero no digital PR.
+
+### Del link building al entity building
+
+Si un hotel dice en su web que es excelente para familias, es una afirmación comercial. Si eso mismo aparece en reseñas, medios especializados y guías independientes, hay corroboración. Por eso, cuando se trabaja una publicación en un medio, ya no busco solo el enlace. Interesa también que el artículo describa bien a la marca, explique sus atributos diferenciales, la relacione con experiencias o perfiles concretos y aparezca en fuentes que la IA usa.
+
+Estamos pasando del link building al *entity building*, sin que uno sustituya al otro. Si el término te suena raro, lo explico en [qué es una entidad en SEO y GEO](https://emirodgar.com/entidades-seo-geo). Y tiene una ventaja para los pequeños: no necesitas ser la marca más conocida, sino la más adecuada para una necesidad concreta y tener fuentes que lo demuestren. Lo cuento con ejemplos en [GEO para hoteles](https://emirodgar.com/geo-hoteles-turismo).
 
 ## Autoridad propia y autoridad repartida
 

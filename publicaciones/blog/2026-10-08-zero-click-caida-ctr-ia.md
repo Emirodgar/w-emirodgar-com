@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 18/11/2026
+date_modified: 14/12/2026
 folder: geo
 permalink: zero-click-caida-ctr-ia
 
@@ -25,6 +25,8 @@ Tres fuentes que conviene conocer, con sus límites:
 - Con resumen de IA, los usuarios hicieron clic en un enlace tradicional en el **8 %** de las visitas. Sin resumen, en el **15 %**.
 - Solo el **1 %** de las visitas incluyó un clic en un enlace dentro del propio resumen.
 - La sesión terminaba en esa página en el 26 % de las visitas con resumen, frente al 16 % sin él.
+
+Pew volvió sobre el tema el [7 de diciembre de 2026](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/), esta vez con una encuesta a 5.166 adultos (agosto de 2026) y no con datos de navegación. El 59 % dice encontrarse resúmenes de IA en los buscadores con frecuencia, frente al 45 % de 2025, y el 77 % los ve al menos a veces. Entre los menores de 30 años la cifra frecuente sube al 76 %, y entre los mayores de 65 se queda en el 33 %. Es exposición declarada, no clics, pero confirma que la superficie donde se pierden esos clics no deja de crecer.
 
 **Ahrefs** estudió 300.000 keywords con datos de Search Console, comparando [diciembre de 2023 con diciembre de 2025](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update):
 
@@ -90,6 +92,19 @@ Otros datos recogidos en la edición de septiembre de 2026 de la newsletter Seop
 - **El tráfico que llega desde la IA es pequeño, pero convierte.** Según Adobe, el tráfico de IA hacia ecommerce en EE. UU. creció un 393 % interanual en el primer trimestre de 2026, y en marzo esas visitas convertían un 42 % mejor que el resto de canales (un año antes, un 38 % peor) y pasaban un 48 % más de tiempo en la web. En volumen sigue siendo poco: Chartbeat midió que ChatGPT envió unos 1.200 millones de visitas a medios entre septiembre y noviembre de 2025, menos del 1 % de sus visitas de referencia.
 
 Todo EE. UU., y parte de los datos vienen de proveedores de herramientas, así que valen para ver la dirección, no para fijar objetivos. La lectura que hago: en volumen la IA es un canal pequeño, en influencia sobre la decisión no, y parte de esa influencia se te atribuirá a búsqueda de marca o a directo.
+
+## Primeros datos de clics desde la IA en Search Console
+
+Desde el 1 de diciembre de 2026, el [informe de IA generativa de Search Console](https://emirodgar.com/informe-ia-generativa-search-console) da clics y CTR de AI Overviews y del Modo IA, con datos desde el 18 de mayo. Siege Media lo descargó ese mismo día para 143 sitios de sus clientes y socios y publicó [los primeros benchmarks](https://www.siegemedia.com/research/google-ai-ctr) (de septiembre a noviembre de 2026, comparado con los tres meses anteriores):
+
+- **Los clics de IA se mantuvieron (+1 %) mientras los de la búsqueda clásica caían un 14 %.** Interanual, los clics de Google cayeron un 28 % en el sitio mediano, y solo el 21 % de los sitios creció.
+- **La IA ya trae 1 de cada 7 clics de Google** (13,6 % en el sitio mediano). Pero la cuota sube sobre todo porque baja lo demás, no porque la IA mande más visitas.
+- **En el conjunto del sitio, un enlace en la IA recibe un 17 % menos de clics** que un resultado normal (CTR del 1,07 % frente al 1,46 %).
+- **Página a página, la IA gana.** Comparando cada página consigo misma, el CTR desde la IA es mayor en todos los tipos de página salvo la home; en artículos y guías, 1,4 veces más.
+- **Depende del sector.** En casi todos, alrededor del 1 % de quien ve el enlace en la IA hace clic. La diferencia está en los resultados normales: en finanzas casi nadie hace clic (0,49 %) y la IA sale ganando; en salud se hace mucho más (2,61 %) y la IA sale perdiendo. SaaS y ecommerce son los que más clics de IA ganaron (+18 % y +15 %).
+- **Las visitas desde herramientas de IA convierten casi el doble** (1,96 veces) que las de Google orgánico, aunque son menos de 3 por cada 100 orgánicas. Ojo: GA4 mete AI Overviews y Modo IA dentro de orgánico, así que ese dato es de asistentes como ChatGPT, no de la IA de Google.
+
+Es una muestra de clientes de una agencia, mayoritariamente de EE. UU., y con grupos pequeños por sector, así que vale para orientarse. Lo que sí haría ya es lo que proponen: poner los clics de IA en una línea propia del informe mensual, porque casi un tercio de los sitios ganó clics de IA mientras perdía clics clásicos, y mezclados no se ve.
 
 ## Cómo comprobar si te está pasando a ti
 

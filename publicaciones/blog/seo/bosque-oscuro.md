@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 23/11/2023
-date_modified: 13/10/2026
+date_modified: 14/12/2026
 folder: seo
 permalink: bosque-oscuro
 
@@ -33,6 +33,24 @@ Cuando escribí este post la teoría era una hipótesis. Hoy los datos la respal
 - **La IA se ha convertido en un destino propio.** Cada vez más usuarios resuelven sus dudas en ChatGPT, Perplexity o Gemini sin pasar por una página de resultados. Google responde con AI Overviews y el modo IA, y compite por [retener al usuario dentro de su plataforma](https://emirodgar.com/google-vs-perplexity).
 - **El tráfico se concentra en espacios cerrados.** El [menor uso de las redes sociales abiertas](https://emirodgar.com/menos-uso-rrss) y el auge de grupos, comunidades y mensajería privada hacen que buena parte de las recomendaciones ocurran donde ningún rastreador llega.
 - **Más ruido, menos confianza.** Con el contenido generado por IA y la [desinformación](https://emirodgar.com/peligro-desinformacion-ia), el usuario valora más las fuentes con nombre, voz propia y reputación.
+
+## El test de Turing inverso
+
+La parte del ensayo de Appleton que mejor ha envejecido es la que plantea un problema nuevo: ya no se trata de saber si una máquina parece humana, sino de que **los humanos tengamos que demostrar que no somos una máquina**. Cuando cualquier texto puede ser generado, el lector empieza a desconfiar de todo.
+
+Appleton propone cinco formas de demostrar humanidad, cada una con sus límites:
+
+1. **Anclarse en la realidad.** Un modelo no tiene cuerpo ni vive en un sitio y un momento concretos. Los detalles locales, la experiencia vivida y las referencias recientes o de nicho son difíciles de imitar.
+2. **Pensamiento original y crítico.** Los modelos producen textos correctos pero planos, que reciclan ideas ya digeridas. Destacar exige síntesis propia y criterio, no resumir lo que ya existe.
+3. **Jerga, dialectos y lenguaje vivo.** Recurre a la distinción de Saussure entre la lengua codificada, donde los modelos brillan, y el habla viva y cambiante, donde les cuesta más.
+4. **Verificación institucional.** Identidades verificadas e insignias. A ella no le gusta: se presta a abusos y va contra el espíritu libre y anónimo de la web.
+5. **Aparecer en el mundo físico.** Encuentros y eventos presenciales, con un aviso: no todo el mundo puede, por discapacidad, distancia o cargas de cuidados.
+
+Para quien hace contenido, las dos primeras son casi un manual de E-E-A-T. Datos propios, experiencia de primera mano y opinión firmada son justo lo que un texto generado en serie no puede replicar.
+
+### Cuando las máquinas se alimentan de máquinas
+
+Hay un riesgo añadido que ya veo en el GEO: si todas las empresas generan miles de textos con IA para influir en lo que responden otras IA, acabaremos con modelos que aprenden de contenido escrito por otros modelos. Información repetitiva, errores amplificados y menos diversidad. En temas delicados, como el patrimonio o la historia de un lugar, el daño es mayor, y lo cuento en [rutas culturales y destinos en la IA](https://emirodgar.com/rutas-culturales-destinos-ia). Cuanto más ruido haya, más valdrán las fotos propias, las investigaciones originales y los testimonios reales.
 
 ## ¿Cómo afecta la teoría de Bosque Oscuro al SEO?
 

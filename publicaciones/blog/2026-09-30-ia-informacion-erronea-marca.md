@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 30-09-2026
-date_modified: 12/11/2026
+date_modified: 14/12/2026
 folder: geo
 permalink: ia-informacion-erronea-marca
 
@@ -48,6 +48,21 @@ Si quieres ordenar esto, ayuda tener una lista corta de hechos aprobados (precio
 
 Esto último es lo más útil. La mayoría de estos motores enseñan sus enlaces, y esos enlaces son tu lista de trabajo. Tengo un post más general sobre [cómo auditar y proteger tu marca en las respuestas de la IA](https://emirodgar.com/proteccion-marca-ia) por si queréis la metodología completa.
 
+### Un indicador de integridad de marca
+
+Si ya tienes un panel de prompts, añade una columna: ¿lo que dice de ti es verdad? Con el porcentaje de respuestas correctas tienes un indicador de integridad que puedes seguir en el tiempo. Y conviene clasificar los errores por impacto, porque no todos cuestan lo mismo. En el [webinar de GEO turístico](https://emirodgar.com/geo-hoteles-turismo) usé estos ejemplos:
+
+| Error | Impacto |
+|---|---|
+| El hotel aparece como cerrado | Reservas perdidas |
+| Dice que admite mascotas y no es así | Conflictos con clientes |
+| Se inventa un parking | Clientes insatisfechos |
+| Da horarios o precios incorrectos | Mala experiencia y expectativas falsas |
+| Confunde dos establecimientos | Pérdida de identidad |
+| Altera el relato de una ruta cultural | Desinformación cultural |
+
+El último caso lo desarrollo en [rutas culturales y destinos en la IA](https://emirodgar.com/rutas-culturales-destinos-ia).
+
 ## Paso 2: atacar la fuente, no el síntoma
 
 No puedes editar la respuesta de la IA, pero sí influir en lo que lee. Mi orden de prioridades:
@@ -56,6 +71,17 @@ No puedes editar la respuesta de la IA, pero sí influir en lo que lee. Mi orden
 - **Revisar tus propias páginas.** Al auditar, Ahrefs detectó también datos desactualizados en su contenido. Comprueba que lo que la IA repite no viene de una página tuya antigua.
 - **Ir por la vía legal si hay difamación o datos manifiestamente falsos.** Ahí ya no es asunto de SEO, es de un abogado. Y conviene tener las capturas del paso anterior.
 - **Reportar la respuesta desde el propio producto.** ChatGPT, Gemini y Perplexity tienen botones de valoración y formularios de feedback, y Google tiene formularios para solicitar retiradas de contenido por motivos legales. Es lento y no hay garantía, pero deja constancia.
+
+### Qué recomienda Google para AI Overviews y Modo IA
+
+Google ha publicado una página sobre [atribución y veracidad en sus funciones de IA generativa](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality?hl=es) que explica cómo elige los enlaces y qué hacer cuando algo sale mal. Lo útil para este caso es su tabla de situaciones, que resumo con lo que haría yo en cada una:
+
+- **La respuesta te atribuye algo que no es tuyo.** Usa el enlace de comentarios que aparece justo debajo de la respuesta de IA en la página de resultados. Es el canal que Google revisa.
+- **El problema está en tu propia página**, por ejemplo una frase ambigua que el modelo malinterpreta. Corrígela y pide que se vuelva a rastrear. Si es urgente, la herramienta de retirada la saca de Google mientras la arreglas, pero ojo: dura unos seis meses y afecta a toda la Búsqueda, no solo a la IA. Yo solo la usaría si el daño de mantenerla es mayor que el de perder el tráfico.
+- **Otro sitio se lleva el mérito de tu contenido.** Si es contenido sindicado, pide al socio que bloquee su indexación. Si es una copia sin permiso, la vía es una solicitud DMCA.
+- **Hay una parte de la página que no quieres que salga.** `nosnippet`, `data-nosnippet` o `max-snippet` limitan qué texto se puede mostrar, también en la IA. Cómo encaja con el resto de controles lo explico en [cómo bloquear el rastreador de las IA](https://emirodgar.com/bloquear-rastreador-ia).
+
+Un detalle de la misma página que viene bien recordar: Google pide no cambiar la fecha de una página si el contenido no ha cambiado de forma sustancial. Es justo lo que defiendo en el post sobre la fecha de modificación que enlazo más abajo.
 
 ## Paso 3: publicar tu versión de forma que se pueda citar
 
@@ -73,6 +99,7 @@ No pongas el foco solo en tu web. La IA pondera más una afirmación si la respa
 Son dos cosas que es mejor saber de antemano:
 
 - **Los tiempos.** Los sistemas que buscan en tiempo real pueden cambiar su respuesta en días o semanas, si la fuente cambia o aparece una mejor. Lo que un modelo ya aprendió en su entrenamiento tarda mucho más y no depende de ti.
+- **Que Google responda siempre.** Según su propia documentación, sus funciones de IA están pensadas para no dar respuesta en temas delicados de salud o dinero, o cuando no hay un consenso fiable. Si tu caso es una polémica con poca cobertura, puede que la IA de Google ni siquiera conteste, y eso juega a tu favor mientras publicas tu versión.
 - **Que desaparezca la versión del otro.** Lo realista es que tu versión aparezca junto a la falsa y pese más. Dudo que consigas borrar una acusación que está publicada en otros dominios.
 
 Y un matiz de comunicación: responder a una campaña tiene su riesgo, porque puedes darle más difusión. Por eso prefiero una página sobria y factual antes que una respuesta a la contra en redes.

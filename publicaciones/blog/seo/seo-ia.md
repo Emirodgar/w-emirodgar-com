@@ -9,7 +9,7 @@ sitemap: 1
 feed: 1
 folder: geo
 date: 28/11/2023
-date_modified: 08/10/2026
+date_modified: 14/12/2026
 permalink: seo-inteligencia-artificial
 
 --- 
@@ -153,4 +153,6 @@ Está claro que **el peso de marca y autoridad tienen gran influencia**, posible
 - **Google y sus superficies de IA**: [AI Overviews en Google qué significa para editores y marcas en 2026](https://emirodgar.com/ai-overviews-google-publishers)
 - **Marca y reputación en IA**: [Cómo auditar y proteger tu marca en las respuestas de la IA](https://emirodgar.com/proteccion-marca-ia)
 - **Agentes y comercio con IA**: [Cómo preparar tu web para agentes de IA](https://emirodgar.com/preparar-web-agentes-ia)
+- **Entidades**: [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo)
+- **GEO turístico**: [GEO para hoteles](https://emirodgar.com/geo-hoteles-turismo) y [rutas culturales y destinos en la IA](https://emirodgar.com/rutas-culturales-destinos-ia)
 - **Contenido y prompts con IA**: [Guía para generar contenido con Inteligencia Artificial](https://emirodgar.com/guia-contenidos-ia)
