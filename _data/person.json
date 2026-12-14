@@ -1,0 +1,174 @@
+{
+  "@type": "Person",
+  "@id": "https://emirodgar.com/#person",
+  "name": "Emilio Rodríguez García",
+  "alternateName": "Emirodgar",
+  "jobTitle": "Director SEO y Analítica Web",
+  "description": "Especialista en SEO técnico y GEO con más de 15 años de experiencia. Director SEO en Smartup y profesor en USAL, Deusto y UNIR.",
+  "url": "https://emirodgar.com/emilio-rodriguez",
+  "image": "https://emirodgar.com/assets/images/emirodgar.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Salamanca",
+    "addressCountry": "ES"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "@id": "https://www.smartupdigital.com/#organization",
+    "name": "Smartup",
+    "url": "https://www.smartupdigital.com"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Universidad Pontificia de Salamanca",
+      "url": "https://www.upsa.es"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Universidad de Salamanca",
+      "url": "https://www.usal.es"
+    }
+  ],
+  "affiliation": [
+    {
+      "@type": "EducationalOrganization",
+      "name": "Universidad de Salamanca (USAL)",
+      "url": "https://www.usal.es"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "Universidad de Deusto",
+      "url": "https://www.deusto.es"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "UNIR",
+      "url": "https://www.unir.net"
+    },
+    {
+      "@type": "GovernmentOrganization",
+      "name": "ICEX España Exportación e Inversiones",
+      "url": "https://www.icex.es"
+    }
+  ],
+  "sameAs": [
+    "https://x.com/emirodgar",
+    "https://www.linkedin.com/in/emirodgar/",
+    "https://github.com/emirodgar",
+    "https://es.quora.com/profile/Emilio-Rodríguez-1",
+    "https://webmasters.stackexchange.com/users/86914/emirodgar",
+    "https://experts.woorank.com/en/experts/emilio-rodriguez-garcia",
+    "https://estudio.soycarlosgonzalez.com/#/experts/emilio-rodriguez-garcia",
+    "https://es.slideshare.net/emirodgar",
+    "https://emirodgar.es/"
+  ],
+  "knowsAbout": [
+    "Search Engine Optimization",
+    "Technical SEO",
+    "Generative Engine Optimization",
+    "Web Analytics",
+    "Google Analytics 4",
+    "Big Data",
+    "Growth Hacking",
+    "Generative AI",
+    "Answer Engine Optimization",
+    "AI Agents"
+  ],
+  "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Consultor SEO",
+    "experienceRequirements": "Más de 15 años en el sector",
+    "occupationLocation": {
+      "@type": "City",
+      "name": "Salamanca"
+    }
+  },
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "degree",
+      "name": "Ingeniería Informática Superior"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Digital Growth Hacking",
+      "url": "https://lms.thevalley.es/certificaciones/hash-e9f4dc1504d620bb0938c3901eb0d04c",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "The Valley Digital Business School"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Programa de IA Generativa para Marketing Digital",
+      "url": "https://eu.badgr.com/public/assertions/unwgh3pBS_6VzFPPOgHthw",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Brain & Code"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Certificación SCRUM Manager",
+      "url": "https://www.scrummanager.com/website/c/profile/member.php?id=42726",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Scrum Manager"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Certificación de Google Analytics",
+      "url": "https://skillshop.credential.net/461d5803-ee25-4aae-841a-4c29e5c0e784",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Google"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Certificación Woorank Expert",
+      "url": "https://experts.woorank.com/en/experts/emilio-rodriguez-garcia",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Woorank"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Asesor SEO homologado",
+      "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "ICEX España Exportación e Inversiones"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Máster en Desarrollo de Sistemas para el Comercio Electrónico",
+      "recognizedBy": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad de Salamanca"
+      },
+      "credentialCategory": "degree"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "Google Mobile Experts",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Google"
+      }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "Certificación de Webtrekk",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Webtrekk"
+      }
+    }
+  ]
+}

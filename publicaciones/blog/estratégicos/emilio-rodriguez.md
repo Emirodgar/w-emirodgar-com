@@ -190,7 +190,7 @@ A lo largo de los años he apostado por seguir formándome y aprendiendo. Estas 
 - `2025` - Digital Growth Hacking / The Valley ([ver credencial](https://lms.thevalley.es/certificaciones/hash-e9f4dc1504d620bb0938c3901eb0d04c))
 - `2025` - Programa de IA Generativa para Marketing Digital ([ver credencial](https://eu.badgr.com/public/assertions/unwgh3pBS_6VzFPPOgHthw))
 - `2023` - Certificación SCRUM Manager ([ver credencial](https://www.scrummanager.com/website/c/profile/member.php?id=42726))
-- `2015` - `2019` - `2021` - `2022` - `2023` - Certificación de Google Analytics ([ver credencial](https://skillshop.exceedlms.com/student/award/u2PraBhQfWWhDpes6j8tzLug))
+- `2015` - `2019` - `2021` - `2022` - `2023` - `2026` - Certificación de Google Analytics ([ver credencial](https://skillshop.credential.net/461d5803-ee25-4aae-841a-4c29e5c0e784))
 - `2016`- `2019`- Certificación de Inbound Marketing de Hubspot
 - `2018` - Certificación Woorank Expert ([ver credencial](https://experts.woorank.com/en/experts/emilio-rodriguez-garcia))
 - `2014` - Asesor SEO homologado por ICEX España
