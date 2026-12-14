@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 01-10-2026
-date_modified: 14/10/2026
+date_modified: 09/12/2026
 folder: seo
 permalink: google-discover-visibilidad
 
@@ -100,6 +100,26 @@ Parece razonable que ayude tener una temática coherente, de modo que Google ent
 
 Lo de la actualidad es más claro. Discover premia mucho lo que está de moda ahora, así que si tu sector tiene temas de tendencia, publicar pronto sobre ellos aumenta las opciones. Los contenidos más atemporales también pueden entrar, pero lo habitual es que sea el contenido de actualidad el que más se beneficie. Si trabajas en un medio, mira también cómo [AI Overviews está cambiando el tráfico de editores y marcas](https://emirodgar.com/ai-overviews-google-publishers).
 
+## Que tus lectores te marquen como favorito
+
+En diciembre de 2026 Google [unificó las fuentes preferidas y los "seguir" de Discover](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) en una sola función: **favoritos**. Es una señal que le dice a Google que quien te ha marcado quiere ver más contenido tuyo. Según Google, el uso de las fuentes preferidas se multiplicó por más de siete durante el año y quienes las usan tienen el doble de probabilidad de hacer clic en esos sitios.
+
+Qué gana un sitio marcado como favorito, según la [guía para editores](https://developers.google.com/search/docs/appearance/favorites?hl=es):
+
+- Más opciones de salir en **Noticias destacadas**, con una insignia de "Favorito".
+- Más opciones de aparecer como enlace de apoyo en **AI Overviews y Modo IA**, también con la insignia, para esos usuarios.
+
+Cómo ponérselo fácil a tus lectores:
+
+1. **Comprueba que tu sitio aparece** en la [herramienta de favoritos](https://www.google.com/preferences/favorites?hl=es). Solo valen dominios y subdominios: `www.ejemplo.com` o `blog.ejemplo.com` sí, `ejemplo.com/blog` no.
+2. **Añade el botón oficial.** Son dos líneas: el script `https://news.google.com/swg/js/v1/publisher.js` en el `<head>` y un `<div google-add-preferred-source-btn></div>` donde quieras el botón. Admite tema claro u oscuro (`data-theme`) e idioma (`data-lang`).
+3. **Si tu CMS no deja meter JavaScript**, usa un enlace del tipo `https://www.google.com/preferences/favorites?q=tudominio.com`. Ese mismo enlace sirve para la newsletter o las redes.
+4. **Si ya tenías un botón con la marca "Fuentes preferidas"**, cámbialo para que diga "Añadir a favoritos".
+
+Un requisito que puede pillar desprevenido a alguien: para aparecer como favorito en el Modo IA y en AI Overviews, el sitio tiene que estar incluido en las funciones de IA generativa en los ajustes de Search Console. Si te saliste, pierdes también esto, como cuento en [cómo bloquear el rastreador de las IA](https://emirodgar.com/bloquear-rastreador-ia).
+
+Mi consejo: el botón no sustituye a nada de lo anterior, pero es barato y convierte a tus lectores fieles en una señal que Google tiene en cuenta. En un medio lo pondría en las noticias, junto a la firma, no escondido en el pie.
+
 ## Lo que he visto en medios digitales
 
 He trabajado SEO en varios periódicos y medios digitales, y hay dos casos de los que recojo en mis [casos de éxito SEO](https://emirodgar.com/casos-exito-seo) que ilustran bien cómo se comporta Discover.
@@ -154,6 +174,17 @@ Si se confirma, Discover dejaría de limitarse a recomendar artículos sobre un 
 - **Más peso a las voces humanas**: la oferta habla de "elevar las voces y perspectivas humanas" en el feed, lo que sería una buena noticia para creadores y editores.
 
 Lo que no sabemos es el efecto sobre el tráfico. Un Discover que ayuda a completar la tarea dentro de Google puede enviar menos visitas a las webs, el mismo riesgo que ya vemos con AI Overviews. Mi recomendación es práctica: no depender de Discover (otra razón para cuidar la base SEO), apostar por contenido con autor, criterio y aportación propia, que es lo que Google dice querer destacar, y vigilar el informe de Discover en Search Console por si cambian los patrones.
+
+### Discover Zero: la advertencia de Barry Adams
+
+Barry Adams, que audita medios desde hace años, va más allá en [un artículo de diciembre de 2026](https://www.seoforgooglenews.com/p/discover-zero): para él, la amenaza real de los editores no es quedarse sin clics de la búsqueda, sino de Discover. Lo que cuenta:
+
+- **En los mercados donde Discover está más avanzado (EE. UU. y Reino Unido)**, con publicaciones de redes integradas, carruseles de resúmenes de IA y más personalización, ve caer el tráfico de Discover incluso en medios que lo hacen todo bien. YouTube y X ganan visibilidad en el feed y casi todos los editores pierden.
+- **En el resto de mercados, Discover se mantiene**, sin crecer. Su predicción es que, cuando lleguen esas funciones, caerá también ahí.
+- **Si el feed se vuelve proactivo** y resume la actualidad con IA antes de que haya artículos, no habrá fuentes que citar, y sin fuentes no hay visitas.
+- **Lo que sí espera que quede** es el tráfico de los lectores fieles: los que te tienen en favoritos o tienen la suscripción vinculada.
+
+Su recomendación es meter todo el tráfico de Discover en un apartado propio del informe, etiquetado como "extra", y planificar el medio como si no existiera. Yo no iría tan lejos en un medio que hoy vive de Discover, porque esa planificación hay que hacerla con los números que hay. Pero coincido en el fondo: separarlo en el informe para ver cuánto dependes de él, y trabajar lo que te deja tráfico propio (favoritos, newsletter, app y marca). En España y Latinoamérica aún no vemos esa caída general, así que es buen momento para prepararse, no para entrar en pánico.
 
 ## Qué no creerse
 

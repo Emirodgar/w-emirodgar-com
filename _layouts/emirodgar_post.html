@@ -21,35 +21,9 @@
     <link id="theme-style" rel="stylesheet" href="https://emirodgar.com/assets/css/theme.css">
 
     {% unless page.permalink == 'emilio-rodriguez' %}
-    {% raw %}
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://emirodgar.com/#person",
-      "name": "Emilio Rodríguez García",
-      "alternateName": "Emirodgar",
-      "url": "https://emirodgar.com/emilio-rodriguez",
-      "mainEntityOfPage": "https://emirodgar.com/emilio-rodriguez",
-      "image": "https://emirodgar.com/assets/images/emirodgar.jpg",
-      "jobTitle": "Director SEO y Analítica Web",
-      "sameAs": [
-        "https://x.com/emirodgar",
-        "https://es.linkedin.com/in/emirodgar"
-      ],
-      "knowsAbout": ["Search Engine Optimization", "Technical SEO", "Generative Engine Optimization", "Digital Strategy"],
-      "alumniOf": {
-        "@type": "Organization",
-        "name": "ICEX España Exportación e Inversiones"
-      },
-      "worksFor": [
-        { "@type": "EducationalOrganization", "name": "Universidad de Salamanca (USAL)" },
-        { "@type": "EducationalOrganization", "name": "Universidad de Deusto" },
-        { "@type": "EducationalOrganization", "name": "UNIR" }
-      ]
-    }
+    {"@context": "https://schema.org", "@graph": [{{ site.data.person | jsonify }}]}
     </script>
-    {% endraw %}
     {% endunless %}
 
 </head>

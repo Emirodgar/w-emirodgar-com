@@ -6,6 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 12/11/2026
+date_modified: 04/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -19,11 +20,7 @@ permalink: consultor-seo-mexico
   "@context": "https://schema.org",
   "@type": "Service",
   "serviceType": "Consultoría SEO para México",
-  "provider": {
-    "@type": "Person",
-    "name": "Emilio Rodríguez García",
-    "url": "https://emirodgar.com"
-  },
+  "provider": { "@id": "https://emirodgar.com/#person" },
   "areaServed": { "@type": "Country", "name": "México" },
   "description": "Consultoría SEO en remoto para empresas que quieren posicionar en Google México: keyword research con vocabulario local, hreflang es-MX, arquitectura de dominio y SEO para ecommerce."
 },

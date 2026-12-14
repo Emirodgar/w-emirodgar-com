@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 19-09-2025
-date_modified: 12/11/2026
+date_modified: 09/12/2026
 folder: geo
 permalink: datos-estructurados-seo-llm
 ---
@@ -55,6 +55,19 @@ Imagina dos escenarios:
 El LLM nunca vio el `schema`, pero **el texto que recibió fue infinitamente mejor gracias a que el sistema intermedio sí lo utilizó**.
 
 Tenemos ya un ejemplo concreto de este "sistema intermedio" en la práctica: según una filtración reciente del system prompt de Claude Opus 5.5, ahora es literalmente **un modelo pequeño el que lee tu página y decide qué contarle al modelo grande**, que nunca llega a ver tu web directamente. Lo cuento con detalle en [Claude ya no lee tu web directamente, primero la resume un modelo pequeño](https://emirodgar.com/claude-lee-tu-web-modelo-pequeno).
+
+### Lo que contó Google en Zúrich (noviembre de 2026)
+
+En el Search Central Live de Zúrich, el equipo de Google habló justo de esto, según el [resumen de Aleyda Solís](https://www.aleydasolis.com/en/ai-search/key-ai-search-insights-google-search-central-zurich-2026/). Su postura queda entre los dos extremos que circulan: ni el schema está obsoleto porque la IA lo saca todo del texto, ni los agentes van a leer solo datos estructurados y saltarse el HTML. La extracción probabilística sigue fallando en casos clave, y dieron cuatro razones por las que el marcado sigue ganando:
+
+- **Precisión.** Precio exacto, moneda, impuestos. Un LLM puede inventarse esos datos; el marcado no.
+- **Datos que no están en el texto.** GTIN, SKU, fechas en formato ISO o licencias, que usan otros sistemas.
+- **Eficiencia.** Pasar un LLM por cada página y cada oferta cuesta mucho cómputo.
+- **Asignación.** Asocia cada dato a la oferta correcta, por ejemplo un precio distinto para clientes de un programa de fidelidad.
+
+Y un dato que confirma lo que contaba arriba: **el Modo IA no lee las anotaciones de la página cuando responde**. Los datos estructurados se extraen aparte, se limpian, se filtran y se indexan antes de llegar a él. Es el sistema intermedio del que hablaba, pero descrito por Google.
+
+Para GEO, la base es la misma: marcado completo y correcto. Lo que cambia es que cobran valor campos más ricos, pensados para consultas conversacionales: preguntas y respuestas, enlaces a documentos, productos relacionados, títulos de grupos de productos y opciones de variantes. También mencionaron la validación SHACL, una capa por encima de la de schema que detecta, por ejemplo, títulos duplicados o campos obligatorios ausentes, y el uso de `@id` en JSON-LD para que las políticas de envío y devolución vivan en un único sitio en lugar de repetirse en cada ficha de producto.
 
 ***
 

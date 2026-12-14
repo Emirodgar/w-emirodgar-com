@@ -9,7 +9,7 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 27/01/2022
-date_modified: 13/10/2026
+date_modified: 09/12/2026
 permalink: google-core-update
 
 --- 
@@ -58,6 +58,30 @@ Según explicó Gary Illyes en el mismo evento, las core updates funcionan a niv
 ### El contenido «commodity»
 
 Google habla de contenido *commodity* para referirse a lo que cualquiera podría haber escrito porque se basa en conocimiento común, como «7 consejos para comprar tu primera casa». Frente a él, el contenido no commodity aporta algo que no está en otros sitios: un análisis propio, un dato, una experiencia concreta. Una prueba rápida: si puedes cambiar tu marca por la de un competidor y la página sigue valiendo lo mismo, es commodity. En sitios grandes no suele ser un artículo suelto sino un tipo de página entero, como las fichas con la descripción del fabricante o las landings de ciudad que solo cambian el nombre. Los cuatro criterios con los que Google define la calidad (esfuerzo, originalidad, talento y precisión) los tienes explicados en [qué hay realmente detrás del E-E-A-T](https://emirodgar.com/que-hay-realmente-detras-del-e-e-a-t-de-google).
+
+### Lo que dejó la core update de noviembre de 2026
+
+La core update de noviembre de 2026 se desplegó del 10 al 24 de noviembre, aunque en la mayoría de sitios el cambio grande llegó el 13 o el 14. Dos análisis me parecen útiles para leerla: el de [Marie Haynes](https://www.mariehaynes.com/november-2026-core-update/), que revisó más de 30 sitios afectados, y el de [Glenn Gabe](https://www.gsqi.com/marketing-blog/twas-the-core-before-core-google-november-2026-core-update-analysis-case-studies/), con varios casos anónimos. Son observaciones de consultores con sus clientes, no datos de Google, pero coinciden bastante.
+
+Lo que salió ganando:
+
+- **Profesionales reales en temas YMYL.** Médicos, abogados y sitios oficiales por delante de los que solo informan sobre el tema.
+- **Páginas que van al grano.** La respuesta o la utilidad arriba, sin varias pantallas de introducción.
+- **Las páginas de servicio.** Varios sitios perdieron en el blog y a la vez mejoraron sus páginas de negocio más importantes.
+- **Herramientas y calculadoras** visibles, y diseños limpios, sin el contenido principal enterrado bajo anuncios.
+
+Lo que salió perdiendo:
+
+- **Contenido commodity**, aunque esté bien escrito. Haynes usa la misma prueba que cuento arriba: si cambias el logo por el de un competidor y nadie lo nota, es commodity.
+- **Contenido escalado o hecho con plantilla** para cubrir cada variante de una búsqueda. Google ya avisa en su guía para las funciones de IA de que crear contenido para cada consulta de fan-out con el fin de manipular el ranking es abuso de contenido escalado.
+- **FAQs cargadas al final de cada página**, generadas con IA para responder a las preguntas relacionadas. Gabe lo vio en dos de los sitios más castigados.
+- **Datos desactualizados o poco precisos**, sobre todo en temas YMYL.
+
+Tres detalles más para analizar tus datos. El 12 de noviembre Google lanzó Gemini 4 Hydrogen en la búsqueda, así que hay sitios que mantuvieron posiciones y perdieron clics porque la respuesta de IA mejoró, no por la core update: separa una cosa de la otra mirando posiciones e impresiones, no solo clics. Una caída por core update ahora se nota en los resultados clásicos, en AI Overviews, en el Modo IA y en Gemini a la vez, porque todos se apoyan en la misma búsqueda. Y las herramientas de visibilidad tardaron más en reflejar el cambio porque Google está devolviendo resultados "envenenados" a los scrapers, así que Search Console sigue siendo la fuente de referencia.
+
+Un caso de Gabe que me gusta porque desmonta la idea de que solo cuenta el texto: un sitio hundido en la core de diciembre de 2025, en buena parte por formatos de anuncios muy agresivos, quitó esos anuncios, arregló problemas de experiencia y contenido, y se recuperó con fuerza en esta. Tardó casi un año, que es lo que dice la tabla de arriba.
+
+Por último, Google ha preanunciado una core update para diciembre de 2026. Gabe lo relaciona con las obligaciones de aviso a los sitios del Reino Unido que impone la CMA desde mediados de diciembre. Si te ha tocado la de noviembre, no esperes ver el efecto de tus cambios en la de diciembre: no da tiempo.
 
 ## ¿Cómo recuperar tráfico SEO tras una actualización Core?
 

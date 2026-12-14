@@ -1,6 +1,6 @@
 ---
 title: Cómo sacar partido al informe de IA generativa de Search Console
-description: El informe de IA generativa de Search Console solo da impresiones, pero cruzado con tráfico y negocio permite medir cuánta exposición tienes. Te cuento el método de Harry Clarkson-Bennett, qué le añado y cómo encaja con mi dashboard.
+description: El informe de IA generativa de Search Console ya da impresiones, clics, CTR y grupos de consultas, pero cruzado con tráfico y negocio permite medir cuánta exposición tienes. Te cuento el método de Harry Clarkson-Bennett, qué le añado y cómo encaja con mi dashboard.
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 author: Emirodgar
@@ -8,25 +8,39 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 01-10-2026
-date_modified: 22/10/2026
+date_modified: 09/12/2026
 folder: geo
 permalink: informe-ia-generativa-search-console
 
 ---
 
-Google ya enseña en Search Console cuántas veces aparece tu contenido en sus funciones de IA generativa (AI Overviews y Modo IA). Era lo que llevábamos tiempo pidiendo y, al abrirlo, la reacción habitual es de decepción: no hay clics y tampoco hay consultas.
+Google ya enseña en Search Console cuántas veces aparece tu contenido en sus funciones de IA generativa (AI Overviews y Modo IA). Era lo que llevábamos tiempo pidiendo y, al abrirlo, la reacción habitual era de decepción: no había clics y tampoco consultas. Desde el 1 de diciembre de 2026 eso ha cambiado en parte, y lo cuento en [la sección de novedades](#novedades-diciembre-2026).
 
 [Harry Clarkson-Bennett](https://www.searchenginejournal.com/author/harry-clarkson-bennett/), que trabaja SEO en un medio, publicó esta semana en Search Engine Journal un método para convertir ese informe en algo que se pueda llevar a una reunión de negocio. Lo cuento a mi manera, con lo que creo que funciona, lo que matizo y cómo lo he visto en medios.
 
 ## Qué te da el informe (y qué no)
 
-El informe da **visibilidad** y nada más. Cuenta impresiones, y según John Mueller, un enlace mostrado directamente cuenta aunque nadie lo pulse, mientras que uno que requiere activación cuenta solo cuando se activa. Es decir, una impresión no es una lectura ni un clic perdido.
+Cuando salió, el informe daba **visibilidad** y nada más. Cuenta impresiones, y según John Mueller, un enlace mostrado directamente cuenta aunque nadie lo pulse, mientras que uno que requiere activación cuenta solo cuando se activa. Es decir, una impresión no es una lectura ni un clic perdido.
 
-Lo que no tienes:
+Lo que no tenías (y cómo está ahora):
 
-- Clics, así que no sabes cuántas visitas te ha quitado o te ha dado la IA.
-- Consultas, así que no sabes con qué búsquedas apareces.
-- Valor de negocio, que es lo que le importa a quien paga.
+- Clics, así que no sabías cuántas visitas te traía la IA. Ya están, junto con el CTR medio.
+- Consultas, así que no sabías con qué búsquedas aparecías. Siguen sin estar una a una, pero ahora hay grupos de consultas de IA.
+- Valor de negocio, que es lo que le importa a quien paga. Esto no lo va a dar nunca Search Console.
+
+## Lo que cambió el 1 de diciembre de 2026 {#novedades-diciembre-2026}
+
+Google [anunció varias novedades](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) en Search Console a la vez, y en el Search Central Live de Zúrich el equipo de Google explicó cómo leerlas (lo [resumió Aleyda Solís](https://www.aleydasolis.com/en/ai-search/key-ai-search-insights-google-search-central-zurich-2026/)). Lo que más afecta a este informe:
+
+- **Clics y CTR medio en el informe de IA generativa.** Ya puedes ver qué páginas reciben visitas desde AI Overviews y Modo IA. El clic cuenta cuando el usuario va a tu web desde la respuesta.
+- **Grupos de consultas de IA en el informe de Estadísticas (Insights).** Las búsquedas en el Modo IA son de media tres veces más largas que las tradicionales y casi todas son únicas, así que Google no las enseña una a una: las agrupa por intención en listas de principales y en tendencia.
+- **Cuota de impresiones.** Para cada grupo de consultas te dice qué parte de las respuestas de IA de Google te muestra. Es el dato que más me interesa: una cuota baja en un tema central de tu negocio te señala dónde falta contenido que lo cubra bien.
+- **Plataformas sociales.** Si vinculas tus cuentas de YouTube, Instagram, TikTok o X como propiedades de plataforma, ves también cómo aparecen en las respuestas de IA, sin necesidad de web.
+- **Grupos de propiedades.** Una vista que suma Búsqueda, Discover y Google News de todas tus propiedades, con un desglose solo para las funciones de IA. Se está activando de forma gradual.
+
+Dos detalles técnicos que evitan sustos al leer los datos. Una impresión en IA se cuenta cuando tu enlace se ve en pantalla sin que el usuario tenga que desplegar nada. Y el gráfico y la tabla pueden no cuadrar: el gráfico agrega por sitio y la tabla por página, de modo que si una respuesta muestra tres enlaces tuyos, el gráfico suma una impresión y la tabla tres.
+
+Cómo lo usaría yo: mira primero las páginas con CTR alto desde IA para entender qué tienen en común, después las que suben, y comprueba si la subida se sostiene o es un pico estacional. Y cruza los grupos de consultas con tu mapa de temas: si un tema que esperabas no aparece, ahí tienes el hueco.
 
 Aun así, para el autor es útil porque es dato de primera mano de la interfaz de IA más usada del mundo. Eso sí, hay que cruzarlo con más cosas.
 
@@ -42,7 +56,7 @@ También conviene saber cómo es una evolución normal para no dar la voz de ala
 
 Se ven dos cosas. La primera, una tendencia al alza: se pasa de unas 12.000 impresiones diarias a mediados de julio a rondar las 15.000-20.000 en octubre, hasta sumar 1,28 millones en el periodo. La segunda, un patrón semanal muy marcado, con valles y picos que se repiten cada pocos días, y algún pico puntual aislado como el de principios de agosto. Por eso una bajada de un día no significa nada, y lo que hay que vigilar es que la tendencia se rompa durante varios días seguidos.
 
-Si operas en varios mercados, te interesa saber que los informes de rendimiento de Search Console ya permiten [seleccionar varios países a la vez en el filtro de país](https://emirodgar.com/datos-gsc-ga4). Así puedes agrupar, por ejemplo, España y México y ver su rendimiento combinado en lugar de ir país por país. De momento lo que sigue faltando, como se quejaba Barry Schwartz en Search Engine Roundtable, son los clics en el informe de IA.
+Si operas en varios mercados, te interesa saber que los informes de rendimiento de Search Console ya permiten [seleccionar varios países a la vez en el filtro de país](https://emirodgar.com/datos-gsc-ga4). Así puedes agrupar, por ejemplo, España y México y ver su rendimiento combinado en lugar de ir país por país. Durante meses lo que faltaba, como se quejaba Barry Schwartz en Search Engine Roundtable, eran los clics en el informe de IA. Ya están (ver [novedades](#novedades-diciembre-2026)).
 
 ### Cómo cuenta Google la posición y las impresiones
 
@@ -117,7 +131,7 @@ Para el resto de problemas de datos entre ambas herramientas, recuerda [por qué
 Con el método hay que ser prudente:
 
 - **Es una puntuación construida, no un dato.** Normalizar, multiplicar y sacar una raíz da un número cómodo, pero los pesos son una decisión del autor y la fórmula no está validada. Úsala para comparar secciones entre sí, no para presentar una cifra absoluta de riesgo.
-- **Depende de la muestra.** Con el límite de 1.000 filas y sin datos de clics, el resultado en webs grandes puede cambiar bastante según lo que quede fuera.
+- **Depende de la muestra.** Con el límite de 1.000 filas, el resultado en webs grandes puede cambiar bastante según lo que quede fuera. Ahora que hay clics, añádelos como contraste: una sección con mucha exposición y buen CTR desde IA no está en la misma situación que una que solo acumula impresiones.
 - **La defendibilidad es subjetiva.** Dos personas puntuarán distinto la misma sección. Conviene fijar los criterios antes y que los puntúe más de una persona.
 - **Los logs no prueban el uso.** Vale como señal de demanda, no como prueba.
 

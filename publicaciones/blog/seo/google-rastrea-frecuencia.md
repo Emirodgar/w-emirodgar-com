@@ -4,6 +4,7 @@ description:
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 date: 19/05/2021
+date_modified: 09/12/2026
 author: Emirodgar
 lang: es_ES
 sitemap: 1
@@ -42,6 +43,29 @@ Hay varias formas de que Googlebot identifique y rastree las páginas de nuestro
  - Sigue un enlace interno o externo
  - Sigue un enlace desde un fichero Sitemap XML
  - Se envía a través de Google Search Console
+
+## Qué hacer si Googlebot sobrecarga tu servidor
+
+Que Google te rastree mucho suele ser buena señal, pero a veces se convierte en un problema de carga. Google lo trata en su guía para [solucionar problemas de rastreo](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors?hl=es), y el procedimiento de emergencia es este:
+
+1. **Confirma en los logs del servidor** que las peticiones vienen de verdad de Googlebot. Muchos bots se hacen pasar por él, así que [compruébalo antes de nada](https://emirodgar.com/detectar-googlebot).
+2. **Devuelve temporalmente un 503 o un 429** a sus peticiones mientras el servidor está saturado. Google vuelve a probar esas URLs durante unos dos días.
+3. **Deja de hacerlo en cuanto baje la frecuencia.** Este es el paso que más se olvida: si una URL devuelve 503 o 429 durante más de dos días, Google la quita del índice, y si dura varios días en todo el sitio puede reducir el rastreo de forma permanente.
+4. **Vigila la capacidad del servidor** en las semanas siguientes.
+
+Si el rastreador que te satura es AdsBot y no Googlebot, lo más probable es que tengas campañas de anuncios dinámicos de búsqueda: ese rastreo se repite cada tres semanas, y la solución pasa por acotar la segmentación de los anuncios o ampliar el servidor, no por tocar el SEO.
+
+## Y si lo que pasa es que rastrea poco lo importante
+
+El problema contrario es más habitual. Lo que recomienda Google, y lo que yo miraría en este orden:
+
+- **El informe de Estadísticas de rastreo** de Search Console. Si los gráficos de disponibilidad del host superan la línea roja, Google quiere rastrear más de lo que tu servidor aguanta. La inspección de URLs lo indica con el aviso de "Carga de host superada".
+- **Velocidad de respuesta y de renderizado.** Un servidor rápido permite rastrear más páginas, pero Google avisa de que no va a rastrear más si lo que aceleras es contenido de poca calidad. La velocidad ayuda al contenido que ya le interesa.
+- **Cadenas de redirecciones largas**, que gastan rastreo.
+- **Recursos grandes y prescindibles**, como imágenes decorativas, que puedes bloquear en `robots.txt`. Solo esos: si bloqueas lo que hace falta para entender la página, el remedio es peor, como explico en [bloquear JavaScript y CSS](https://emirodgar.com/bloquear-indexacion-js-css).
+- **Las cabeceras `If-Modified-Since` e `If-None-Match`.** Google las admite, aunque no las envía en todos los rastreos. Responder un `304` cuando la página no ha cambiado ahorra trabajo a los dos.
+
+Y si el servidor va sobrado y aun así las URLs importantes se rastrean tarde, Google sugiere ampliar la capacidad durante un mes y comprobar si sube el número de peticiones. Si no sube, el problema no era el servidor, sino el valor que Google ve en esas páginas, que es lo que decía Mueller más arriba.
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTUzODk1NTg4MCwxOTM0NDQ3MTQ3LC0zND

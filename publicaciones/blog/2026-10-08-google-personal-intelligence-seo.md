@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 12/11/2026
+date_modified: 09/12/2026
 folder: geo
 permalink: google-personal-intelligence-seo
 
@@ -40,9 +40,17 @@ Tres consecuencias prácticas:
 
 Y una suposición mía, sin respaldo en el experimento: si una marca inventada entra en las respuestas a través de un email, alguien intentará aprovecharlo con spam. No sé si Google lo tiene previsto.
 
+## Hacia dónde va Google: un agente que te conoce
+
+El experimento no es una rareza, es la dirección que ha elegido Google. Business Insider ha [publicado un documento interno](https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11) que Liz Reid, responsable de Search, compartió en octubre de 2026 con parte de la plantilla. El plan para 2027 en adelante es convertir el buscador en un "agente de conocimiento personal" más proactivo, que conozca los intereses del usuario, su contexto, sus creadores favoritos y sus suscripciones, y que con el tiempo actúe en su nombre.
+
+El propio documento deja claro que, para funcionar, ese agente necesita acceso profundo a las apps, los datos y las preferencias de cada persona. Es decir, más de lo que medía Sussman, no menos. Y llega con presión económica: a finales de octubre la acción de Google cayó un 10 % tras no cumplir las previsiones de ingresos de Search del tercer trimestre, con la IA generando más búsquedas que nunca pero monetizándolas peor.
+
+Para el SEO lo leo así: si el buscador prioriza lo que el usuario ya sigue y lee, ser una de esas fuentes elegidas pesa cada vez más. Google ya ha empezado a darle forma con los **favoritos**, que unen las fuentes preferidas y los "seguir" de Discover en una única señal, y con el botón que puedes poner en tu web para que te añadan. Lo explico en [cómo conseguir visibilidad en Google Discover](https://emirodgar.com/google-discover-visibilidad).
+
 ## Qué haría yo
 
-Nada radical. Producto bueno, presencia donde está tu audiencia y una lista de correo propia. Y no apostar todo a un canal: Reddit dominaba las citas en muchas respuestas y de pronto cayó, sin avisar.
+Nada radical. Producto bueno, presencia donde está tu audiencia, una lista de correo propia y que tus lectores habituales te marquen como favorito en Google. Y no apostar todo a un canal: Reddit dominaba las citas en muchas respuestas y de pronto cayó, sin avisar.
 
 El SEO que mide una posición dejó de ser suficiente. El que construye marca, no.
 

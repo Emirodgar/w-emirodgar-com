@@ -5,7 +5,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 15/01/2019
-date_modified: 25/11/2026
+date_modified: 04/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -28,11 +28,7 @@ Este servicio está pensado para negocios que ya tienen una base SEO trabajada y
   "@context": "https://schema.org",
   "@type": "Service",
   "serviceType": "Estrategia SEO",
-  "provider": {
-    "@type": "Person",
-    "name": "Emilio Rodríguez García",
-    "url": "https://emirodgar.com"
-  },
+  "provider": { "@id": "https://emirodgar.com/#person" },
   "areaServed": [
     { "@type": "Country", "name": "España" },
     { "@type": "Country", "name": "México" },

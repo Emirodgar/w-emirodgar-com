@@ -8,7 +8,7 @@ feed: 1
 folder: geo
 author: Emirodgar
 date: 06/11/2023
-date_modified: 09/11/2026
+date_modified: 09/12/2026
 permalink: bloquear-rastreador-ia
 
 ---
@@ -65,9 +65,29 @@ Además de los dos antes expuestos, podemos seguir las mismas instrucciones para
 ## Bloquear el acceso a SGE (búsqueda generativa de Google)
 
 En este caso ya no estamos hablando de un chatbot sino de la búsqueda generativa de Google, una respuesta de inteligencia artificial que se incluye directamente en la página de resultados.
-Por desgracia esta respuesta se basa en el rastreo e indexación del robot principal de Google, por lo que no hay manera de evitar su acceso a no ser que no queramos aparecer en Google.
+Esta respuesta se basa en el rastreo e indexación del robot principal de Google, así que durante mucho tiempo no había manera de salir de ella sin salir también de Google. Eso ya no es así (te lo cuento justo debajo).
 
 > **Actualización (octubre de 2026):** la [guía GEO 2027 de GDdash](https://gddash.com/geo-optimization-guide/) remite a un [control de inclusión de IA generativa en Search Console](https://support.google.com/webmasters/answer/16908024), que documenta Google y que puede heredarse entre propiedades. No lo he probado, así que revisa su documentación antes de tocar nada. Es una decisión distinta de la indexación y de `Google-Extended`, y conviene tomarla con quien decida la política de contenidos, no como un ajuste técnico más. Para que te hagas una idea de lo que cuesta, hay un [experimento real de Zyppy](https://signal.zyppy.com/p/we-opted-out-of-google-ai-search) con los datos de un solo sitio, que cuento en [Google AI Mode, qué es y qué puedes hacer como SEO](https://emirodgar.com/google-ai-mode-seo).
+
+### Los cinco controles que documenta Google (diciembre de 2026)
+
+Google ha publicado una página que [reúne todos los controles de uso de tu contenido en su IA generativa](https://developers.google.com/search/docs/fundamentals/gen-ai-controls?hl=es). Lo primero que aclara es la diferencia entre los dos usos que hace de lo que rastrea: el **entrenamiento** (enseñar a los próximos modelos de Gemini antes de desplegarlos) y la **fundamentación** (consultar su índice en el momento de responder, lo que llamamos RAG, y enlazar las páginas que respaldan la respuesta). Son pasos independientes, y por eso hay controles distintos:
+
+| Control | Dónde se configura | Qué hace |
+|---|---|---|
+| Control de IA generativa de la Búsqueda | Ajustes de Search Console | Decide si tu contenido se usa para fundamentar o se muestra en AI Overviews, Modo IA y la IA de Discover. No afecta al entrenamiento ni al posicionamiento en el resto de la Búsqueda. |
+| `Google-Extended` | `robots.txt` | Limita el uso para entrenar y fundamentar productos de IA fuera de la Búsqueda, como la app de Gemini. No es factor de posicionamiento. |
+| `GoogleOther` | `robots.txt` | Frena al rastreador genérico que Google usa para fines que no son de la Búsqueda, como investigación. |
+| `nosnippet`, `data-nosnippet`, `max-snippet` | HTML o cabecera `X-Robots-Tag` | Controlan qué texto puede mostrarse en la Búsqueda, incluidas las funciones de IA. `nosnippet` y `max-snippet` además evitan que ese contenido entre como dato directo en AI Overviews y Modo IA. |
+| `noindex` | HTML o cabecera `X-Robots-Tag` | Sacas la página de Google entero, IA incluida. |
+
+Lo que yo saco de aquí:
+
+- **Si quieres salir de AI Overviews y Modo IA sin salir de Google, la herramienta es la de Search Console**, no `robots.txt`. Bloquear `Google-Extended` no te quita de las respuestas de la Búsqueda.
+- **Si solo te preocupa que se use un fragmento concreto**, `data-nosnippet` en ese bloque es mucho menos drástico que tocar toda la web. Lo malo es que también desaparece del snippet clásico.
+- **Ojo con los favoritos.** Para que tu sitio pueda aparecer destacado como favorito en el Modo IA, Google exige que esté incluido en sus funciones de IA generativa. Salirte tiene más coste del que parece.
+
+Mi recomendación no cambia: casi ninguna web gana saliendo de la IA de Google. Pero ahora la decisión es limpia y se puede tomar sección por sección de la estrategia, no a ciegas.
 
 Además de bloquear a los rastreadores de chatbots e inteligencias artificiales, existen [listados de robots spam](https://emirodgar.com/listado-robots-bloquear) que consumen nuestros recursos ni aportarnos ningún valor. Os recomiendo bloquearlos.
 

@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 13/11/2026
+date_modified: 09/12/2026
 folder: geo
 permalink: geo-ecommerce
 
@@ -113,6 +113,24 @@ Mide también cada cosa por separado: los resultados de un feed o de una campañ
 - **En Merchant Center**, la calidad y completitud de atributos de tu feed, y el informe de IA si tu mercado lo tiene.
 - **En GA4**, el tráfico y la conversión de fuentes de asistentes. Cómo montarlo está en [cómo medir tu visibilidad en la IA](https://emirodgar.com/medir-visibilidad-ia).
 - **Con una batería de prompts de producto**, etiquetados por tipo de compra (comparativa, recomendación por presupuesto, caso de uso), repetidos varias veces y con línea base. Una medición suelta no es un dato.
+
+### Lo que hicieron los agentes en el Black Friday de 2026
+
+Dos fuentes recientes dan una idea de cómo se usa ya la IA para comprar, las dos de EE. UU.
+
+Microsoft Clarity [analizó 979 tiendas](https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/) (las de su base con más tráfico de agentes) entre el 18 y el 30 de noviembre:
+
+- **Las sesiones de agentes crecieron más que las humanas** en la semana de Acción de Gracias (+23 % frente a +16 %), con el pico el sábado 28, igual que las personas.
+- **Casi no compran.** Solo 1 de cada 500 sesiones de agente incluyó una compra detectada. Por agente, Copilot (0,90 %) y Claude (0,71 %) tuvieron las tasas más altas, con poco volumen; Meta (0,20 %) y OpenAI (0,17 %) concentraron la mayoría de las compras por pura cantidad.
+- **Miran otras cosas que las personas.** Los agentes se fueron a electrónica (Apple, Samsung, Sony, LG) y las personas a ropa. Apple fue la marca más consultada por agentes, y sus sesiones subieron un 82 % el Black Friday.
+
+Y Google [compartió las tendencias](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) de su buscador y de Gemini:
+
+- Las búsquedas de "política de devoluciones para pedidos online" crecieron más de un 5.000 % interanual.
+- En Gemini subieron los prompts del tipo "¿es buena oferta?" (+190 %), "¿merece la pena?" (+165 %) y "¿es de fiar esta marca?" (+160 %), y casi se duplicaron los que fijan un precio máximo.
+- Más de la mitad de las peticiones de ideas de regalo incluían a quién iba dirigido, sus gustos o el presupuesto.
+
+Mi lectura para una tienda: el agente todavía no compra, investiga y compara, y lo que compara es lo que tú publicas. Política de devoluciones clara y fácil de encontrar, stock real, precio al día y fichas que respondan a "para quién es" y "por qué merece la pena". Es lo mismo que cuento arriba sobre el feed, pero el Black Friday lo ha puesto en cifras. Si usas Clarity, su panel de actividad de agentes te dice qué agentes entran y si llegan al checkout, que es la forma de comprobarlo en tu caso.
 
 ## Lo que no haría
 

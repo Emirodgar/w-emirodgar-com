@@ -6,7 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 28/11/2026
-date_modified: 28/11/2026
+date_modified: 04/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -20,11 +20,7 @@ permalink: consultor-seo-automocion
   "@context": "https://schema.org",
   "@type": "Service",
   "serviceType": "Consultoría SEO para automoción y renting",
-  "provider": {
-    "@type": "Person",
-    "name": "Emilio Rodríguez García",
-    "url": "https://emirodgar.com"
-  },
+  "provider": { "@id": "https://emirodgar.com/#person" },
   "areaServed": { "@type": "Country", "name": "España" },
   "description": "Consultoría SEO para marcas de automoción, financieras de marca y operadores de renting y alquiler de coches: arquitectura de URLs por modelo, SEO técnico, contenido de decisión y visibilidad en buscadores de IA."
 },

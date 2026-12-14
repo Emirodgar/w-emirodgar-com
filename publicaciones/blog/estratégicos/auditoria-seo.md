@@ -5,7 +5,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 04/08/2025
-date_modified: 11/09/2026
+date_modified: 04/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -29,11 +29,7 @@ Obtendrás un análisis profundo y accionable que transforma datos en **decision
   "@context": "https://schema.org",
   "@type": "Service",
   "serviceType": "Auditoría SEO",
-  "provider": {
-    "@type": "Person",
-    "name": "Emilio Rodríguez García",
-    "url": "https://emirodgar.com"
-  },
+  "provider": { "@id": "https://emirodgar.com/#person" },
   "areaServed": [
     { "@type": "Country", "name": "España" },
     { "@type": "Country", "name": "México" },
