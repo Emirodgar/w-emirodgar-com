@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 01-10-2026
-date_modified: 09/12/2026
+date_modified: 16/12/2026
 folder: geo
 permalink: informe-ia-generativa-search-console
 
@@ -55,6 +55,12 @@ También conviene saber cómo es una evolución normal para no dar la voz de ala
 ![Evolución diaria de impresiones en el informe de IA generativa de Search Console entre julio y octubre de 2026, con 1,28 millones de impresiones en total](https://emirodgar.com/cdn/images/posts/search-console-impresiones-informe-ia-generativa.png){:class="img-responsive"}
 
 Se ven dos cosas. La primera, una tendencia al alza: se pasa de unas 12.000 impresiones diarias a mediados de julio a rondar las 15.000-20.000 en octubre, hasta sumar 1,28 millones en el periodo. La segunda, un patrón semanal muy marcado, con valles y picos que se repiten cada pocos días, y algún pico puntual aislado como el de principios de agosto. Por eso una bajada de un día no significa nada, y lo que hay que vigilar es que la tendencia se rompa durante varios días seguidos.
+
+La tendencia también se puede romper hacia arriba. Este es el mismo informe en otro sitio, entre septiembre y diciembre de 2026: impresiones casi planas durante dos meses y, a partir del 14 de noviembre, una subida fuerte que se mantiene. Coincide con la [core update de noviembre](https://emirodgar.com/google-core-update):
+
+![Informe de IA generativa de Search Console con impresiones casi planas entre septiembre y principios de noviembre de 2026 y una subida fuerte y sostenida a partir del 14 de noviembre, coincidiendo con la core update](https://emirodgar.com/cdn/images/posts/search-console-ia-generativa-subida-core-update.png){:class="img-responsive"}
+
+Lo que quiero destacar es que ese crecimiento no se gana el día del cambio de algoritmo. Llega a las webs que ya estaban preparadas para aprovecharlo: con contenido citable, bien estructurado y sin problemas de rastreo. Por eso el trabajo de [GEO](https://emirodgar.com/que-es-geo) hay que hacerlo antes de que Google mueva ficha, no después.
 
 Si operas en varios mercados, te interesa saber que los informes de rendimiento de Search Console ya permiten [seleccionar varios países a la vez en el filtro de país](https://emirodgar.com/datos-gsc-ga4). Así puedes agrupar, por ejemplo, España y México y ver su rendimiento combinado en lugar de ir país por país. Durante meses lo que faltaba, como se quejaba Barry Schwartz en Search Engine Roundtable, eran los clics en el informe de IA. Ya están (ver [novedades](#novedades-diciembre-2026)).
 

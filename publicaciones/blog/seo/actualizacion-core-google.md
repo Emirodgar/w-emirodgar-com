@@ -9,7 +9,7 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 27/01/2022
-date_modified: 09/12/2026
+date_modified: 16/12/2026
 permalink: google-core-update
 
 --- 
@@ -78,6 +78,12 @@ Lo que salió perdiendo:
 - **Datos desactualizados o poco precisos**, sobre todo en temas YMYL.
 
 Tres detalles más para analizar tus datos. El 12 de noviembre Google lanzó Gemini 4 Hydrogen en la búsqueda, así que hay sitios que mantuvieron posiciones y perdieron clics porque la respuesta de IA mejoró, no por la core update: separa una cosa de la otra mirando posiciones e impresiones, no solo clics. Una caída por core update ahora se nota en los resultados clásicos, en AI Overviews, en el Modo IA y en Gemini a la vez, porque todos se apoyan en la misma búsqueda. Y las herramientas de visibilidad tardaron más en reflejar el cambio porque Google está devolviendo resultados "envenenados" a los scrapers, así que Search Console sigue siendo la fuente de referencia.
+
+Una core update no solo quita: también reparte. Este es el informe de IA generativa de Search Console de un sitio con el que trabajo, con los últimos tres meses. Durante septiembre y octubre las impresiones en las funciones de IA de Google son casi planas y, a partir del 14 de noviembre, en plena core update, se multiplican y se quedan en ese nuevo nivel:
+
+![Informe de IA generativa de Search Console con impresiones casi planas entre septiembre y principios de noviembre de 2026 y una subida fuerte y sostenida a partir del 14 de noviembre, coincidiendo con la core update](https://emirodgar.com/cdn/images/posts/search-console-ia-generativa-subida-core-update.png){:class="img-responsive"}
+
+Ese salto no se consigue durante la actualización, sino antes. Cuando Google cambia el algoritmo, se lleva la visibilidad quien ya tenía la página preparada: contenido propio que no es commodity, la respuesta arriba, datos estructurados y una web que se rastrea sin problemas. Es el trabajo que explico en [qué es GEO](https://emirodgar.com/que-es-geo) y en [cómo preparar tu web para los agentes de IA](https://emirodgar.com/preparar-web-agentes-ia). Si esperas a la core para ponerte a ello, llegas tarde.
 
 Un caso de Gabe que me gusta porque desmonta la idea de que solo cuenta el texto: un sitio hundido en la core de diciembre de 2025, en buena parte por formatos de anuncios muy agresivos, quitó esos anuncios, arregló problemas de experiencia y contenido, y se recuperó con fuerza en esta. Tardó casi un año, que es lo que dice la tabla de arriba.
 
