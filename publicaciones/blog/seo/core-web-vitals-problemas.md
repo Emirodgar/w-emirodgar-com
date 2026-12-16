@@ -8,7 +8,7 @@ feed: 1
 folder: seo
 layout: emirodgar_post
 date: 19/05/2021
-date_modified: 07/10/2026
+date_modified: 16/12/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: core-web-vitals-problemas
 
@@ -29,6 +29,29 @@ Hoy son tres, y para considerarlas buenas Google fija estos valores:
 INP sustituyó a FID (First Input Delay) en marzo de 2024. Si encuentras guías o informes que todavía hablan de FID, están desactualizados.
 
 A continuación vamos a ver algunos de los problemas a los que nos podemos enfrentar cuando trabajamos la optimización de las mismas.
+
+## Un INP malo sin JavaScript que lo explique: el caso de `:has()`
+
+Cuando el INP es malo, lo primero que se suele mirar es el JavaScript. Pero hay casos en los que el culpable es el CSS. El equipo de rendimiento de Shopify [lo documentó con una tienda real](https://performance.shopify.com/blogs/blog/how-swapping-a-css-selector-for-an-attribute-improved-mobile-inp-by-20) (artículo de Estela Franco): los toques en el cajón de filtros del móvil eran lentos, el 34 % pasaba de 200 ms, y apenas había script que culpar. En el p75 de sus datos de usuarios reales, cada toque gastaba 42 ms en procesar el evento y 123 ms en el retraso de presentación (estilos, maquetación y pintado).
+
+La causa era una sola regla CSS con `:has()`, el selector que permite dar estilo a un elemento según lo que contiene. Ponía en negrita la cabecera de la pestaña de filtros que contenía la categoría activa, y terminaba en `*` para aplicarse también a todo lo que había dentro. Combinada con otras reglas `:has()` ancladas en el `body`, hacía que Chrome recalculara los estilos de casi toda la página en cada toque: unos 7.700 elementos de 9.300, frente a 327 después del arreglo.
+
+El arreglo fue escribir el estado en un atributo de la pestaña desde el propio JavaScript que ya gestionaba el menú (cuatro líneas) y quitar el `:has()`. El resultado en móvil, comparando la semana anterior y la posterior:
+
+| Métrica (p75, móvil) | Antes | Después |
+|---|---|---|
+| INP en listados | 360 ms | 288 ms (-20 %) |
+| INP en búsqueda | 344 ms | 264 ms (-23 %) |
+| Retraso de presentación en el cajón | 123 ms | 75 ms (-39 %) |
+
+Lo que me llevo para cualquier auditoría:
+
+- **La señal de alarma.** Si el INP es alto, el retraso de presentación pesa mucho más que el procesado y en el fotograma largo casi no hay script, el problema es de renderizado, no de JavaScript.
+- **Dónde mirarlo.** En DevTools, pestaña Performance, graba la interacción y busca los bloques "Recalculate Style". El dato que importa es "Elements affected": si un clic que cambia un par de elementos recalcula media página, hay algo que amplifica el cambio.
+- **Qué reglas vigilar.** Las `:has()` ancladas en elementos grandes (`body`, `main`, un contenedor de toda la página) que dan estilo a cosas de dentro, las que acaban en `*` y las que dependen de clases genéricas como `.active` u `.open`, que cambian con cada interacción.
+- **Afecta sobre todo a Chrome y derivados.** En sus pruebas, Safari y Firefox apenas lo notaban, pero Chrome es justo el navegador del que salen los datos de campo de las Core Web Vitals.
+
+No es motivo para eliminar `:has()` de tu web. Una regla bien acotada en un elemento pequeño no da problemas. Lo que no conviene es pedirle a `:has()` un estado que tu código ya conoce: si el JavaScript sabe qué pestaña está activa, que lo escriba como atributo y el CSS lo lea de ahí.
 
 ## ¿Pueden ser los valores de las Core Web Vitals peores en Desktop que en Mobile?
 

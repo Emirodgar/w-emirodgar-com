@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 03-03-2025
-date_modified: 24/11/2026
+date_modified: 16/12/2026
 folder: seo
 permalink: eeat-seo
 
@@ -48,5 +48,21 @@ Por "personas reales" entiende profesionales con experiencia genuina: el médico
 - **Algo nuevo**: un dato, una pregunta o una conclusión que nadie ha publicado, y alguien que la firma.
 
 Ella lo aprendió con un cliente al que la actualización Medic de 2018 hundió por publicar a escala artículos de salud sin expertos visibles. La web se reconstruyó con médicos y revisores reales, y la recuperación llevó más de tres años. Aplicado a tu web: autores con nombre y biografía comprobable, revisión por quien sabe del tema y contenido que cuente algo que solo vosotros sabéis. Cuesta más que un atajo porque necesita tiempo de los expertos de la empresa y no solo del equipo SEO. Es lo que intento hacer en [mi propio perfil](https://emirodgar.com/emilio-rodriguez), y conecta con [usar IA sin perder la confianza del público](https://emirodgar.com/contenido-con-ia-como-usarlo-sin-perder-la-confianza-del-publico).
+
+## Cómo se nota la experiencia en una página (Hidden Gems)
+
+En 2023 Google anunció lo que llamó "Hidden Gems": dar más visibilidad a contenido con perspectivas auténticas, experiencia propia y un punto de vista personal, aunque venga de sitios con poca autoridad. Lo que más se comentó entonces fue la subida de Reddit y los foros, pero Cyrus Shepard [recuerda en su newsletter](https://signal.zyppy.com/p/hidden-gems-5-ways-smaller-sites) (10 de diciembre de 2026) que también sacó adelante a muchas webs pequeñas. Su ejemplo: para "best hiking boots for men", una búsqueda muy competida, una web con DR 15 salía entre GearLab y Amazon.
+
+Lo útil de su artículo es que convierte la "E" de experiencia en algo que se puede revisar página a página. Resumo sus cinco puntos con un ejemplo propio de cada uno:
+
+- **Experiencia vivida.** No "la bota tiene la puntera ancha", sino qué notaste después de cien kilómetros con ella, y con fotos tuyas, no de catálogo.
+- **Información que no sea commodity.** Si tu página repite lo que dicen las demás, no aporta nada. No se trata de decir algo totalmente distinto (dejarías de ser relevante), sino de añadir un dato, una observación o un ángulo propio, y contar cómo lo has obtenido.
+- **Pericia demostrada, no declarada.** Un recuadro de autor que dice "experto" no convence a nadie. Lo hacen el razonamiento, los casos límite y los errores que solo conoce quien ha trabajado el tema.
+- **Opinión propia.** Qué elegirías tú y por qué, con qué no estás de acuerdo, qué te hizo cambiar de idea.
+- **Esfuerzo visible.** Qué probaste, a quién preguntaste, qué datos recogiste. El esfuerzo que no se ve en la página no cuenta.
+
+Shepard cita también el trabajo de Olivier de Segonzac, que relaciona campos internos de Google como `smallPersonalSite` con este sistema. Es una investigación suya que no explica del todo de dónde salen los datos, así que yo lo tomaría como pista, no como prueba.
+
+La prueba que propone para revisar una página me parece la mejor parte: **quita todo lo que aporta la experiencia humana y mira cuánta información importante pierdes**. Si pierdes poco, la página no era muy humana, por muchas frases personales que le hayas añadido al final. Es lo mismo que defiende Lily Ray en el apartado anterior: la experiencia tiene que estar en el diseño del contenido desde el principio, no añadida como adorno.
 
 Si ya conoces estos conceptos y quieres ir más allá, te interesará ver [qué hay realmente detrás del E-E-A-T de Google](https://emirodgar.com/que-hay-realmente-detras-del-e-e-a-t-de-google) según las filtraciones de su API, o el [análisis de las 15.000 webs que Google considera más fiables](https://emirodgar.com/analisis-paginas-fiables-google), un buen ejemplo práctico de autoridad y confianza.

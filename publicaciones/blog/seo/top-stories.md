@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
-date_modified: 19/10/2026
+date_modified: 16/12/2026
 folder: seo
 permalink: top-stories
 
@@ -39,6 +39,21 @@ En el caso de los periódicos online -donde existe una gran frecuencia de public
 -   Se tienen que actualizar a medida que se crean nuevas noticias.
 -   Añadir los campos `<news:title>`,  `<news:publication>` y `<news:publication_date>`, como mínimo.
 -   Es importante que la etiqueta `<news:publication>` refleje el mismo nombre escrito, exactamente como lo declarado en el Centro de Editores. Es sensible a las mayúsculas.
+
+## Lo que enseñó el Black Friday de 2026 sobre Top Stories
+
+Los picos de búsqueda de pocos días son donde mejor se ve qué funciona en el carrusel. NewzDash [analizó quién ganó Top Stories, AI Overviews y Discover](https://www.newzdash.com/guide/black-friday-seo-2026-who-won-google-top-stories-ai-overviews-and-discover) en el Black Friday de 2026 en EE. UU., y sus conclusiones sirven para cualquier evento previsible (rebajas, elecciones, un partido importante):
+
+-   **Una página en directo nueva cada día, con su propia URL fechada.** Las URL diarias de CNN y NBC News se llevaron el 55 % y el 56 % de su visibilidad en Top Stories. Mantener una sola página de ofertas toda la semana no funcionó igual.
+-   **La etiqueta LIVE pesa.** Los resultados en directo fueron el 15 % de los resultados de Top Stories y se quedaron con el 22 % de la visibilidad. Si usas `LiveBlogPosting`, mantenla válida mientras dure la cobertura.
+-   **Llegar indexado antes del pico.** El interés de búsqueda pasó de 39 en Acción de Gracias a 100 el viernes y cayó a 34 el sábado. Lo que se publica el mismo día del pico llega tarde.
+-   **Cubrir muchas búsquedas, no una.** Yahoo ganó apareciendo en el 61 % de las palabras clave del evento; ningún otro medio pasó del 45 %.
+-   **Responder lo práctico.** Horarios, devoluciones y envíos fueron el 17,5 % de las búsquedas en tendencia, y una guía de qué abría y qué no en Acción de Gracias fue la segunda URL más visible ese día.
+-   **Tener escrita la noticia del resultado antes de que lleguen las cifras.** La pieza de CNBC sobre el gasto total se llevó el 5,5 % de Top Stories el día siguiente, la cuota más alta de una sola URL en todo el periodo.
+-   **Medir aparte los carruseles dentro de AI Overviews.** Ahí estuvo el 31 % de la visibilidad de Top Stories, y la cuota de NBC News en esos carruseles duplicaba la que tenía en los normales. Si solo miras el carrusel clásico, te pierdes un tercio.
+-   **Vídeo, sobre todo para Discover.** Había vídeo en el 51-62 % de las páginas de resultados, YouTube se llevó el 66 % de esa visibilidad y en Discover el vídeo acaparó el 85 %. Sobre ese canal tienes más en [cómo conseguir visibilidad en Google Discover](https://emirodgar.com/google-discover-visibilidad).
+
+Mi lectura: es un análisis de un proveedor y de un único evento en EE. UU., pero confirma lo que he visto en medios. Top Stories premia a quien planifica la cobertura con días de antelación, renueva la URL cuando la noticia cambia y responde a lo que el usuario necesita resolver ese día. La técnica que hay detrás (indexación rápida, sitemap de noticias y datos estructurados correctos) la cuento en [cómo posicionar tu sitio para un evento anual](https://emirodgar.com/seo-evento-anual) y en [datos estructurados para periódicos](https://emirodgar.com/datos-estructurados-periodico).
 
 ## Google News también incorpora IA (octubre 2026)
 

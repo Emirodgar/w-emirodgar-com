@@ -42,6 +42,43 @@ Dos detalles técnicos que evitan sustos al leer los datos. Una impresión en IA
 
 Cómo lo usaría yo: mira primero las páginas con CTR alto desde IA para entender qué tienen en común, después las que suben, y comprueba si la subida se sostiene o es un pico estacional. Y cruza los grupos de consultas con tu mapa de temas: si un tema que esperabas no aparece, ahí tienes el hueco.
 
+### Desde el 9 de diciembre, también en la API {#api-ia-generativa}
+
+Una semana después, Google [llevó estos datos a la API de Search Console](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms?hl=es). Para quien trabaja con dashboards es la novedad que más tiempo ahorra:
+
+- **Un parámetro nuevo, `scope`.** Si en la consulta a la API Search Analytics le das el valor `generativeAi`, devuelve clics, impresiones y CTR de las funciones de IA generativa, los mismos que ves en el informe. Sin ese parámetro todo sigue funcionando igual, así que no rompe ninguna integración.
+- **Histórico desde el 18 de mayo de 2026**, para web, web multimodal y Discover.
+- **Sin consultas ni posición media**, igual que en la interfaz. Puedes agrupar por página, país, dispositivo o fecha.
+- **Sin filas cuando no hay datos.** Si una propiedad no tiene impresiones en IA en el periodo, la respuesta llega vacía, como ya pasaba con Discover y News. Conviene tenerlo en cuenta para no confundir un hueco con un error.
+- **Propiedades de plataforma en la API.** Las cuentas de YouTube, Instagram, TikTok o X vinculadas aparecen en `sites.list` con el prefijo `sc-creator-profile:` y con un objeto `platformProperty` que indica la red y el nombre de la cuenta. También entran en la exportación masiva a BigQuery.
+
+Una consulta mínima para sacar las páginas con más impresiones en IA de un mes sería así:
+
+```json
+{
+  "startDate": "2026-11-01",
+  "endDate": "2026-11-30",
+  "type": "web",
+  "scope": "generativeAi",
+  "dimensions": ["page"],
+  "rowLimit": 10
+}
+```
+
+La consecuencia práctica para el método que cuento más abajo: ya no dependes de la exportación manual de 1.000 filas, que en webs grandes era solo una muestra. Con la API puedes paginar y sacar todas las páginas, y programar la extracción cada semana para vigilar las caídas de las que hablo justo después.
+
+### Lo que dicen los primeros datos agregados (270 dominios)
+
+Amsive [revisó el informe de IA generativa de 270 dominios de EE. UU.](https://www.amsive.com/insights/seo/googles-generative-ai-report-a-270-domain-review/) de 13 sectores, entre junio y noviembre de 2026. Lo hicieron con la exportación manual (las 1.000 páginas principales de cada dominio, antes de que existiera la API), así que ellos mismos lo tratan como datos orientativos. Lo que más me ha llamado la atención:
+
+- **La IA gana peso porque cae todo lo demás.** Su cuota de clics sobre el total de la búsqueda web pasó del 11,6 % al 14,4 %, y la de impresiones del 14,0 % al 22,1 %. Pero los clics desde IA solo crecieron un 1,7 %, mientras los clics totales de búsqueda bajaron un 18 %. Si alguien te enseña que la IA "ya es el 14 % de tus clics", pregunta qué ha pasado con el 86 % restante.
+- **El CTR desde IA es muy inestable**, incluso dentro de un mismo sector. Antes de fijar un KPI de CTR en IA, yo miraría unos cuantos meses de datos propios.
+- **Hacer clic necesita un motivo.** El CTR medio desde IA fue del 0,97 %, pero las páginas de eventos y webinars llegaron al 3,87 %, los directorios al 2,32 % y las calculadoras al 1,70 %. Son páginas que ofrecen algo que la respuesta no puede darte: inscribirte, encontrar un proveedor o calcular tu caso.
+- **Casi todo el clic es móvil:** el 79,8 % de los clics desde IA, con el 53,9 % de las impresiones.
+- **Las URL con parámetros se quedan atrás.** Casi cuatro de cada cinco URL con parámetros tuvieron menos de 600 impresiones en IA en todo el periodo, y los PDF también salieron peor parados (86,4 %). Si ves versiones con `utm_` en el informe, revisa a cuál apuntan tus enlaces internos y cuál elige Google como canónica: puedes estar repartiendo impresiones entre copias de la misma página.
+
+Lo que comparto de sus conclusiones es la advertencia final: con tantos datos nuevos es fácil acabar montando un cuadro de mando enorme que no explica nada. Yo usaría los datos agregados para seguir la tendencia y reservaría el detalle por página para investigar problemas concretos. Para la parte de CTR y clics perdidos, lo amplío en [zero-click y caída del CTR con la IA](https://emirodgar.com/zero-click-caida-ctr-ia).
+
 Aun así, para el autor es útil porque es dato de primera mano de la interfaz de IA más usada del mundo. Eso sí, hay que cruzarlo con más cosas.
 
 Y hay otra razón para abrirlo con cierta frecuencia. Como el informe solo te da impresiones, una caída es casi la única señal de que algo ha cambiado: puede ser algo de tu web, del rastreo o de cómo Google muestra la IA, y el informe no te dirá cuál. Así se ve una caída de impresiones en el informe de IA generativa:
@@ -82,7 +119,7 @@ La consecuencia práctica es que una "posición 1" en una AI Overview no equival
 
 La idea es calcular una puntuación de 0 a 100 por cada sección de la web (subcarpeta) combinando cuatro datos:
 
-1. **Visibilidad (V):** impresiones de IA por sección, a partir de la exportación de páginas del informe. Ojo: la exportación se corta en 1.000 filas, así que en webs grandes es una muestra. Conviene comprobar qué parte del total representa.
+1. **Visibilidad (V):** impresiones de IA por sección, a partir de la exportación de páginas del informe. Ojo: la exportación se corta en 1.000 filas, así que en webs grandes es una muestra. Conviene comprobar qué parte del total representa, o sacar los datos [desde la API](#api-ia-generativa), que ya no tiene ese límite.
 2. **Sustitución (S), opcional:** qué porcentaje de tus consultas importantes activa una AI Overview. No dice que se haya perdido un clic, solo que estás expuesto.
 3. **Dependencia de tráfico (T):** qué parte de las sesiones de esa sección viene de búsqueda orgánica.
 4. **Valor comercial (C):** cuánto negocio genera esa sección. Una sola métrica (ingresos, suscripciones, leads) y la misma para todas.

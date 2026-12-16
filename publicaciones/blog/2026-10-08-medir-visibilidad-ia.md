@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 14/12/2026
+date_modified: 16/12/2026
 folder: geo
 permalink: medir-visibilidad-ia
 
@@ -125,6 +125,25 @@ Tómalo como señal de planificación, no como medición exacta: Microsoft avisa
 Wil Reynolds añade un matiz que casa con la vigilancia de la exactitud: en buscadores, aparecer en la primera página se interpretaba como "este sitio es bueno o creíble". En IA puedes **aparecer y ser antirrecomendado**. Su ejemplo: ChatGPT sugirió mirar "más allá de Airbnb y VRBO", de modo que ambas marcas eran visibles en la respuesta y ninguna era recomendada. Un porcentaje de visibilidad sin una lectura de cómo se te menciona (recomendada, citada de pasada o desaconsejada) puede darte una falsa sensación de éxito. Por eso, al revisar las respuestas de tu panel de prompts, anota también el **tono** de la mención y no solo si sales.
 
 Otra idea suya, que conviene tratar como hipótesis de trabajo y no como regla, es la de la credibilidad previa: la IA, igual que las personas, tiene marcas "grabadas" de antemano. Si le pides una marca de relojes de lujo, ya tiene nombres en la cabeza antes de buscar. Su ejemplo es Banana Republic, que según él sale en el top 10 de Google para "ethical jeans" y casi nunca en la respuesta de la IA, que ya trae sus propias marcas antes de lanzar ninguna búsqueda. Es una observación suya, no un estudio, pero encaja con lo que mide Ahrefs sobre la poca frecuencia con la que ChatGPT busca en la web, que cuento en [el post del query fan-out](https://emirodgar.com/contenido-citable-query-fan-out).
+
+### Cambiar de idioma cambia la recomendación
+
+Si solo mides en un idioma, solo sabes cómo te va en ese idioma. En Search Engine Journal [repitieron la misma pregunta de compra cientos de veces](https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/) en inglés, árabe, persa, chino simplificado y ruso (sobre todo con Claude, con comprobaciones en ChatGPT y Gemini), y la marca recomendada cambiaba según el idioma. Lo interesante es lo que descartaron:
+
+- **No es que el modelo sepa cosas distintas.** Preguntando por qué es conocida British Airways, los datos que daba eran los mismos en los cinco idiomas. Lo que cambiaba era el tono: en inglés todas las respuestas incluían críticas a la aerolínea, en persa solo siete de cuarenta.
+- **No es la ubicación de la búsqueda.** Con búsqueda web activada, cambiar el país (Reino Unido o Rusia) no movió las recomendaciones.
+- **Sí es cómo pondera los criterios.** Con una pregunta sobre vuelos de Londres a Tenerife que mezclaba fiabilidad, comodidad, precio y experiencia, British Airways apenas ganaba en ruso (0 %). Al quitar el precio de la pregunta pasaba al 85 %. En cada idioma el modelo daba un peso distinto al precio.
+- **Y el idioma de búsqueda varía.** A veces el modelo buscaba en el idioma del usuario y a veces en inglés. En árabe y persa siguió recomendando con el nombre antiguo un hotel que había cambiado de marca en 2024, probablemente porque el cambio aún no estaba recogido en webs en esos idiomas.
+
+El autor apunta una explicación que él mismo presenta como hipótesis: en los idiomas con menos datos de entrenamiento, el modelo es menos seguro y más cambiante. Llegó a negarse a recomendar una aerolínea en persa en 39 de 40 respuestas a una pregunta que en los otros idiomas respondía sin dudar.
+
+Lo que aplicaría si tu negocio trabaja en varios idiomas o mercados:
+
+- **Mide cada idioma por separado**, con la misma pregunta traducida y varias repeticiones, y compara la tendencia de unas semanas, no un porcentaje suelto. En sus propias pruebas, la misma pregunta en árabe pasó del 52,5 % al 10 % de recomendaciones en menos de una semana.
+- **Separa mención, lista corta y recomendación.** En ruso, British Airways entraba entre las tres opciones en 38 de 40 respuestas y no era la elegida en ninguna. En persa entraba en menos (35), pero ganaba en 23. Si solo cuentas menciones, sacarías la conclusión contraria.
+- **Localiza, no traduzcas.** Si en un mercado el precio pesa más, tu contenido en ese idioma tiene que responder a eso, no ser una copia traducida del español. Es lo mismo que cuento en mi trabajo como [consultor SEO internacional](https://emirodgar.com/consultor-seo-internacional).
+
+El coste no es una excusa: según el autor, 200 respuestas (una pregunta, 40 veces, en cinco idiomas) cuestan unos 2,50 dólares con una API de respuestas de LLM.
 
 ## 5. Negocio: la única capa que paga las facturas
 

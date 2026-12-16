@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 30-09-2026
-date_modified: 27/10/2026
+date_modified: 16/12/2026
 folder: seo
 permalink: actualizar-fecha-modificacion-contenido
 
@@ -24,6 +24,17 @@ Porque es una señal para dos públicos distintos:
 - **Para Google.** Google [recomienda](https://developers.google.com/search/docs/appearance/publication-dates) mostrar una fecha visible en la página e indicarla también en datos estructurados (`datePublished` y `dateModified`). Los sistemas de Google combinan varias señales para decidir qué fecha enseñar, y una de ellas es la que declaras tú.
 
 Justo por eso no conviene jugar con ella. En esa misma documentación Google pide que no se actualice la fecha de forma artificial si no se ha modificado el contenido de manera significativa. Es mi suposición, pero una fecha que cambia sin que cambie nada debajo acaba restando confianza, no sumando.
+
+### Las directrices de los evaluadores ya lo dicen por escrito (diciembre de 2026)
+
+Lo que antes era una recomendación de la documentación ahora también está en las [directrices para los evaluadores de calidad](https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/). La versión del 10 de diciembre de 2026 (189 páginas, frente a las 182 de septiembre de 2025) añade una sección, la 9.4, dedicada a las páginas con contenido desactualizado. Lo que me parece relevante para este tema:
+
+- **Las páginas con fechas falsas que hacen pasar contenido viejo por nuevo se valoran como Low o Lowest.** Es la primera vez que aparece de forma tan explícita. La versión anterior solo comentaba de pasada que algunas webs muestran siempre la fecha del día, sin decir cómo valorarlas.
+- **Actualizar no convierte una página en buena.** El texto dice que una actualización frecuente no hace que una página sea de calidad alta, y que una página que nunca se actualiza no es de calidad baja por eso.
+- **Depende del propósito de la página.** Una portada de un medio, una página de contacto o una guía médica necesitan estar al día. Una noticia o un artículo publicado en una fecha concreta, no: se publica y se queda así.
+- **Lo antiguo puede seguir valorándose alto** si se ve que no está actualizado, cumplía el nivel cuando se publicó y el lector tiene contexto suficiente para no confundir información pasada con la actual.
+
+Dos matices para no sacarlo de quicio. Los evaluadores no deciden posiciones: Google usa sus valoraciones para comprobar si sus sistemas funcionan como espera. Pero que lo escriban en las directrices te dice qué consideran engañoso, y una fecha maquillada ya entra ahí. Para un blog como este la lectura es sencilla: un post fechado no necesita que le cambies la fecha para seguir siendo válido, y si lo actualizas, que la fecha nueva responda a un cambio real.
 
 ## Mi regla: en torno al 20% del contenido
 

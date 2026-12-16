@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 09/12/2026
+date_modified: 16/12/2026
 folder: geo
 permalink: geo-ecommerce
 
@@ -80,6 +80,17 @@ Lo más útil para quien lleva un ecommerce es lo que viene después: Google anu
 
 Dos cosas que me quedo. Primera, el reparto de papeles es el mismo que en Universal Cart: la conversación ocurre en Google y la venta es tuya, con lo que eso implica en soporte y devoluciones. Segunda, el trabajo previo no cambia: títulos, precios, stock y atributos del feed correctos, porque son lo que cualquiera de estas superficies leerá primero. Y si tienes Shopify y vendes en Canadá, comprueba en tu tienda si cumples los requisitos, porque la fase inicial es solo para algunos comercios seleccionados y no para todos.
 
+### Diciembre de 2026: UCP llega a YouTube Ads y a las plataformas de ecommerce
+
+Un mes después, Google [amplió el checkout con UCP](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) en dos direcciones:
+
+- **A los anuncios de YouTube.** Funciona dentro de las campañas Demand Gen y Performance Max, gestionadas desde Google Ads o Display & Video 360. Los productos salen de tu feed de Merchant Center, así que lo que ve quien mira el vídeo es tu catálogo y tu stock.
+- **A las plataformas donde ya vende la tienda.** Shopify lo abre a todos los comercios elegibles de EE. UU., Canadá y Australia. Hay integraciones en marcha con BigCommerce, Salesforce y Stripe, y Google anuncia que PayPal y WooCommerce llegarán más adelante, sin fecha.
+
+Se mantiene lo mismo que antes: el comercio sigue siendo el vendedor oficial y conserva la relación con el cliente. Google añade funciones como pasar el carrito a la web de la tienda (Cart Transfer) o vincular la cuenta del cliente (Identity Linking), y dice que llevará UCP a más categorías y a las tareas de Gemini.
+
+Lo que cambia para una tienda en España es poco a corto plazo: ninguno de los tres países es el nuestro y no hay calendario para Europa. Pero la parte de WooCommerce me parece la más relevante, porque es la plataforma de muchas tiendas pequeñas y medianas de aquí. Cuando llegue, la integración será un plugin; lo que no traerá hecho es el feed. Lo de siempre: tener Merchant Center limpio es lo que te dejará activarlo el día que esté disponible.
+
 ## Qué revisaría en una tienda
 
 **1. El feed, antes que nada.** Los fallos más habituales en un feed:
@@ -87,11 +98,13 @@ Dos cosas que me quedo. Primera, el reparto de papeles es el mismo que en Univer
 - **Identificadores** (GTIN, marca, MPN) ausentes o incorrectos.
 - **Títulos** que no dicen lo que es el producto ni sus atributos clave.
 - **Atributos incompletos**: talla, color, material, compatibilidad.
-- **Precio y stock desactualizados**. Un asistente que recomienda algo agotado o a otro precio genera desconfianza, y encima es una forma de [que la IA repita información falsa sobre tu marca](https://emirodgar.com/ia-informacion-erronea-marca).
+- **Precio y stock desactualizados**. Un asistente que recomienda algo agotado o a otro precio genera desconfianza, y encima es una forma de [que la IA repita información falsa sobre tu marca](https://emirodgar.com/ia-informacion-erronea-marca). Microsoft lo resume con un ejemplo en su [repaso del GEO en 2026](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works): si ayer un producto costaba 18 dólares y hoy 32 más 5 de envío, deja de cumplir el presupuesto que el usuario le dio al agente. En una búsqueda clásica un precio desactualizado te cuesta un clic; en la decisión de un agente, la venta. Para Bing y otros buscadores compatibles, [IndexNow](https://www.indexnow.org/) sirve para avisar de que una página ha cambiado, aunque no garantiza que se vuelva a rastrear al momento.
 
 **2. Coherencia entre feed, web y datos estructurados.** El mismo producto debe decir lo mismo en los tres sitios. Los datos estructurados tienen que coincidir con lo visible, como explico en [datos estructurados y la IA](https://emirodgar.com/datos-estructurados-seo-llm).
 
 **3. La ficha de producto como complemento.** El feed y el schema tienen límites de caracteres y no recogen matices: compatibilidades, condiciones de uso, devoluciones. Lo desarrollo en [¿sigue importando el copy de las páginas de producto?](https://emirodgar.com/copy-pagina-producto-ia). Y evita copiar la misma descripción palabra por palabra en tu web y en un marketplace.
+
+En ese mismo repaso, Microsoft lo explica con otro caso: alguien pide a un agente un juguete silencioso para su gato, por menos de 30 dólares y que llegue antes del fin de semana. El agente no lee la ficha entera, recupera fragmentos. Si la ficha dice "juguete silencioso" y más abajo aclara que en suelo de baldosa se oye, el agente puede quedarse solo con la primera parte. La recomendación es poner la condición junto a la afirmación: "silencioso sobre alfombra, se oye en suelos duros". Lo mismo vale para compatibilidades, tallas o requisitos de uso. Y en su ejemplo el agente acaba sin comprar nada, porque no puede comprobar el plazo de entrega. Cuando falta un dato, un agente bien hecho prefiere no recomendar.
 
 **4. Opiniones y fuentes de terceros.** LLM Pulse analizó 391.073 citas en preguntas de compra en EE. UU. (septiembre de 2026): los grandes retailers juntos solo se llevaban el 2,9 % de las citas, y Reddit y YouTube recibían 3,6 veces más que todos ellos. En todo el periodo, ChatGPT citó amazon.com 6 veces; casi toda la visibilidad de Amazon en IA venía de Google (AI Mode y AI Overviews generaban el 69,1 % de las citas del panel). La IA recomienda a partir de reseñas, comparativas y webs de marca, más que de catálogos. Es un panel de un proveedor y de un solo mercado. Además, en retail, el análisis de Prosperity Media sobre Australia midió que el 39,3 % de las citas eran listados de terceros y solo el 1,1 % del sitio de la marca. Lo cuento con sus cautelas en [las fuentes que alimentan las citas de la IA](https://emirodgar.com/wikipedia-podcasts-reddit-citas-ia). Reseñas, comparativas y guías de terceros pesan.
 

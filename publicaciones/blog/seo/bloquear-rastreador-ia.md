@@ -147,6 +147,7 @@ Para el grounding hay tres valores: `Allow` (el de por defecto), `Disallow` y `D
 
 Fechas que conviene apuntar:
 
+- **15 de diciembre de 2026:** Bing Webmaster Tools ya deja registrar esa preferencia transitoria de grounding a los sitios que usan `NoArchive` o `NoCache`, mientras implementan las etiquetas nuevas por página. Lo confirmó Microsoft en su [repaso del GEO en 2026](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works).
 - **1 de febrero de 2027:** Microsoft empieza a respetar las preferencias nuevas al rastrear.
 - **1 de marzo de 2027:** `NoArchive` y `NoCache` dejan de leerse como preferencia de entrenamiento o grounding. Quien los use tiene que publicar las nuevas, y para el grounding apuntar además una preferencia transitoria en Bing Webmaster Tools (válida hasta que se recorra la página o hasta el 30 de septiembre de 2027, lo que ocurra antes).
 
