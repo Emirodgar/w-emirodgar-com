@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 01-10-2026
-date_modified: 09/12/2026
+date_modified: 16/12/2026
 folder: seo
 permalink: google-discover-visibilidad
 
@@ -161,6 +161,12 @@ No es un caso aislado. En otro sitio ocurre lo mismo: las dos líneas crecen de 
 ![Resultados de búsqueda y Discover creciendo a la vez en Search Console](https://emirodgar.com/cdn/images/posts/search-console-discover-busqueda-crecen-a-la-vez.png){:class="img-responsive"}
 
 No digo que una cosa cause la otra, y un pico concreto puede ser puntual. Lo que saco en claro es que no tiene sentido elegir. Además de subir en Discover, tenemos que trabajar para que nuestra base SEO también mejore y poder crecer en todos los ámbitos: indexación limpia, contenido útil, enlazado interno, rendimiento técnico y autoridad. Si quieres ordenarlo, empieza por [los tres pilares del SEO](https://emirodgar.com/pilares-seo) y, si necesitas un diagnóstico, por una [auditoría SEO](https://emirodgar.com/auditoria-seo). Eso es lo que sostiene el tráfico cuando Discover baja, que baja.
+
+El caso más claro que tengo es el de un cliente con el que [fusionamos dos dominios en uno](https://emirodgar.com/casos-exito-seo#fusion-dominios) en mayo de 2026. Hasta entonces, Discover solo daba picos aislados. Tras la fusión, con el dominio principal ganando visibilidad en la búsqueda, Discover pasó a aportar tráfico de forma constante y creciente:
+
+![Informe de rendimiento en Discover de Search Console de los últimos 16 meses, con 1,51 millones de clics, 25,3 millones de impresiones y un CTR del 6 %: picos aislados hasta la primavera de 2026 y un crecimiento sostenido desde el verano de 2026 hasta diciembre](https://emirodgar.com/cdn/images/posts/search-console-discover-16-meses-fusion-dominios.png){:class="img-responsive"}
+
+En 16 meses suma 1,51 millones de clics y 25,3 millones de impresiones. Fíjate en el pico enorme de finales de diciembre de 2025: llamativo, pero puntual. Lo que de verdad cambia el negocio es la segunda mitad del gráfico, con menos altura y mucha más constancia.
 
 ## Hacia dónde puede ir Discover
 

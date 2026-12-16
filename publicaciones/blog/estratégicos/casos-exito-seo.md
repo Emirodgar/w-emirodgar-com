@@ -5,7 +5,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 26/10/2021
-date_modified: 25/11/2026
+date_modified: 16/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -358,8 +358,18 @@ A principios de 2025 llegó a nosotros un cliente con una caída severa de tráf
 
 La migración se ejecutó en mayo de 2026. En el gráfico de Sistrix, la línea roja es el dominio principal y la azul el secundario.
 
-![Gráfico de Sistrix con el índice de visibilidad de dos dominios de un mismo cliente: tras fusionar el secundario en el principal en mayo de 2026, el principal alcanza máximos históricos y el secundario cae a cero](https://emirodgar.com/cdn/images/posts/sistrix-fusion-dominios-visibilidad.png){:class="img-responsive"}
+![Gráfico de Sistrix con el índice de visibilidad de dos dominios de un mismo cliente entre 2022 y diciembre de 2026: tras fusionar el secundario en el principal en mayo de 2026, el principal pasa de un índice cercano a 1,5 a superar 6, por encima de su máximo anterior de 2024, y el secundario cae a cero](https://emirodgar.com/cdn/images/posts/sistrix-fusion-dominios-visibilidad-diciembre-2026.png){:class="img-responsive"}
 
-El secundario desaparece del gráfico, como era de esperar, y el principal alcanza niveles de visibilidad que ninguno de los dos dominios había visto por separado. Lo cuento con cautela: el principal ya venía mejorando antes de la fusión, así que es un caso que sugiere que consolidar autoridad puede ayudar, no una prueba de causa y efecto. Tienes el método completo en el artículo sobre [cómo planificar, ejecutar y evaluar una migración SEO](https://emirodgar.com/migracion-seo).
+El secundario desaparece del gráfico, como era de esperar, y el principal alcanza niveles de visibilidad que ninguno de los dos dominios había visto por separado. Con los datos de diciembre de 2026 el crecimiento no se ha frenado: el índice de visibilidad del principal ha llegado a superar 6, cuando su máximo anterior, a principios de 2024, rondaba 4,9.
+
+Si me quedo solo con el último año, se ve mejor el cambio de ritmo. Hasta mayo el principal se movía entre 1 y 2; tras la fusión sube de forma escalonada y sostenida durante todo el segundo semestre:
+
+![Gráfico de Sistrix con el índice de visibilidad del último año de los dos dominios: el principal pasa de valores entre 1 y 2 a superar 6 en diciembre de 2026 tras la fusión de mayo, mientras el secundario cae a cero en junio](https://emirodgar.com/cdn/images/posts/sistrix-fusion-dominios-ultimo-ano.png){:class="img-responsive"}
+
+Ese crecimiento coincide con el de Google Discover. En los 16 meses del informe de Search Console, Discover suma 1,51 millones de clics y 25,3 millones de impresiones con un CTR del 6 %. Hasta la primavera de 2026 eran picos aislados; a partir del verano, después de la fusión, el tráfico de Discover se vuelve constante y va a más hasta diciembre:
+
+![Informe de rendimiento en Discover de Search Console de los últimos 16 meses, con 1,51 millones de clics, 25,3 millones de impresiones y un CTR del 6 %: picos aislados hasta la primavera de 2026 y un crecimiento sostenido desde el verano de 2026 hasta diciembre](https://emirodgar.com/cdn/images/posts/search-console-discover-16-meses-fusion-dominios.png){:class="img-responsive"}
+
+Para mí es la mejor muestra de que Discover no funciona aislado: cuando el dominio gana autoridad y Google lo entiende mejor, Discover acompaña. Lo explico con más detalle en [cómo conseguir visibilidad en Google Discover](https://emirodgar.com/google-discover-visibilidad). Lo cuento con cautela: el principal ya venía mejorando antes de la fusión, así que es un caso que sugiere que consolidar autoridad puede ayudar, no una prueba de causa y efecto. Tienes el método completo en el artículo sobre [cómo planificar, ejecutar y evaluar una migración SEO](https://emirodgar.com/migracion-seo).
 
 Estos casos los he trabajado yo; en [mi página personal](https://emirodgar.com/emilio-rodriguez) puedes ver la trayectoria, las certificaciones y las apariciones en medios que los respaldan.
