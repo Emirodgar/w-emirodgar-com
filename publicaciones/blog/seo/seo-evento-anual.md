@@ -6,6 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 20/05/2023
+date_modified: 18/12/2026
 folder: seo
 layout: emirodgar_post
 permalink: seo-evento-anual
@@ -99,3 +100,11 @@ Lo que no se mide no se puede mejorar. Con esa premisa en menta, utiliza herrami
 También es buena opción Microsoft Clarify (gratuita) para analizar puntos de fricción en el acceso a la información. 
 
 Como punto extra, también recomiendo realizar un análisis de la competencia para identificar oportunidades y amenazas.
+
+## Un ejemplo real: qué deja una tendencia
+
+Esta es la curva de clics de búsqueda web de uno de los experimentos que hacemos para aprovechar una tendencia. Durante dos meses la página apenas recibía tráfico; en cuanto empezó a crecer el interés, subió durante dos semanas hasta rozar los 600 clics diarios en el pico, y en pocos días volvió a caer.
+
+![Clics de búsqueda web en Search Console de un experimento SEO que aprovechó una tendencia: casi sin tráfico hasta mediados de noviembre, pico de unos 600 clics diarios a finales de mes y caída posterior a un remanente de 40-50 clics diarios, 5.817 clics en total](https://emirodgar.com/cdn/images/posts/search-console-experimento-tendencia-clics.png){:class="img-responsive"}
+
+Son acciones cortoplacistas, y conviene asumirlo desde el principio: el grueso del tráfico se concentra en unos pocos días. Pero siempre dejan algo de remanente. En este caso, después del pico la página se ha quedado en 40-50 clics diarios, varias veces lo que tenía antes de la tendencia. Ese poso es lo que justifica repetir el experimento cada año sobre la misma URL, como contaba en el apartado de optimización on-page.

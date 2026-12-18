@@ -8,7 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
-date_modified: 16/12/2026
+date_modified: 18/12/2026
 folder: seo
 permalink: top-stories
 
@@ -54,6 +54,12 @@ Los picos de búsqueda de pocos días son donde mejor se ve qué funciona en el 
 -   **Vídeo, sobre todo para Discover.** Había vídeo en el 51-62 % de las páginas de resultados, YouTube se llevó el 66 % de esa visibilidad y en Discover el vídeo acaparó el 85 %. Sobre ese canal tienes más en [cómo conseguir visibilidad en Google Discover](https://emirodgar.com/google-discover-visibilidad).
 
 Mi lectura: es un análisis de un proveedor y de un único evento en EE. UU., pero confirma lo que he visto en medios. Top Stories premia a quien planifica la cobertura con días de antelación, renueva la URL cuando la noticia cambia y responde a lo que el usuario necesita resolver ese día. La técnica que hay detrás (indexación rápida, sitemap de noticias y datos estructurados correctos) la cuento en [cómo posicionar tu sitio para un evento anual](https://emirodgar.com/seo-evento-anual) y en [datos estructurados para periódicos](https://emirodgar.com/datos-estructurados-periodico).
+
+Esa forma de los picos es la misma que vemos en los experimentos en los que aprovechamos una tendencia para posicionar. La curva sube durante un par de semanas, se dispara unos pocos días y cae casi igual de rápido:
+
+![Clics de búsqueda web en Search Console de un experimento SEO que aprovechó una tendencia: casi sin tráfico hasta mediados de noviembre, pico de unos 600 clics diarios a finales de mes y caída posterior a un remanente de 40-50 clics diarios, 5.817 clics en total](https://emirodgar.com/cdn/images/posts/search-console-experimento-tendencia-clics.png){:class="img-responsive"}
+
+Es tráfico cortoplacista, pero no desaparece del todo. Tras el pico, el experimento se ha quedado con un remanente de 40-50 clics diarios, varias veces lo que tenía antes de la tendencia.
 
 ## Google News también incorpora IA (octubre 2026)
 
