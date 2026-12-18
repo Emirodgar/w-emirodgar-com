@@ -26,7 +26,7 @@ En resumen, estos son los resultados de cada proyecto:
 | 2024 | [Medio digital de motor penalizado por la HCU](#recuperacion-periodico-hcu) | Caída con la HCU de septiembre de 2023 y salida de Discover | Recuperación con la core de agosto de 2024, tras 7 meses de trabajo |
 | 2023 | [Universidad internacional (5 países)](#recuperacion-core) | Caída tras la core del 15 de marzo de 2023 | Recuperación con la core de agosto de 2023 y sin impacto en la de octubre |
 | 2022 | [Periódico digital en Angular](#periodico-angular) | Lanzamiento con un 0 % de URLs con buena experiencia | 97 % de URLs móviles con buena experiencia y días de más de 300.000 clics |
-| 2019 | [Ecommerce con más de 250.000 URLs](#ecommerce-local) | Tendencia descendente durante todo 2019 | Más de 65.000 palabras clave nuevas en 3 meses, unas 2.000 en el TOP10 |
+| 2019 | [Ecommerce con más de 250.000 URLs](#ecommerce-local) | Tendencia descendente durante todo 2019 | Mejora de posiciones en más de 65.000 palabras clave en 3 meses, unas 2.000 en el TOP10 |
 | 2016 | [Migración de un ecommerce internacional](#ecommerce) | Caída de visibilidad y cambio de plataforma en marcha | Migración sin pérdida de tráfico y crecimiento posterior |
 | 2015 | [Periódico de tirada nacional](#periodico) | Cuatro años perdiendo tráfico tras Panda | Tráfico orgánico multiplicado por 3 |
 
@@ -256,87 +256,23 @@ En la siguiente imagen podemos ver el crecimiento acumulado durante 2023. Aunque
 
 ## <a name="ecommerce-local"></a> 2019 - Crecimiento SEO Ecommerce
 
-Comenzamos a trabajar en octubre del 2019 y partíamos de una situación SEO normalizada con una ligera tendencia descendente.  Durante todo el año 2019 la visibilidad y posicionamiento SEO iba cayendo poco a poco.
+Un ecommerce con más de 250.000 URLs indexadas que llevaba todo 2019 perdiendo visibilidad poco a poco. Empezamos en octubre con SEO técnico centrado en la indexación, aplicado primero a dos secciones y a una muestra de control de 50 palabras clave. Cuando la muestra respondió, extendimos los cambios al resto del sitio y seguimos con contenidos, enlazado interno y nuevas landings de captación.
 
-> El objetivo era crecimiento SEO. Recuperar el tráfico perdido y seguir creciendo. 
+En los tres primeros meses mejoramos el posicionamiento de **más de 65.000 palabras clave**, unas **2.000 dentro del TOP10**, con picos de tráfico orgánico que duplicaban la media de 2019.
 
-
-
-### Muestra de control
-
-Comenzamos trabajando el **SEO técnico** para asegurar una **óptima indexación** por parte de los buscadores. Sería la base sobre la que luego aplicar mejoras de contenido y enlazado.
-
-Al tratarse de un ecommerce con más de 250k URLs indexadas, decidí comenzar a trabajar sobre dos secciones concretas y con una muestra de control de 50 palabras clave. A las pocas semanas empecé a ver los buenos resultados de la estrategia SEO implementada. El SEO técnico asociado a la indexación estaba funcionando. Llegó el momento de hacer las mejoras extensibles a todo el sitio.
-
-<amp-twitter 
-  width="375"
-  height="472"
-  layout="responsive"
-  data-tweetid="1194162193819996161">
-</amp-twitter>
-
-A partir de ahí, incorporamos nuevas acciones SEO -principalmente de contenidos y nuevas landings de captación-  lo que nos permitió seguir cosechando buenos resultados.
-
-En apenas 3 meses logramos incrementar el posicionamiento en más de 65k palabras clave. Aproximadamente 2k de ellas dentro del TOP10 de Google.
-
-<blockquote class="twitter-tweet"><p lang="es" dir="ltr">Orgulloso del trabajo del equipo <a href="https://twitter.com/hashtag/SEO?src=hash&amp;ref_src=twsrc%5Etfw">#SEO</a> de <a href="https://twitter.com/smartup_es?ref_src=twsrc%5Etfw">@smartup_es</a> en un ecommerce con +250k URLs indexadas. En tres meses se detiene la tendencia descendente de 2019 y comenzamos a crecer. <a href="https://t.co/S6N00Iv3u2">pic.twitter.com/S6N00Iv3u2</a></p>&mdash; Emirodgar (@Emirodgar) <a href="https://twitter.com/Emirodgar/status/1217425681434447878?ref_src=twsrc%5Etfw">January 15, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-El hecho de poder favorecer la indexación de páginas relevantes y dejar en un segundo plano las secundarias con poco valor nos permitió comenzar a **generar más visibilidad SEO** y se disparó el **tráfico orgánico**.
-
-
-<blockquote class="twitter-tweet"><p lang="es" dir="ltr">El proceso seguido ha sido:<br> <br>1- SEO técnico<br>2- Optimización de contenidos<br>3- Optimización enlazado interno<br>4- Nuevas landings de captación <a href="https://t.co/WnSvC4elrk">pic.twitter.com/WnSvC4elrk</a></p>&mdash; Emirodgar (@Emirodgar) <a href="https://twitter.com/Emirodgar/status/1217425687008751622?ref_src=twsrc%5Etfw">January 15, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-En la anterior imagen se puede apreciar claramente el crecimiento experimentado a través de Google Search Console durante los tres primeros meses de trabajo (noviembre 19 - enero 20). 
-
-La captación SEO se disparó con algunos picos que duplicaban el tráfico medio de 2019.
-
-
-### Competidores orgánicos
-
-En un ecommerce, por norma general, la competencia es grande. Con este cliente partíamos los primeros frente a competidores locales, aún así, la evolución que experimentamos fue tal que nos hicimos líderes indiscutibles del sector.
-
-<blockquote class="twitter-tweet"><p lang="es" dir="ltr">Me dijeron que lo habíamos conseguido, que ya estábamos los primeros (línea verde / sector ecommerce) pero no me importó. Siempre se puede ir más allá. En el último mes hemos marcado la diferencia a nivel <a href="https://twitter.com/hashtag/SEO?src=hash&amp;ref_src=twsrc%5Etfw">#SEO</a> <a href="https://t.co/lpegr5ZJBb">pic.twitter.com/lpegr5ZJBb</a></p>&mdash; Emirodgar (@Emirodgar) <a href="https://twitter.com/Emirodgar/status/1195263005287755783?ref_src=twsrc%5Etfw">November 15, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+Os cuento el proceso completo, con las gráficas, en el [caso de éxito SEO en ecommerce](https://emirodgar.com/caso-exito-seo-ecommerce#crecimiento).
 
 **¿Tu ecommerce ha dejado de crecer?** Mira cómo trabajo como [consultor SEO para ecommerce](https://emirodgar.com/consultor-seo-ecommerce) o [cuéntame tu caso](https://emirodgar.com/contacto).
 
 ## <a name="ecommerce"></a> 2016 - Migración Ecommerce internacional
 
-Comienzo a trabajar en este proyecto a mediados de 2016 debido a que van a cambiar de plataforma y necesitan asegurar la correcta migración a la misma. 
+Uno de los 10 ecommerce con más tráfico y ventas de España, con millones de productos, que perdía visibilidad desde mediados de 2015 y tenía un cambio de plataforma en marcha. Antes de migrar trabajamos con el equipo técnico la base SEO de la nueva web, la arquitectura de categorías y productos, y qué páginas conservar. Después planificamos la migración en tres fases: antes, durante y después del cambio.
 
-> Este cliente es uno de los 10 ecommerce con más tráfico y ventas en España.
+Evitamos la caída de tráfico habitual en cualquier migración y la visibilidad orgánica subió a corto plazo.
 
-Me enfrento a un reto sin igual dado que se trata de una página con millones de productos a la venta y cuyo desarrollo de la nueva web ya ha comenzado.
+![Visibilidad orgánica del ecommerce en Sistrix creciendo tras la migración de plataforma de 2016](https://i.imgur.com/88J5XxI.png){:class="img-responsive"}
 
-### Objetivo y esquema de trabajo
-
-Como se puede ver en la siguiente imagen, desde mediados de 2015 han comenzado a perder visibilidad y tráfico orgánico de forma muy agresiva, por ello, **analizo los puntos débiles** que han dado problemas durante los últimos meses y me aseguro que los solucionamos en el nuevo desarrollo web. 
-
-![Visibilidad en caída libre desde comienzos de 2016](https://i.imgur.com/6HUkSGh.png){:class="img-responsive"}
-
-Comienzo a trabajar con el equipo técnico encargado del desarrollo de la nueva web para disponer de una **base SEO sólida** que nos permita salir reforzados tras la migración.
-
-Estos fueron los principales bloques de trabajo dentro de este proyecto:
-
-- Base SEO técnica de la nueva estructura (incidiendo en solucionar los problemas que arrastrábamos en el anterior desarrollo)
-- Arquitectura web (categorías, productos y páginas de ofertas)
-- Títulos, descripciones y palabras clave a potenciar por familias de productos
-- Análisis de calidad en base a qué páginas queríamos conservar y cuáles no del sitio web actual
-- Diseño de estrategia de migración web
-
-Una vez que tuvimos todo el trabajo realizado, procedimos a establecer las fases de la migración web:
-
-- **Antes de la migración**:  Identificar los pasos y equipos responsables de cada tarea, crear los patrones de redirección en base a un fichero de mapeado (dirección antigua a dirección nueva), determinar los procesos de emergencia en base a los posibles errores que pudieran ocurrir, actualizar el enlazado interno y actualizar los sitemaps XML.
-- **Durante la migración**: Monitorización de posibles fallos haciendo uso del log del servidor y la herramienta de analítica web. Coordinando acciones y equipos. Identificando enlaces internos que generaban redirecciones.
-- **Después de la migración**: Monitorización del impacto SEO y de posibles páginas o secciones que hubieran quedado colgadas o que no estuvieran teniendo el tráfico esperado en base a su situación anterior. En base a ello propuse durante algunas semanas acciones correctivas para potenciar el SEO y asegurar las conversiones.
-
-
-### Resultados
-
-La migración fue un éxito, no sólo evitamos un retroceso en el tráfico (que normalmente existe en cualquier migración web) sino que el hecho de que la nueva plataforma estuviera altamente optimizada para SEO nos ayudó a generar, a corto plazo, un incremento grande en posicionamiento y tráfico orgánico.
-
-![Caso de éxito migración SEO - Emirodgar](https://i.imgur.com/88J5XxI.png){:class="img-responsive"}
-
-En la imagen anterior se puede ver el incremento en la visibilidad orgánica que se experimentó tras la migración web. Al poco tiempo hubo una actualización del algoritmo de Google que nos impactó incluso de forma positiva ya que seguimos creciendo.
+Tenéis el detalle de cada fase en el [caso de éxito SEO en ecommerce](https://emirodgar.com/caso-exito-seo-ecommerce#migracion).
 
 **¿Vas a cambiar de plataforma?** Una migración se prepara meses antes; aquí explico [cómo planificar una migración SEO](https://emirodgar.com/migracion-seo). Si quieres que la revisemos juntos, [cuéntame tu caso](https://emirodgar.com/contacto).
 

@@ -6,7 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 11/09/2026
-date_modified: 04/12/2026
+date_modified: 18/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -79,6 +79,13 @@ Trabajo como **consultor SEO especializado en ecommerce** desde 2007, con proyec
 3. **Optimización de fichas de producto:** títulos, descripciones únicas y datos estructurados `Product`/`Offer` para ganar visibilidad en resultados enriquecidos.
 4. **Estrategia de contenido de categoría:** textos que capturan búsquedas genéricas del sector sin perjudicar la experiencia de compra.
 5. **Migraciones de plataforma:** acompañamiento completo en cambios de Shopify, PrestaShop, WooCommerce o Magento, con mapeo de redirecciones 301 y verificación de indexación posterior (te cuento el método en mi [guía de migración SEO](https://emirodgar.com/migracion-seo)) — cubierto dentro de mis [proyectos complejos de consultoría](https://emirodgar.com/consultor-seo).
+
+## Resultados en proyectos ecommerce
+
+* En un ecommerce con más de 250.000 URLs indexadas que llevaba un año cayendo, mejoramos el posicionamiento de más de 65.000 palabras clave en 3 meses, unas 2.000 dentro del TOP10.
+* En la migración de uno de los 10 ecommerce con más tráfico de España evitamos la caída habitual tras el cambio de plataforma y la visibilidad subió a corto plazo.
+
+Te cuento cómo lo hicimos en el [caso de éxito SEO en ecommerce](https://emirodgar.com/caso-exito-seo-ecommerce).
 
 ## Para qué tipo de ecommerce tiene sentido este servicio
 
