@@ -15,7 +15,7 @@ author: emirodgar
 
 ---
 
-Tras más de 15 años de [experiencia SEO](experiencia-seo) he tenido la oportunidad de trabajar en múltiples proyectos. Os cuento los **casos de éxito SEO** más importantes que he conseguido, del más reciente al más antiguo (para ver el otro lado de la moneda, también he analizado [una migración que salió mal, como la de realmadrid.com](https://emirodgar.com/caida-seo-real-madrid)).
+Tras más de 15 años de [experiencia SEO](experiencia-seo) he tenido la oportunidad de trabajar en múltiples proyectos. Os cuento los **casos de éxito SEO** más importantes que he conseguido, del más reciente al más antiguo.
 
 En resumen, estos son los resultados de cada proyecto:
 
