@@ -11,6 +11,8 @@ date: 13-10-2026
 date_modified: 16/10/2026
 folder: seo
 permalink: migracion-seo
+redirect_from:
+  - caida-seo-real-madrid
 
 ---
 
