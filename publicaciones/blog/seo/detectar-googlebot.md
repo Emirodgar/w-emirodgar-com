@@ -4,7 +4,7 @@ description: Cómo comprobar que una visita es realmente Googlebot u otro robot 
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 date: 19/05/2021
-date_modified: 07/10/2026
+date_modified: 21/12/2026
 author: Emirodgar
 lang: es_ES
 sitemap: 1
@@ -108,6 +108,14 @@ Google actualiza sus rangos de IPs con poca frecuencia, pero cuando ocurre debem
 ![image](https://github.com/user-attachments/assets/bbb836f8-5575-4aa4-bfdd-6dce6573096a){:class="img-responsive"}
 
 Para evitarlo, verifica con los rangos oficiales en el firewall en lugar de listas de IP copiadas a mano, y comprueba tras cada cambio de reglas que Googlebot sigue recibiendo respuestas `200`.
+
+### Cuando el bloqueo viene del aviso de cookies
+
+No hace falta un firewall para dejar fuera a Googlebot. En este caso el problema fue el popup de cookies: tras un cambio en su configuración, el aviso bloqueaba el acceso al sitio y Googlebot no llegaba a ver el contenido. El resultado fue un desposicionamiento completo en cuestión de días. Clics e impresiones cayeron prácticamente a cero de un día para otro.
+
+![Clics e impresiones en Search Console de un sitio cuyo popup de cookies bloqueaba el acceso a Googlebot: tráfico estable durante tres meses, caída casi total a mediados de diciembre y primeros signos de recuperación tras corregirlo](https://emirodgar.com/cdn/images/posts/search-console-caida-popup-cookies-googlebot.png){:class="img-responsive"}
+
+Se solucionó revirtiendo el cambio y evitando que Googlebot viera el aviso. En cuanto volvió a acceder al contenido, el tráfico empezó a recuperarse, como se ve al final de la gráfica. La lección es que cualquier capa que se interponga entre el robot y el HTML (aviso de cookies, muro de registro, verificación de edad o anti-bots) debe probarse [emulando a Googlebot](https://emirodgar.com/emular-googlebot) y con la herramienta de inspección de URLs de Search Console antes de publicarla.
 
 ## Fuentes
 

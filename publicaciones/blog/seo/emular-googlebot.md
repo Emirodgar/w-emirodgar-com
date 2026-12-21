@@ -8,6 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 03-01-2025
+date_modified: 21-12-2026
 folder: seo
 permalink: emular-googlebot
 ---
@@ -56,6 +57,13 @@ Durante una auditoría técnica del renderizado generado para el robot de búsqu
 - **Problemas con respuestas del servidor**: ¿Las URLs devuelven respuestas correctas, como un 404 para URLs inexistentes?  
 - **Variaciones en el diseño de la página**: Identifica problemas como enlaces ilegibles (por ejemplo, texto azul sobre fondo negro).  
 - **Redirecciones basadas en geolocalización**: Verifica cómo tu sitio maneja redirecciones, ya que Googlebot rastrea principalmente desde IPs de Estados Unidos.  
+- **Popups y avisos que bloquean el contenido**: Comprueba que el aviso de cookies, los muros de registro o las verificaciones de edad no impiden a Googlebot acceder al HTML.  
+
+Este último punto no es menor. En este sitio, un cambio en el popup de cookies dejó a Googlebot sin acceso al contenido y el tráfico orgánico se desplomó casi a cero en pocos días:
+
+![Clics e impresiones en Search Console de un sitio cuyo popup de cookies bloqueaba el acceso a Googlebot: tráfico estable durante tres meses, caída casi total a mediados de diciembre y primeros signos de recuperación tras corregirlo](https://emirodgar.com/cdn/images/posts/search-console-caida-popup-cookies-googlebot.png){:class="img-responsive"}
+
+Revertir el cambio y evitar que Googlebot viera el aviso bastó para que empezara a recuperarse. Una revisión emulando a Googlebot antes de publicar el cambio lo habría detectado.
 
 ## Incorpora esta técnica a tus estrategias  
 
