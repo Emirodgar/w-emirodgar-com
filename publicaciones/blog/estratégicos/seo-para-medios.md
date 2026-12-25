@@ -1,5 +1,5 @@
 ---
-title: SEO para medios de comunicación | Búsqueda, Discover e IA
+title: SEO para medios de comunicación en búsqueda, Discover e IA
 description: SEO para medios de comunicación y periódicos digitales. Recuperaciones tras actualizaciones de Google, SEO técnico, Discover, Top Stories y visibilidad en IA.
 lang: es_ES
 author: emirodgar

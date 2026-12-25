@@ -1,5 +1,5 @@
 ---
-title: Consultor SEO para Ecommerce | Tiendas Online y Catálogos
+title: Consultor SEO para ecommerce, tiendas online y catálogos
 description: Consultor SEO especializado en ecommerce desde 2007. SEO técnico para catálogos grandes, datos estructurados de producto y migraciones sin perder tráfico.
 lang: es_ES
 author: emirodgar

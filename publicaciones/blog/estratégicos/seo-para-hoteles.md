@@ -1,5 +1,5 @@
 ---
-title: SEO para hoteles | Google, IA y reserva directa
+title: SEO para hoteles, de Google y la IA a la reserva directa
 description: SEO para hoteles y cadenas hoteleras. Arquitectura por destino, SEO técnico, Google Business Profile y visibilidad en IA para depender menos de las OTAs.
 lang: es_ES
 author: emirodgar

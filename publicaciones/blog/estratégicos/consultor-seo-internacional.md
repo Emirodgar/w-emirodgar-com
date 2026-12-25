@@ -1,12 +1,12 @@
 ---
-title: Consultor SEO Internacional | España, México y LatAm
+title: Consultor SEO internacional en España, México y LatAm
 description: Consultor SEO homologado por ICEX Next para la internacionalización de negocios digitales. Estrategias de posicionamiento en España, México, Colombia, Argentina y Chile.
 lang: es_ES
 author: emirodgar
 sitemap: 1
 feed: 1
 date: 11/09/2026
-date_modified: 04/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png

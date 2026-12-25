@@ -1,12 +1,12 @@
 ---
-title: Consultor SEO en Salamanca | Emilio Rodríguez, desde 2008
+title: Consultor SEO en Salamanca, Emilio Rodríguez, desde 2008
 description: Consultor SEO independiente en Salamanca desde 2008. SEO técnico, SEO local y GEO con trato directo, y casos como la UPSA, La Gaceta o Grupo Tribuna. Hablemos, es gratis.
 lang: es_ES
 author: emirodgar
 sitemap: 1
 feed: 1
 date: 27/01/2022
-date_modified: 25/11/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png

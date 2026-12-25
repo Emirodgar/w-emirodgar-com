@@ -1,5 +1,5 @@
 ---
-title: Consultoría de migraciones SEO | Dominio, CMS y rediseño
+title: Consultoría de migraciones SEO de dominio, CMS y rediseño
 description: Consultoría SEO para migraciones de dominio, CMS, diseño o arquitectura. Planificación, redirecciones, lanzamiento y seguimiento para proteger tu tráfico.
 lang: es_ES
 author: emirodgar

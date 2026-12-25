@@ -1,5 +1,5 @@
 ---
-title: SEO para renting | Operadores y alquiler de coches
+title: SEO para renting, operadores y alquiler de coches
 description: SEO para empresas de renting y alquiler de vehículos. Arquitectura por modelo y tipo de cliente, ofertas que caducan y visibilidad en IA, con datos del sector.
 lang: es_ES
 author: emirodgar

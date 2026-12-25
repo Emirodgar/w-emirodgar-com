@@ -1,5 +1,5 @@
 ---
-title: Consultor SEO Profesional desde 2007 | SEO Técnico y GEO
+title: Consultor SEO profesional desde 2007, SEO técnico y GEO
 description: Consultor SEO profesional desde 2007. SEO técnico, GEO para IA y estrategia de tráfico orgánico para empresas en España y LatAm, con trato directo.
 lang: es_ES
 author: emirodgar

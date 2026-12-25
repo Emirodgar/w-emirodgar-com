@@ -1,12 +1,12 @@
 ---
-title: Consultor SEO en Colombia | Posicionamiento Web desde España
+title: Consultor SEO en Colombia, posicionamiento web desde España
 description: Consultor SEO para empresas en Colombia. Keyword research con vocabulario local, hreflang es-CO y estrategia para Google Colombia, con proyectos en el país.
 lang: es_ES
 author: emirodgar
 sitemap: 1
 feed: 1
 date: 12/11/2026
-date_modified: 04/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png

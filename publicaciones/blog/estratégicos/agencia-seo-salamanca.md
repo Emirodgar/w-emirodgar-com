@@ -1,5 +1,5 @@
 ---
-title: Agencia SEO en Salamanca (o algo mejor) | Emirodgar
+title: Agencia SEO en Salamanca (o algo mejor)
 description: ¿Buscas una agencia SEO en Salamanca? La mayoría son agencias multi-ciudad con Salamanca como una landing más. Trabajo desde Salamanca, no para Salamanca desde otro sitio.
 lang: es_ES
 author: emirodgar

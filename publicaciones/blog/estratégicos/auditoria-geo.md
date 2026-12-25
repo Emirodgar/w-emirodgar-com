@@ -1,5 +1,5 @@
 ---
-title: Auditoría GEO | Qué dice la IA de tu marca y por qué
+title: Auditoría GEO, qué dice la IA de tu marca y por qué
 description: Auditoría GEO para saber si ChatGPT, Gemini, Perplexity y Google mencionan tu marca, qué fuentes usan, qué errores cometen y qué cambiar primero.
 lang: es_ES
 author: emirodgar

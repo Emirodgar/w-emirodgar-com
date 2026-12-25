@@ -1,5 +1,5 @@
 ---
-title: Consultor SEO para automoción | Marcas y concesionarios
+title: Consultor SEO para automoción, marcas y concesionarios
 description: Consultor SEO para automoción. Arquitectura por modelo, SEO técnico, concesionarios y visibilidad en IA para fabricantes, marcas premium y redes de venta.
 lang: es_ES
 author: emirodgar

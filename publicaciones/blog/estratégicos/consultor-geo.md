@@ -1,5 +1,5 @@
 ---
-title: Consultor GEO | Que la IA te encuentre, te cite y te recomiende
+title: Consultor GEO, que la IA te encuentre, te cite y te recomiende
 description: Consultor GEO con base en SEO técnico. Trabajo para que ChatGPT, Gemini, Perplexity y Google encuentren tu información, la citen y te recomienden.
 lang: es_ES
 author: emirodgar

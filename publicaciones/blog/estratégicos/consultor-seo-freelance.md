@@ -1,5 +1,5 @@
 ---
-title: Consultor SEO Freelance | Trato Directo, Sin Agencia
+title: Consultor SEO freelance, trato directo y sin agencia
 description: Contrata a un consultor SEO freelance con más de 15 años de experiencia. Trato directo, tarifas claras y sin sobrecostes de agencia, para España y LatAm.
 lang: es_ES
 author: emirodgar
