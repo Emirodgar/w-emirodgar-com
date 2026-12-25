@@ -39,6 +39,7 @@ Si llegas por algo de posicionamiento, empieza por la guía de [SEO técnico](ht
 * [Qué es el protocolo MCP](https://emirodgar.com/que-es-mcp)
 * [El servidor MCP de Safari](https://emirodgar.com/safari-servidor-mcp-seo-cwv)
 * [Kiro, el IDE de Amazon](https://emirodgar.com/kiro-ide-amazon-revolucion-programacion)
+* [Similitud semántica, con código en Python](https://emirodgar.com/similitud-semantica-seo)
 
 ## Jekyll
 
