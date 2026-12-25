@@ -1,6 +1,6 @@
 ---
 title: Cómo hacer SEO en YouTube y posicionar tus vídeos
-description: Guía práctica para posicionar vídeos en YouTube y en Google: palabras clave, título, subtítulos, miniatura y métricas, con datos de 1,6 millones de vídeos.
+description: Guía práctica para posicionar vídeos en YouTube y en Google. Palabras clave, título, subtítulos, miniatura y métricas, con datos de 1,6 millones de vídeos.
 lang: es_ES
 sitemap: 1
 feed: 1

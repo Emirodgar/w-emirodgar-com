@@ -1,6 +1,6 @@
 ---
 title: Estrategia SEO
-description: Diseño de estrategias SEO a medio plazo para Google y para la IA: diagnóstico, objetivos y KPIs medibles, plan de acción priorizado y seguimiento continuo.
+description: Diseño de estrategias SEO a medio plazo para Google y para la IA. Diagnóstico, objetivos y KPIs medibles, plan de acción priorizado y seguimiento continuo.
 lang: es_ES
 sitemap: 1
 feed: 1
