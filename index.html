@@ -722,16 +722,17 @@ Cada vez más consultas se resuelven con agentes de IA que deciden por el usuari
       var items = Array.prototype.slice.call(source.querySelectorAll('span')).map(function (el) {
         var published = parseDate(el.getAttribute('data-date'));
         var modified = parseDate(el.getAttribute('data-modified'));
-        var latestDate = (modified && published && modified.getTime() > published.getTime()) ? modified : published;
         return {
           url: el.getAttribute('data-url'),
           cat: el.getAttribute('data-cat'),
           title: el.getAttribute('data-title'),
-          latestDate: latestDate
+          published: published,
+          modified: modified || published
         };
-      }).filter(function (it) { return it.latestDate && it.url && it.title; });
+      }).filter(function (it) { return it.published && it.url && it.title; });
 
-      items.sort(function (a, b) { return b.latestDate - a.latestDate; });
+      // Primero lo más nuevo por fecha de publicación; la de modificación solo desempata.
+      items.sort(function (a, b) { return (b.published - a.published) || (b.modified - a.modified); });
 
       items.slice(0, 4).forEach(function (it) {
         var a = document.createElement('a');
@@ -740,7 +741,7 @@ Cada vez más consultas se resuelven con agentes de IA que deciden por el usuari
 
         var eyebrow = document.createElement('span');
         eyebrow.className = 'pub-latest-eyebrow';
-        eyebrow.textContent = it.cat + ' · ' + formatDate(it.latestDate);
+        eyebrow.textContent = it.cat + ' · ' + formatDate(it.published);
 
         var title = document.createElement('h3');
         title.className = 'pub-latest-title';
