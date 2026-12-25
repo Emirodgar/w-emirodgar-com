@@ -13,7 +13,7 @@ permalink: emilio-rodriguez
 
 ---
 
-Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Smartup](https://www.smartupdigital.com), especialista en SEO técnico y GEO (optimización para motores de respuesta con IA), y profesor en la [Universidad de Salamanca](https://www.usal.es), la [Universidad de Deusto](https://www.deusto.es) y [UNIR](https://www.unir.net). Vivo en Salamanca y me acerqué al maravilloso mundo del SEO en 2008.
+Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Smartup](https://www.smartupdigital.com), especialista en SEO técnico y GEO (optimización para motores de respuesta con IA), y profesor en la [Universidad de Salamanca](https://www.usal.es), la [Universidad de Deusto](https://www.deusto.es) y [UNIR](https://www.unir.net). Vivo en Salamanca y me dedico al maravilloso mundo del SEO desde 2007.
 
 *Última actualización: {{ page.date_modified }}*
 

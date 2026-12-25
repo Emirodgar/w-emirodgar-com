@@ -61,7 +61,7 @@ permalink: consultor-seo-freelance
 </script>
 {% endraw %}
 
-Trabajo como **consultor SEO freelance** desde el año 2007, sin estructura de agencia de por medio: la persona que audita tu web es la misma que diseña la estrategia, la ejecuta y responde directamente por los resultados.
+Me dedico al SEO desde 2007. Como **consultor SEO freelance** trabajo sin estructura de agencia de por medio: la persona que audita tu web es la misma que diseña la estrategia, la ejecuta y responde directamente por los resultados.
 
 ## Por qué contratar a un consultor SEO freelance en vez de una agencia
 

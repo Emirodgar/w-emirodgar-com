@@ -1,6 +1,6 @@
 ---
 title: Consultor SEO para ecommerce, tiendas online y catálogos
-description: Consultor SEO especializado en ecommerce desde 2007. SEO técnico para catálogos grandes, datos estructurados de producto y migraciones sin perder tráfico.
+description: Consultor SEO especializado en ecommerce, dedicado al SEO desde 2007. SEO técnico para catálogos grandes, datos estructurados de producto y migraciones sin perder tráfico.
 lang: es_ES
 author: emirodgar
 sitemap: 1
@@ -61,7 +61,7 @@ permalink: consultor-seo-ecommerce
 </script>
 {% endraw %}
 
-Trabajo como **consultor SEO especializado en ecommerce** desde 2007, con proyectos en e-commerce B2C, [marketplaces](https://emirodgar.com/seo-para-marketplaces) y catálogos B2B en España y Latinoamérica. El SEO de una tienda online tiene retos técnicos propios que no aparecen en un blog o una web corporativa, y son los que más impacto tienen en el tráfico y en las ventas.
+Me dedico al SEO desde 2007 y trabajo como **consultor SEO especializado en ecommerce**, con proyectos en e-commerce B2C, [marketplaces](https://emirodgar.com/seo-para-marketplaces) y catálogos B2B en España y Latinoamérica. El SEO de una tienda online tiene retos técnicos propios que no aparecen en un blog o una web corporativa, y son los que más impacto tienen en el tráfico y en las ventas.
 
 Esta página explica cómo trabajo y para quién. Si prefieres hacerlo por tu cuenta, tienes la [guía de SEO para ecommerce](https://emirodgar.com/seo-ecommerce).
 

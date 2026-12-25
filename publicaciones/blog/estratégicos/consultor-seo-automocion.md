@@ -89,7 +89,7 @@ Por eso conviene repartir el trabajo:
 
 ## Experiencia en el sector
 
-Mi trabajo en automoción incluye la campaña y estrategia digital de [Mejor Imposible](https://emirodgar.com/proyectos/mejor-imposible), que combina concepto de campaña, contenidos y SEO, y el análisis continuo de operadores como [Ayvens](https://emirodgar.com/ayvens-ald-seo), Arval o BBVA Autorenting. En paralelo llevo desde 2007 dirigiendo SEO en proyectos de gran escala, como los [casos de éxito](https://emirodgar.com/casos-exito-seo) de e-commerce con millones de URLs, migraciones y recuperaciones de tráfico, que son los mismos problemas técnicos que tiene un escaparate de renting con cientos de ofertas.
+Mi trabajo en automoción incluye la campaña y estrategia digital de [Mejor Imposible](https://emirodgar.com/proyectos/mejor-imposible), que combina concepto de campaña, contenidos y SEO, y el análisis continuo de operadores como [Ayvens](https://emirodgar.com/ayvens-ald-seo), Arval o BBVA Autorenting. Me dedico al SEO desde 2007, también en proyectos de gran escala, como los [casos de éxito](https://emirodgar.com/casos-exito-seo) de e-commerce con millones de URLs, migraciones y recuperaciones de tráfico, que son los mismos problemas técnicos que tiene un escaparate de renting con cientos de ofertas.
 
 ## Preguntas frecuentes
 

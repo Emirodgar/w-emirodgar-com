@@ -50,7 +50,7 @@ Si buscas un **consultor SEO** que combine solvencia técnica, visión de negoci
     { "@type": "Country", "name": "Argentina" },
     { "@type": "Country", "name": "Chile" }
   ],
-  "description": "Consultor SEO independiente desde 2007. Auditoría técnica, estrategia de contenidos, GEO para IA y link building para empresas en España y Latinoamérica."
+  "description": "Consultor SEO dedicado al SEO desde 2007. Auditoría técnica, estrategia de contenidos, GEO para IA y link building para empresas en España y Latinoamérica."
 },
 {
   "@context": "https://schema.org",

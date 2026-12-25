@@ -80,7 +80,7 @@ Posicionar una web en varios países no es traducir el contenido y esperar resul
 
 | Mercado | Enfoque habitual |
 | :--- | :--- |
-| **España** | Base de mi actividad desde 2007; sede en Salamanca con proyectos a nivel nacional. |
+| **España** | Base de mi actividad; sede en Salamanca con proyectos a nivel nacional. |
 | **[México](https://emirodgar.com/consultor-seo-mexico)** | Uno de los mercados hispanohablantes con mayor volumen de búsqueda; especial atención a diferencias de vocabulario frente al español de España. |
 | **[Colombia](https://emirodgar.com/consultor-seo-colombia)** | Estrategias adaptadas a un ecosistema digital en crecimiento, con oportunidades en nichos aún poco saturados. |
 | **Argentina** | Ajuste de tono, terminología y referencias locales frente al español neutro o de España. |
