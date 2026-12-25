@@ -13,3 +13,12 @@ emirodgar:
 plugins: # previsously gems
   - jekyll-seo-tag
   - jekyll-redirect-from
+
+# Archivos de prueba y copias antiguas, se quedan en el repositorio pero no se publican.
+exclude:
+  - backup/
+  - template/html/
+  - plantilla-proyecto.html
+  - "Welcome file.md"
+  - "Welcome file.1.md"
+  - publicaciones/blog/offtopic/casa-horrores.md
