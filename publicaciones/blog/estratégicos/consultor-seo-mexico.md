@@ -1,6 +1,6 @@
 ---
 title: Consultor SEO en México, posicionamiento web desde España
-description: Consultor SEO para empresas en México. Keyword research con vocabulario local, hreflang es-MX y estrategia para Google México, con proyectos en el país.
+description: Consultor SEO para empresas en México. En qué búsquedas competir frente a los marketplaces, cómo preparar el Buen Fin y qué dominio elegir.
 lang: es_ES
 author: emirodgar
 sitemap: 1
@@ -16,102 +16,121 @@ permalink: consultor-seo-mexico
 
 {% raw %}
 <script type="application/ld+json">
-[{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Consultoría SEO para México",
-  "provider": { "@id": "https://emirodgar.com/#person" },
-  "areaServed": { "@type": "Country", "name": "México" },
-  "description": "Consultoría SEO en remoto para empresas que quieren posicionar en Google México: keyword research con vocabulario local, hreflang es-MX, arquitectura de dominio y SEO para ecommerce."
-},
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "¿Puedes trabajar el SEO de mi empresa en México desde España?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí. El SEO se ejecuta con acceso a Search Console, Analytics y al CMS, por lo que la ubicación física no es una limitación. Trabajo en remoto con reuniones en un horario que cubre la diferencia de entre 7 y 8 horas con Ciudad de México."
-    }
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Consultoría SEO para México",
+    "provider": {
+      "@id": "https://emirodgar.com/#person"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "México"
+    },
+    "description": "Consultoría SEO en remoto para vender en México: elección de búsquedas frente a los marketplaces, preparación del Buen Fin y el Hot Sale, vocabulario local y hreflang es-MX."
   },
   {
-    "@type": "Question",
-    "name": "¿Necesito un dominio .mx o me vale una subcarpeta?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Depende del proyecto. Una subcarpeta (ejemplo.com/mx/) concentra la autoridad del dominio y es más rápida de lanzar. Un dominio .mx o .com.mx transmite confianza local, pero hay que construir su autoridad desde cero. Se decide según presupuesto, recursos y madurez del negocio en México."
-    }
-  },
-  {
-    "@type": "Question",
-    "name": "¿Sirve el contenido en español de España para el mercado mexicano?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Solo en parte. Muchos términos de producto cambian (ordenador y computadora, móvil y celular, alquiler y renta) y quien busca en México usa su propio vocabulario. Un keyword research específico por país evita perder búsquedas por usar la palabra equivocada."
-    }
-  }]
-}]
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Puedes trabajar el SEO de mi empresa en México desde España?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Trabajo con acceso a Search Console, a la analítica y al gestor de contenidos, así que la ubicación no lo impide. Lo que sí necesito es a alguien de tu equipo que conozca al cliente mexicano y revise los textos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Necesito un dominio .mx o me vale una subcarpeta?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Si tu web principal ya tiene autoridad, suelo empezar por la subcarpeta, porque se lanza antes y la aprovecha. El .mx compensa cuando México va a tener equipo, catálogo y presupuesto propios."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Con cuánta antelación hay que preparar el Buen Fin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yo empezaría en verano. Hay que revisar categorías, tener lista la página de campaña y dejar tiempo para que Google la rastree. En octubre ya solo quedan ajustes."
+        }
+      }
+    ]
+  }
+]
 </script>
 {% endraw %}
 
-Soy **Emilio Rodríguez**, consultor SEO desde 2007 y llevo años trabajando el posicionamiento de proyectos en **México**, entre otros mercados hispanohablantes, desde España y en remoto. Si tu empresa vende, o quiere vender, a México, aquí te cuento qué cambia respecto a posicionar en España y cómo lo abordo.
+Soy **Emilio Rodríguez**, me dedico al SEO desde 2007 y llevo años trabajando el posicionamiento de proyectos en **México** desde España. Es un mercado grande y muy competido, así que lo primero suele ser decidir dónde merece la pena pelear y dónde no.
 
-## El mercado mexicano en cifras
+## Un mercado grande que compra por campañas
 
-- **Comercio electrónico en fuerte crecimiento.** Según el estudio de la AMVO (Asociación de Ventas Online), las ventas online del retail en México llegaron a 941 mil millones de pesos en 2025, un 19,2 % más que el año anterior, con 77,2 millones de compradores digitales ([fuente](https://www.informabtl.com/?p=359212)).
-- **Campañas de descuento que concentran la demanda.** En el Buen Fin de 2025 las ventas online superaron los 45 mil millones de pesos, un 31 % más que en la edición anterior ([fuente](https://marketing4ecommerce.mx/buen-fin-ventas-en-linea-mexico/)). El Hot Sale es la otra gran cita del año.
-- **Google domina las búsquedas.** Según [StatCounter](https://gs.statcounter.com/search-engine-market-share/all/mexico), en diciembre de 2025 Google concentraba alrededor del 88 % de las búsquedas en México, con Bing en torno al 9 %.
+- **Tamaño.** Las ventas online del retail llegaron a 941 mil millones de pesos en 2025, un 19,2 % más que el año anterior, con 77,2 millones de compradores digitales, según la AMVO ([fuente](https://www.informabtl.com/?p=359212)).
+- **Buen Fin.** En la edición de 2025 las ventas online superaron los 45 mil millones de pesos, un 31 % más que en la anterior ([fuente](https://marketing4ecommerce.mx/buen-fin-ventas-en-linea-mexico/)).
+- **Descubrimiento en redes.** El estudio de la AMVO de 2026 sitúa las redes sociales por delante de los buscadores como fuente de información, sobre todo entre los 18 y los 24 años ([fuente](https://marketing4ecommerce.mx/estudio-de-venta-online-2026-amvo-mexico/)).
+- **Bing cuenta algo más.** En diciembre de 2025 Google reunía alrededor del 88 % de las búsquedas y Bing en torno al 9 %, según [StatCounter](https://gs.statcounter.com/search-engine-market-share/all/mexico).
 
-El mensaje para el SEO es claro: hay demanda, hay competencia y el calendario comercial tiene picos muy marcados que conviene preparar con meses de antelación.
+El dato de las redes me parece el más útil. Si tu cliente te descubre en un vídeo, lo que busca después en Google es tu marca, tus opiniones y tu precio. Esas búsquedas tienen que estar bien cubiertas antes de ir a por las genéricas.
 
-## Qué cambia respecto a posicionar en España
+## En qué búsquedas competir
 
-- **Vocabulario.** Los mismos productos se buscan con otras palabras. Ordenador y computadora, móvil y celular, alquiler y renta. Un keyword research hecho para España deja fuera búsquedas importantes, y el contenido traducido sin adaptar suena ajeno. Lo trabajo con datos de búsqueda del propio país.
-- **Señalización por país.** Si tu web atiende a varios mercados, hace falta `hreflang` con `es-mx` para indicar a Google qué versión corresponde a quién, y evitar que compitan entre sí las versiones de España y de México.
-- **Arquitectura de dominio.** Subcarpeta (`ejemplo.com/mx/`), subdominio o dominio `.mx` / `.com.mx`. Cada opción tiene costes y plazos distintos, y la elijo contigo según tu presupuesto y tu punto de partida.
-- **Competencia local y marketplaces.** En muchas categorías, el competidor no es otra tienda sino un marketplace. Hay que decidir en qué búsquedas merece la pena competir y en cuáles no.
-- **Autoridad local.** Los medios, directorios y sitios de referencia son distintos. Una estrategia de enlaces pensada para España no construye autoridad en México.
-- **Estacionalidad.** El Buen Fin (noviembre) y el Hot Sale (a mitad de año) mandan en ecommerce. El SEO necesita su trabajo hecho antes, no durante la campaña.
+En muchas categorías no te enfrentas a otra tienda, sino a los marketplaces. Yo separo las búsquedas en tres grupos:
 
-## Cómo trabajo desde España
+| Tipo de búsqueda | Qué suelo recomendar |
+| :--- | :--- |
+| Producto genérico, dominado por marketplaces | No empezar por ahí. Valorar si te conviene vender también dentro del marketplace |
+| Producto con una característica, un uso o un problema concreto | Aquí se puede competir con categorías y guías bien hechas |
+| Tu marca, sola o con «opiniones», «envío» o «sucursal» | Cubrirlo primero. Es lo más barato y lo que más cerca está de la compra |
 
-Presto el servicio en remoto, con la misma metodología que aplico en cualquier proyecto de [consultoría SEO](https://emirodgar.com/consultor-seo):
+## Prepara el Buen Fin y el Hot Sale con meses
 
-1. **Auditoría técnica** de la web con datos de Search Console, con el foco en lo que afecta al mercado mexicano (indexación, hreflang, velocidad en móvil).
-2. **Keyword research por país**, con el vocabulario y las búsquedas reales de México.
-3. **Plan de contenidos y de páginas** priorizado por impacto, alineado con el calendario comercial.
-4. **Seguimiento por mercado**, separando México del resto en Search Console para no esconder el rendimiento real detrás de una media.
+El Hot Sale llega a finales de mayo y el Buen Fin en noviembre. Una página creada la semana de antes no tiene tiempo de posicionar, así que trabajo hacia atrás:
 
-Para la diferencia horaria (entre 7 y 8 horas con Ciudad de México según la época del año) concentro reuniones en un tramo que funciona para ambas zonas, y el resto del trabajo es asíncrono con informes y documentación compartida.
+1. **Una URL fija por campaña**, sin el año, que se actualiza en cada edición y conserva lo ganado.
+2. **Categorías y filtros revisados** dos o tres meses antes, que es donde aterriza la mayoría de la demanda.
+3. **Cambios técnicos congelados** en las semanas previas. No es momento de migrar ni de tocar plantillas.
+4. **Repaso al terminar**, con las búsquedas nuevas que han aparecido para la edición siguiente.
 
-## Servicios para empresas en México
+## Computadora, renta y boletos
 
-- **[Auditoría SEO](https://emirodgar.com/auditoria-seo)** técnica y de contenido.
-- **[Estrategia SEO](https://emirodgar.com/estrategia-seo)** con prioridades y calendario.
-- **SEO para ecommerce:** catálogos grandes, datos estructurados de producto y [migraciones sin perder tráfico](https://emirodgar.com/consultor-seo-ecommerce).
-- **SEO para IA (GEO):** que tu marca se cite en ChatGPT, Gemini y los resúmenes de Google. Más en la [guía de SEO en la era de la IA](https://emirodgar.com/seo-inteligencia-artificial).
-- **Formación de equipos** de marketing en remoto.
+Los mismos productos se buscan con otras palabras: computadora por ordenador, celular por móvil, renta por alquiler, boletos por entradas o billetes. Un estudio de palabras clave hecho para España deja fuera esas búsquedas, y un texto sin adaptar se nota enseguida.
 
-Si tu proyecto abarca varios países, mira también la página de [consultor SEO internacional](https://emirodgar.com/consultor-seo-internacional). Y si trabajas en Colombia, tienes una página específica de [consultor SEO en Colombia](https://emirodgar.com/consultor-seo-colombia).
+También cambian los detalles que deciden la compra. Precios en pesos mexicanos, meses sin intereses o pago en efectivo en tiendas son cosas que el comprador busca y que conviene explicar en la ficha y en la página de pagos.
+
+## Dominio .mx, subcarpeta y español de Estados Unidos
+
+- **`.mx` o `.com.mx`.** Google lo entiende como una señal clara de país. A cambio, empiezas con un dominio sin autoridad.
+- **Subcarpeta (`ejemplo.com/mx/`).** Aprovecha la autoridad que ya tienes. Es lo que miro primero si tu web principal funciona.
+- **`hreflang` con `es-mx`.** Hace falta si tienes versión de España, para que no compitan entre ellas.
+- **Público hispano de Estados Unidos.** Si también le vendes, lleva su propia versión (`es-us`), con sus precios en dólares y sus envíos. Mezclarlo con México confunde a los dos.
+
+## Cómo nos organizamos
+
+Trabajo en remoto. México ya no cambia la hora en la mayor parte del país, así que la diferencia con Ciudad de México es de 7 horas en invierno y 8 en verano. Las reuniones caen en tu mañana y mi tarde.
+
+Lo habitual es empezar por una [auditoría SEO](https://emirodgar.com/auditoria-seo) y seguir con una [estrategia](https://emirodgar.com/estrategia-seo) ordenada según tu calendario comercial. Si tienes tienda online, mira también [cómo trabajo el SEO para ecommerce](https://emirodgar.com/consultor-seo-ecommerce) y, si gestionas un portal con muchos vendedores, el [SEO para marketplaces](https://emirodgar.com/seo-para-marketplaces). Los precios para Latinoamérica están en la página de [consultor SEO](https://emirodgar.com/consultor-seo).
+
+Si vendes en más países, tienes la página de [SEO internacional](https://emirodgar.com/consultor-seo-internacional) y la de [Colombia](https://emirodgar.com/consultor-seo-colombia), que plantea problemas distintos.
 
 ## Preguntas frecuentes
 
 ### ¿Puedes trabajar el SEO de mi empresa en México desde España?
-Sí. El SEO se ejecuta con acceso a Search Console, Analytics y al CMS, así que la ubicación no limita el trabajo. Coordino reuniones en un horario razonable para las dos zonas.
+Sí. Trabajo con acceso a Search Console, a la analítica y al gestor de contenidos, así que la ubicación no lo impide. Lo que sí necesito es a alguien de tu equipo que conozca al cliente mexicano y revise los textos.
 
 ### ¿Necesito un dominio .mx o me vale una subcarpeta?
-Depende. Una subcarpeta (`ejemplo.com/mx/`) concentra la autoridad del dominio y se lanza antes. Un `.mx` o `.com.mx` da confianza local, pero hay que construir su autoridad desde cero. Lo decidimos según tu presupuesto y tu madurez en el mercado.
+Si tu web principal ya tiene autoridad, suelo empezar por la subcarpeta, porque se lanza antes y la aprovecha. El .mx compensa cuando México va a tener equipo, catálogo y presupuesto propios.
 
-### ¿Sirve el contenido en español de España para el mercado mexicano?
-Solo en parte. Muchos términos de producto cambian y quien busca en México usa su propio vocabulario. Un keyword research específico evita perder búsquedas por usar la palabra equivocada.
+### ¿Con cuánta antelación hay que preparar el Buen Fin?
+Yo empezaría en verano. Hay que revisar categorías, tener lista la página de campaña y dejar tiempo para que Google la rastree. En octubre ya solo quedan ajustes.
 
 ## ¿Hablamos de tu proyecto en México?
 
-Cuéntame qué vendes, a quién y qué tienes montado hoy. Analizaré tu situación y te diré con honestidad qué esfuerzo y plazos son realistas.
+Cuéntame qué vendes, si ya estás en algún marketplace y cómo te fue en la última campaña. Con eso puedo decirte por dónde empezaría.
 
 * **Teléfono:** (+34) 923 015 199
 * **Email:** hola@emirodgar.com
-* **Ubicación:** España (servicio en remoto para México y el resto de Hispanoamérica)
 
-[👉 Reservar Consultoría SEO Inicial](https://emirodgar.com/contacto)
+[👉 Cuéntame tu proyecto en México](https://emirodgar.com/contacto)

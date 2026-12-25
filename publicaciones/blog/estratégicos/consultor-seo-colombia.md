@@ -1,6 +1,6 @@
 ---
 title: Consultor SEO en Colombia, posicionamiento web desde España
-description: Consultor SEO para empresas en Colombia. Keyword research con vocabulario local, hreflang es-CO y estrategia para Google Colombia, con proyectos en el país.
+description: Consultor SEO para empresas en Colombia. Por qué el dominio .co no basta, qué revisar en el móvil y cómo adaptar tu web al comprador colombiano.
 lang: es_ES
 author: emirodgar
 sitemap: 1
@@ -16,100 +16,121 @@ permalink: consultor-seo-colombia
 
 {% raw %}
 <script type="application/ld+json">
-[{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Consultoría SEO para Colombia",
-  "provider": { "@id": "https://emirodgar.com/#person" },
-  "areaServed": { "@type": "Country", "name": "Colombia" },
-  "description": "Consultoría SEO en remoto para empresas que quieren posicionar en Google Colombia: keyword research con vocabulario local, hreflang es-CO, arquitectura de dominio y SEO para ecommerce."
-},
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [{
-    "@type": "Question",
-    "name": "¿Puedes trabajar el SEO de mi empresa en Colombia desde España?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí. El SEO se ejecuta con acceso a Search Console, Analytics y al CMS, por lo que la ubicación física no es una limitación. Trabajo en remoto con reuniones en un horario que cubre la diferencia de entre 6 y 7 horas con Bogotá."
-    }
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Consultoría SEO para Colombia",
+    "provider": {
+      "@id": "https://emirodgar.com/#person"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Colombia"
+    },
+    "description": "Consultoría SEO en remoto para vender en Colombia: versión móvil, estructura de dominio, vocabulario local, hreflang es-CO y preparación de los dos Hot Sale del año."
   },
   {
-    "@type": "Question",
-    "name": "¿Dominio .co, .com.co o subcarpeta para Colombia?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Depende del proyecto. Una subcarpeta (ejemplo.com/co/) concentra la autoridad del dominio y se lanza antes. Un dominio .co o .com.co transmite confianza local, pero exige construir autoridad desde cero. Se decide según presupuesto, recursos y madurez del negocio en Colombia."
-    }
-  },
-  {
-    "@type": "Question",
-    "name": "¿Hay que adaptar el contenido para el español de Colombia?",
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí, en los términos de producto y en los de servicio. Quien busca en Colombia dice computador, celular o arriendo, mientras que en España se dice ordenador, móvil o alquiler. Un keyword research específico por país evita perder búsquedas."
-    }
-  }]
-}]
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Un dominio .co posiciona mejor en Colombia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No por sí solo. Google lo trata como un dominio genérico, así que no lo toma como señal de país. Hacen falta hreflang, contenido adaptado y referencias locales."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo aprovechar los textos de mi web de España o de México?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Como base sí, pero hay que adaptarlos. Cambian palabras tan básicas como computador, arriendo o tiquetes, además de los precios, los medios de pago y los envíos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Necesito una web distinta para Colombia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Casi nunca al principio. Una subcarpeta bien adaptada permite comprobar si hay demanda sin mantener dos webs. La separaría cuando el país tenga equipo y catálogo propios."
+        }
+      }
+    ]
+  }
+]
 </script>
 {% endraw %}
 
-Soy **Emilio Rodríguez**, consultor SEO desde 2007, y he trabajado el posicionamiento de proyectos en **Colombia**, entre otros mercados hispanohablantes, desde España y en remoto. Si tu empresa vende en Colombia o piensa hacerlo, te explico qué cambia respecto a posicionar en España y cómo lo trabajo.
+Soy **Emilio Rodríguez**. Me dedico al SEO desde 2007 y he trabajado el posicionamiento de proyectos en **Colombia** en remoto. Aquí hay tres cosas que condicionan el trabajo más que en otros países: se compra desde el móvil, el importe por compra baja y el dominio `.co` no funciona como mucha gente cree.
 
-## El mercado colombiano en cifras
+## Más compras, de menos importe y desde el móvil
 
-- **El comercio electrónico crece.** Según la Cámara Colombiana de Comercio Electrónico, las ventas online de 2025 llegaron a 145,4 billones de pesos, un 11,1 % más que en 2024, con 684,6 millones de transacciones, un 19,9 % más ([fuente](https://forbes.co/2026/02/19/tecnologia/comercio-electronico-en-colombia-alcanzo-1454-billones-en-ventas-en-2025)). Como las transacciones crecen más rápido que las ventas, lo que se desprende es un ticket medio más bajo, un dato a tener en cuenta al plantear qué búsquedas priorizar.
-- **Google es casi el único buscador.** Según [StatCounter](https://gs.statcounter.com/search-engine-market-share/all/colombia), en diciembre de 2025 Google reunía alrededor del 94 % de las búsquedas en Colombia, con Bing en torno al 4 %.
-- **Las campañas de descuento marcan el calendario.** En 2026 el primer Hot Sale del año se celebró en marzo, y después llegan otras campañas. Los picos de demanda se preparan con antelación.
+- **Crecen más las compras que el dinero.** En 2025 las ventas online llegaron a 145,4 billones de pesos, un 11,1 % más, mientras que las transacciones subieron un 19,9 %, hasta 684,6 millones, según la Cámara Colombiana de Comercio Electrónico ([fuente](https://forbes.co/2026/02/19/tecnologia/comercio-electronico-en-colombia-alcanzo-1454-billones-en-ventas-en-2025)).
+- **El móvil manda.** El 95 % de las compras del Hot Sale de octubre de 2026 se hizo desde un dispositivo móvil ([fuente](https://www.portafolio.co/negocios/comercio/hot-sale-2026-el-95-de-las-compras-se-hizo-desde-celulares-y-estos-fueron-los-productos-mas-buscados-505249)).
+- **Los viajes tiran.** El turismo reunió el 40 % de las transacciones de ese Hot Sale ([fuente](https://www.larepublica.co/empresas/durante-el-hot-sale-95-de-las-compras-se-hicieron-a-traves-de-un-dispositivo-movil-4512842)).
+- **Google es casi el único buscador**, con alrededor del 94 % en diciembre de 2025, según [StatCounter](https://gs.statcounter.com/search-engine-market-share/all/colombia).
 
-## Qué cambia respecto a posicionar en España
+Si el importe medio baja, no todas las visitas salen rentables. Por eso priorizo las búsquedas por margen y por repetición de compra, no solo por volumen.
 
-- **Vocabulario.** Se busca computador, celular y arriendo donde en España se dice ordenador, móvil y alquiler. Si no lo adaptas, tu contenido se queda fuera de las búsquedas reales. Hago el keyword research con datos del propio país.
-- **Señalización por país.** Para webs que atienden a varios mercados hace falta `hreflang` con `es-co`, y que las versiones de España y Colombia no compitan entre sí.
-- **Arquitectura de dominio.** Subcarpeta (`ejemplo.com/co/`), subdominio o dominio `.co` / `.com.co`. Cada opción tiene costes y plazos distintos, y la elijo contigo según tu situación.
-- **Móvil y velocidad.** Reviso la experiencia y los Core Web Vitals en móvil, que es donde más se nota una web lenta.
-- **Medios de pago en la conversión.** En ecommerce, que tu checkout ofrezca los medios de pago que usa el comprador colombiano, como PSE, influye en la conversión, además del SEO que le trae hasta allí.
-- **Autoridad local.** Medios, directorios y sitios de referencia colombianos, no los españoles.
+## El .co no le dice a Google que estás en Colombia
 
-## Cómo trabajo desde España
+Es el error que más conviene evitar. Google trata el `.co` como un dominio genérico, igual que un `.com`, porque lo usan empresas de todo el mundo. Está en [su propia lista](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) de dominios de país que considera genéricos.
 
-Presto el servicio en remoto, con la misma metodología de cualquier proyecto de [consultoría SEO](https://emirodgar.com/consultor-seo):
+Un `.co` puede ser una buena marca y resultar familiar al cliente, pero no te ahorra el resto de señales:
 
-1. **Auditoría técnica** con datos de Search Console, enfocada en indexación, hreflang y rendimiento en móvil.
-2. **Keyword research por país**, con el vocabulario y las búsquedas reales de Colombia.
-3. **Plan de contenidos y páginas** priorizado por impacto y por calendario comercial.
-4. **Seguimiento por mercado**, separando Colombia del resto para que la media no esconda lo que pasa en el país.
+- `hreflang` con `es-co` si tienes versiones para otros países.
+- Precios en pesos colombianos, dirección, teléfono y condiciones de envío locales.
+- Enlaces y menciones de medios y empresas del país.
 
-La diferencia con Bogotá es de entre 6 y 7 horas según la época del año, así que concentro las reuniones en un tramo cómodo para las dos zonas y el resto del trabajo es asíncrono, con informes y documentación compartida.
+Con esto claro, una subcarpeta (`ejemplo.com/co/`) suele ser la opción más sencilla si ya tienes una web que funciona.
 
-## Servicios para empresas en Colombia
+## Qué reviso primero en el móvil
 
-- **[Auditoría SEO](https://emirodgar.com/auditoria-seo)** técnica y de contenido.
-- **[Estrategia SEO](https://emirodgar.com/estrategia-seo)** con prioridades y calendario.
-- **SEO para ecommerce:** catálogos, datos estructurados de producto y [migraciones sin perder tráfico](https://emirodgar.com/consultor-seo-ecommerce).
-- **SEO para IA (GEO):** que tu marca aparezca en ChatGPT, Gemini y los resúmenes de Google, con la [guía de SEO en la era de la IA](https://emirodgar.com/seo-inteligencia-artificial).
-- **Formación de equipos** de marketing en remoto.
+1. **Que todo el contenido esté en la versión móvil**, que es la que Google indexa.
+2. **La carga real**, con los datos de Core Web Vitals de tus usuarios y no solo con una prueba desde mi ordenador.
+3. **Filtros y buscador interno**, donde es fácil perder a alguien con una pantalla pequeña.
+4. **El pago.** Muchos compradores esperan PSE, y gana terreno Bre-B, el sistema de pagos inmediatos del Banco de la República, que superó los 36 millones de usuarios registrados en su primer año ([fuente](https://impactotic.co/formatos/noticias-tic/comercio-electronico-colombia-tendencias-2027/)). No es SEO, pero de poco sirve atraer a quien luego no puede pagar.
 
-Si tu proyecto abarca varios países, mira la página de [consultor SEO internacional](https://emirodgar.com/consultor-seo-internacional). Y si también vendes en México, tienes la de [consultor SEO en México](https://emirodgar.com/consultor-seo-mexico).
+## Computador, arriendo y tiquetes
+
+En Colombia se dice computador, arriendo o tiquetes donde en España decimos ordenador, alquiler o billetes. Tampoco sirve copiar la versión mexicana, porque allí son computadora, renta y boletos. Hago el estudio de palabras clave con datos del país y pido a alguien de tu equipo que revise el tono, también si conviene tratar de tú o de usted.
+
+## Dos Hot Sale al año
+
+En 2026 hubo uno en marzo y otro en octubre. Con dos citas separadas por siete meses, uso la primera para aprender qué se busca y llego a la segunda con esas páginas ya rastreadas y corregidas.
+
+## Por dónde empezar
+
+| Tu situación | Lo que haría |
+| :--- | :--- |
+| Vendes en España y quieres probar Colombia | Estudio de demanda y una subcarpeta con pocas categorías bien adaptadas |
+| Ya tienes web en Colombia y no crece | [Auditoría SEO](https://emirodgar.com/auditoria-seo), con la versión móvil por delante |
+| Tienes un hotel o una agencia de viajes | [SEO para hoteles](https://emirodgar.com/seo-para-hoteles), centrado en la reserva directa |
+| Quieres saber qué dice la IA de tu marca | [Auditoría GEO](https://emirodgar.com/auditoria-geo) con preguntas hechas desde Colombia |
+
+La diferencia con Bogotá es de 6 horas en invierno y 7 en verano, lo que deja varias horas en común cada día. El resto lo dejo por escrito, para que nadie dependa de una reunión.
+
+¿Trabajas en varios países? Entonces te encaja mejor la página de [consultor SEO internacional](https://emirodgar.com/consultor-seo-internacional). Para el otro gran mercado de la zona está la de [México](https://emirodgar.com/consultor-seo-mexico).
 
 ## Preguntas frecuentes
 
-### ¿Puedes trabajar el SEO de mi empresa en Colombia desde España?
-Sí. El SEO se ejecuta con acceso a Search Console, Analytics y al CMS, así que la ubicación no limita el trabajo. Coordino reuniones en un horario razonable para las dos zonas.
+### ¿Un dominio .co posiciona mejor en Colombia?
+No por sí solo. Google lo trata como un dominio genérico, así que no lo toma como señal de país. Hacen falta hreflang, contenido adaptado y referencias locales.
 
-### ¿Dominio .co, .com.co o subcarpeta para Colombia?
-Depende. La subcarpeta (`ejemplo.com/co/`) concentra la autoridad y se lanza antes. Un `.co` o `.com.co` da confianza local, pero empieza sin autoridad. Se decide según presupuesto y madurez del negocio en el país.
+### ¿Puedo aprovechar los textos de mi web de España o de México?
+Como base sí, pero hay que adaptarlos. Cambian palabras tan básicas como computador, arriendo o tiquetes, además de los precios, los medios de pago y los envíos.
 
-### ¿Hay que adaptar el contenido para el español de Colombia?
-Sí, en los términos de producto y de servicio. Un keyword research específico evita perder búsquedas por usar la palabra de España.
+### ¿Necesito una web distinta para Colombia?
+Casi nunca al principio. Una subcarpeta bien adaptada permite comprobar si hay demanda sin mantener dos webs. La separaría cuando el país tenga equipo y catálogo propios.
 
-## ¿Hablamos de tu proyecto en Colombia?
+## ¿Quieres vender más en Colombia?
 
-Cuéntame qué vendes, a quién y qué tienes montado hoy. Analizaré tu situación y te diré con honestidad qué esfuerzo y plazos son realistas.
+Escríbeme con tu web, lo que vendes y si ya tienes ventas en el país. Te diré si veo recorrido y qué revisaría antes de invertir.
 
 * **Teléfono:** (+34) 923 015 199
 * **Email:** hola@emirodgar.com
-* **Ubicación:** España (servicio en remoto para Colombia y el resto de Hispanoamérica)
 
-[👉 Reservar Consultoría SEO Inicial](https://emirodgar.com/contacto)
+[👉 Hablemos de Colombia](https://emirodgar.com/contacto)
