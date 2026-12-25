@@ -1,5 +1,5 @@
 ---
-title: Para que usamos realmente ChatGPT
+title: Para qué se usa ChatGPT, según el estudio de OpenAI
 description: Un estudio a gran escala revela que más del 70% del uso de ChatGPT es para ocio y no para trabajar. Descubre los datos reales, los temas más populares y cómo ha cambiado el perfil del usuario.
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 19-09-2025
+date_modified: 25/12/2026
 folder: ia
 permalink: estudio-usos-chatgpt
+primary_cluster: geo
 
 ---
 

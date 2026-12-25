@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 24-09-2025
+date_modified: 25/12/2026
 folder: seo
 permalink: posicion-media-search-console-kpi
+primary_cluster: geo-analytics
 
 ---
 
@@ -66,3 +68,4 @@ La próxima vez que revises Search Console, recuerda esto: **la posición media 
 
 Lo que realmente importa son los **clics que consigues y las posiciones que aportan tráfico real**. Úsala como una pieza más del puzzle, no como la métrica principal para medir tu trabajo de SEO.
 
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*

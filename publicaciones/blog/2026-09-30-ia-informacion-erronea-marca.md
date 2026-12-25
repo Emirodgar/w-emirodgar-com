@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 30-09-2026
-date_modified: 14/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: ia-informacion-erronea-marca
+primary_cluster: brand-authority
 
 ---
 
@@ -114,6 +115,10 @@ Y un matiz de comunicación: responder a una campaña tiene su riesgo, porque pu
 
 Con la IA pasa lo mismo que con el SEO de toda la vida: si no cuentas tu versión, la cuenta otro.
 
+Si no sabes de dónde sale el error, localizar la fuente es una de las cosas que hago en una [auditoría GEO](https://emirodgar.com/auditoria-geo).
+
 *Este artículo forma parte de la guía [Cómo auditar y proteger tu marca en las respuestas de la IA](https://emirodgar.com/proteccion-marca-ia).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo).*

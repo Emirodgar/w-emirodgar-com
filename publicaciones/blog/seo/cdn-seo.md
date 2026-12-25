@@ -7,10 +7,11 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 27/01/2022
-date_modified: 28/10/2026
+date_modified: 25/12/2026
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: cdn-seo
+primary_cluster: web-performance
 
 ---
 
@@ -95,3 +96,5 @@ Cuando detectamos problemas de rastreo e indexación en nuestro sitio, además d
 6. Si todo lo anterior falla, desactivar Cloudflare temporalmente. Para ello, se puede apuntar el DNS directamente al servidor y hacer una nueva prueba.
 
 Siguiendo estos pasos, es posible detectar si Cloudflare está impidiendo que Google indexe una página y tomar las medidas necesarias para solucionarlo.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

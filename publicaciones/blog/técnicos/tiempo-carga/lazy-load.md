@@ -8,8 +8,10 @@ feed: 1
 folder: programacion
 layout: emirodgar_post
 date: 15/05/2021
+date_modified: 25/12/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: lazy-load-carga-bajo-demanda-imagenes
+primary_cluster: web-performance
 
 ---
 
@@ -54,6 +56,7 @@ class="lazyload"
 alt="Estrategia SEO Meliá Hoteles">
 ```
 
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTk1MTA5MTY1NCw4MzQxNDg5NTMsLTM5MD

@@ -4,13 +4,14 @@ description: El tiempo de carga es un factor clave para las estrategias de posic
 image: https://emirodgar.com/cdn/images/og/marketing-digital.png
 layout: emirodgar_post
 date: 19/05/2021
-date_modified: 04/11/2026
+date_modified: 25/12/2026
 author: Emirodgar
 lang: es_ES
 sitemap: 1
 feed: 1
 folder: seo
 permalink: mejorar-tiempo-carga-web
+primary_cluster: web-performance
 
 ---
 
@@ -91,6 +92,8 @@ Esto significa que una página puede subir de nota sin que hayas tocado nada. An
 El 90 de la captura anterior ya está medido con la versión nueva, así que no lo compares directamente con informes antiguos.
 
 > Si quieres analizar todas las URLs de tu web de una vez, te explico cómo [automatizar el análisis de Lighthouse para múltiples páginas](https://emirodgar.com/automatizar-analisis-lighthouse).
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTEzNzg5MTUyMTgsMTc0OTA4MzU0NCwtMT

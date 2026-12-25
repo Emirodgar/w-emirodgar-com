@@ -10,6 +10,7 @@ feed: 1
 date: 12-10-2026
 folder: seo
 permalink: resenas-google-business-profile-mayor-valor
+primary_cluster: local-seo
 
 ---
 

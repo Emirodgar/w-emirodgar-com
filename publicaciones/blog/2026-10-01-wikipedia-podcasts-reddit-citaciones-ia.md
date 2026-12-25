@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 01-10-2026
-date_modified: 13/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: wikipedia-podcasts-reddit-citas-ia
+primary_cluster: relevance-engineering
 
 ---
 
@@ -137,3 +138,5 @@ Aun así, la idea de fondo me parece sólida y práctica: la IA cita lo que otro
 *Este artículo forma parte de la guía [Cómo optimizar para AEO y aparecer en respuestas de ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [Ingeniería de relevancia, cómo buscan y eligen información Google y la IA](https://emirodgar.com/ingenieria-relevancia).*

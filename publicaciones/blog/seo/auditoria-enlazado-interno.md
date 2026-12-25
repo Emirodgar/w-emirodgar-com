@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
+date_modified: 25/12/2026
 folder: analitica
 permalink: auditoria-enlazado-interno
+primary_cluster: technical-seo
 
 --- 
 
@@ -47,6 +49,9 @@ A continuación mostramos algunos puntos clave para una auditoría de enlazado i
       
     
 10.  **Auditar la profundidad de rastreo de las páginas clave**. Las páginas más relevantes de nuestro sitio web deben poder ser accedidas en un máximo de tres interacciones desde la home.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTIxMTc3MDQ0NjIsMTEyNzA3MDM2MiwtNz
 A0NTU0MjA5XX0=

@@ -10,6 +10,7 @@ feed: 1
 date: 08/02/2022
 folder: analitica
 permalink: obtener-ua-analytics-javascript
+primary_cluster: analytics
 
 --- 
 

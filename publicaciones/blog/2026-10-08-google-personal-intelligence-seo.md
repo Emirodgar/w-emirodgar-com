@@ -11,6 +11,7 @@ date: 08-10-2026
 date_modified: 09/12/2026
 folder: geo
 permalink: google-personal-intelligence-seo
+primary_cluster: google-ai
 
 ---
 

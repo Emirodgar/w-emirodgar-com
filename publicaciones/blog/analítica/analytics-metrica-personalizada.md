@@ -10,6 +10,7 @@ date: 08/02/2022
 feed: 1
 folder: analitica
 permalink: analytics-metrica-personalizada
+primary_cluster: analytics
 
 --- 
 

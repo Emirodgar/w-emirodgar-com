@@ -8,6 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 0
 date: 12/10/2026
+date_modified: 25/12/2026
 last_update: 12 de octubre de 2026
 folder: Deporte / Moda
 tag: SEO competitivo
@@ -328,4 +329,5 @@ permalink: /analisis-seo/caida-de-nike
 <li>No hay que dar por ganadores definitivos a los que más han crecido: Hoka y New Balance ya han devuelto un 45% y un 24% desde su máximo y sus búsquedas de marca bajan desde 2024. Asics y On son las que mejor sostienen la subida.</li>
 <li>Para completar el diagnóstico faltan dos cosas que Semrush no da: la visibilidad de Nike en las tiendas de terceros y el contraste con sus propios datos de Search Console y Google Trends.</li>
 </ul>
+<p>¿Tu marca también vende en su propia tienda online? Así trabajo como <a href="https://emirodgar.com/consultor-seo-ecommerce">consultor SEO para ecommerce</a>.</p>
 </div>

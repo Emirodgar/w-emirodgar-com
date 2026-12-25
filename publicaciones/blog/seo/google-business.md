@@ -11,6 +11,7 @@ date: 08-04-2025
 date_modified: 03/11/2026
 folder: seo
 permalink: perfiles-google-business
+primary_cluster: local-seo
 ---
 
 Si tienes un negocio con presencia local, seguro que ya sabes lo importante que es aparecer bien posicionado en Google. Y una de las herramientas clave para lograrlo son los perfiles de Google Business.

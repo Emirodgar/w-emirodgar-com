@@ -5,7 +5,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 26/10/2021
-date_modified: 18/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -204,7 +204,7 @@ Lo más destacable, además de esa recuperación que llevó meses, es que la pos
 
 ![Tráfico orgánico de la universidad estable tras la actualización core del 5 de octubre de 2023](https://github.com/Emirodgar/w-emirodgar-com/assets/4302127/a7c2a949-c731-4c52-b697-7889c08c2b66){:class="img-responsive"}
 
-**¿Has perdido tráfico tras una actualización core?** Se puede recuperar si se trabaja la intención de búsqueda y la experiencia. [Cuéntame tu caso](https://emirodgar.com/contacto).
+**¿Has perdido tráfico tras una actualización core?** Se puede recuperar si se trabaja la intención de búsqueda y la experiencia. [Cuéntame tu caso](https://emirodgar.com/contacto). Y si gestionas un centro educativo, así trabajo el [SEO para universidades](https://emirodgar.com/seo-para-universidades).
 
 ## <a name="periodico-angular"></a> 2022 - Lanzamiento de periódico digital basado en Angular 
 

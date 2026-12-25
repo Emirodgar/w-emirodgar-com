@@ -9,6 +9,7 @@ folder: seo
 author: Emirodgar
 date: 27/01/2022
 permalink: regex-robots-txt
+primary_cluster: technical-seo
 
 ---
 

@@ -9,7 +9,9 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 08/02/2022
+date_modified: 25/12/2026
 permalink: impacto-anuncios-en-seo
+primary_cluster: web-performance
 
 --- 
 
@@ -34,6 +36,9 @@ Esto no entra en conflicto con las directrices SEO de los buscadores, puesto que
 ## Carga diferida de anuncios
 
 Para mí es la aproximación más acertada. Se trataría de aplicar una carga diferida (*lazy load*) sobre los anuncios de tal manera que sólo se mostrarían cuando el usuario haga *scroll* y avance sobre los mismos. Si en la primera ventana de la página no hay anuncios y un usuario no hace *scroll*, nunca tendría que soportar la carga de los mismos.
+
+Si gestionas un medio que vive de la publicidad, aquí cuento cómo trabajo el [SEO para medios de comunicación](https://emirodgar.com/seo-para-medios).
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMzc4Mzg3NzY5LDE2MTU4NTczMzddfQ==
 -->

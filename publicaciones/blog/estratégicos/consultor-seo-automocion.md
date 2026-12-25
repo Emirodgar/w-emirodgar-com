@@ -1,12 +1,12 @@
 ---
-title: Consultor SEO para Automoción y Renting | Marcas Premium
-description: Consultor SEO para automoción, renting y alquiler de coches. SEO técnico, arquitectura por modelo y visibilidad en IA para marcas y operadores premium, con trato directo.
+title: Consultor SEO para automoción | Marcas y concesionarios
+description: Consultor SEO para automoción. Arquitectura por modelo, SEO técnico, concesionarios y visibilidad en IA para fabricantes, marcas premium y redes de venta.
 lang: es_ES
 author: emirodgar
 sitemap: 1
 feed: 1
 date: 28/11/2026
-date_modified: 04/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -19,10 +19,10 @@ permalink: consultor-seo-automocion
 [{
   "@context": "https://schema.org",
   "@type": "Service",
-  "serviceType": "Consultoría SEO para automoción y renting",
+  "serviceType": "Consultoría SEO para automoción",
   "provider": { "@id": "https://emirodgar.com/#person" },
   "areaServed": { "@type": "Country", "name": "España" },
-  "description": "Consultoría SEO para marcas de automoción, financieras de marca y operadores de renting y alquiler de coches: arquitectura de URLs por modelo, SEO técnico, contenido de decisión y visibilidad en buscadores de IA."
+  "description": "Consultoría SEO para fabricantes, marcas de automoción, financieras de marca y concesionarios: arquitectura de URLs por modelo, SEO técnico, coordinación con la red de venta y visibilidad en buscadores de IA."
 },
 {
   "@context": "https://schema.org",
@@ -57,7 +57,9 @@ permalink: consultor-seo-automocion
 
 Soy **Emilio Rodríguez García**, consultor SEO desde 2007, y el sector del motor es uno de los que más sigo. Analizo con regularidad cómo se posicionan las marcas y los operadores de renting, y está publicado: puedes ver mis [análisis de visibilidad del sector](https://emirodgar.com/analisis-seo/coches-de-renting) y mi [observatorio del renting premium](https://emirodgar.com/analisis-seo/renting-premium).
 
-## Por qué el SEO de renting y automoción premium es distinto
+Esta página es para **marcas, financieras de marca y concesionarios**. Si llevas un operador, un portal o una empresa de alquiler, ve a [SEO para renting](https://emirodgar.com/seo-para-renting).
+
+## Por qué el SEO de automoción es distinto
 
 En una marca premium el reto casi nunca es salir primero con su propio nombre. Los retos son otros:
 
@@ -67,7 +69,17 @@ En una marca premium el reto casi nunca es salir primero con su propio nombre. L
 * **La demanda genérica.** "Renting coches", "renting particulares" o "renting eléctrico" mueven mucho más volumen que cualquier búsqueda de marca, y las marcas premium casi no aparecen ahí. Quien decide marca se informa antes en terceros.
 * **La visibilidad en IA.** Cada vez más compradores preguntan a ChatGPT, Gemini o a los AI Overviews qué renting les conviene. Qué marcas se citan y con qué fuentes es medible y trabajable.
 
-## Lo que puedo hacer por una marca o un operador
+## La marca y sus concesionarios
+
+En mi observatorio, Google citaba en sus respuestas de IA subdominios de concesionarios oficiales de Audi junto a la web de la marca. Es visibilidad, pero también oferta duplicada que nadie controla página a página.
+
+Por eso conviene repartir el trabajo:
+
+* **La marca** responde a las búsquedas de modelo, gama y financiación.
+* **El concesionario** responde a lo local: stock, vehículo de ocasión, taller, citas y su [ficha de Google](https://emirodgar.com/perfiles-google-business).
+* **Las plantillas comunes** no deberían dejar decenas de webs con el mismo texto y otra ciudad.
+
+## Lo que puedo hacer por una marca o un concesionario
 
 1. **Diagnóstico de visibilidad del renting.** Qué URLs responden a cada búsqueda de marca, modelo y genérica, dónde hay solapes entre páginas y dónde hay huecos. Es el mismo enfoque de [auditoría SEO](https://emirodgar.com/auditoria-seo) con datos de Search Console y BigQuery.
 2. **Arquitectura de URLs por intención y por modelo.** Definir la página principal de renting, las de modelo y las de tipo de cliente, y cómo se enlazan entre sí.
@@ -97,7 +109,7 @@ Sí. Se define un conjunto de preguntas reales, se lanzan cada mes a cada asiste
 
 ## ¿Hablamos de tu proyecto?
 
-Si trabajas en el marketing digital de una marca de coches, una financiera de marca o un operador de renting o alquiler, escríbeme y vemos qué te interesa. Puedo prepararte una primera lectura de dónde estás frente a tu competencia en las búsquedas que más importan.
+Si trabajas en el marketing digital de una marca de coches, una financiera de marca o un grupo de concesionarios, escríbeme y vemos qué te interesa. Puedo prepararte una primera lectura de dónde estás frente a tu competencia en las búsquedas que más importan.
 
 * **Teléfono:** (+34) 923 015 199
 * **Email:** hola@emirodgar.com

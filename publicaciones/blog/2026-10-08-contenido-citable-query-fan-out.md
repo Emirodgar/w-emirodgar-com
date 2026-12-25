@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 13/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: contenido-citable-query-fan-out
+primary_cluster: relevance-engineering
 
 ---
 
@@ -137,6 +138,10 @@ Aquí vuelve la prudencia de siempre. Fija una **línea base** con un grupo pequ
 
 Una página que se puede citar entera se puede citar en trozos. Al revés, no.
 
+Si tienes muchas páginas y no sabes por cuáles empezar, puedo ayudarte a priorizarlas como [consultor especializado en GEO](https://emirodgar.com/consultor-geo).
+
 *Este artículo forma parte de la guía [Cómo optimizar para AEO y aparecer en respuestas de ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [Ingeniería de relevancia, cómo buscan y eligen información Google y la IA](https://emirodgar.com/ingenieria-relevancia).*

@@ -9,8 +9,9 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 29/11/2023
-date_modified: 14/10/2026
+date_modified: 25/12/2026
 permalink: pagina-no-indexa
+primary_cluster: technical-seo
 
 --- 
 
@@ -52,5 +53,4 @@ Para crear contenido de calidad, debemos plantearnos las siguientes preguntas:
 
 Si la respuesta a estas preguntas es sí, entonces estamos en el camino correcto. Sin embargo, si la respuesta es no, debemos trabajar en mejorar el contenido o en crear contenido que sea más relevante para nuestro público objetivo.
 
-
-
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

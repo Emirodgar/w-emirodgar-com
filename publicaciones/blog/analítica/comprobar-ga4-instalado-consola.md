@@ -10,6 +10,7 @@ date: 12/10/2026
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/analitica.png
 permalink: comprobar-ga4-instalado-consola
+primary_cluster: analytics
 
 ---
 

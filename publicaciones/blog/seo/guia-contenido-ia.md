@@ -9,8 +9,9 @@ sitemap: 1
 feed: 1
 folder: geo
 date: 26/03/2024
-date_modified: 24/11/2026
+date_modified: 25/12/2026
 permalink: guia-contenidos-ia
+primary_cluster: geo
 
 --- 
 
@@ -105,3 +106,5 @@ Para las pequeñas empresas, es crucial enfocarse en **estrategias escalables** 
 - [5 técnicas de prompting que Anthropic recomienda para sacar más partido a Claude](https://emirodgar.com/prompts-claude-anthropic)
 - [Cómo sacar más partido a ChatGPT con ingeniería de prompts](https://emirodgar.com/como-sacar-mas-partido-a-chatgpt-con-ingenieria-de-prompts)
 - [Para que usamos realmente ChatGPT](https://emirodgar.com/estudio-usos-chatgpt)
+
+*Este artículo forma parte de la guía [Ingeniería de relevancia, cómo buscan y eligen información Google y la IA](https://emirodgar.com/ingenieria-relevancia).*

@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 14/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: menciones-marca-digital-pr-ia
+primary_cluster: brand-authority
 
 ---
 
@@ -216,6 +217,8 @@ Aquí no hay atajos. Fija una línea base de prompts de tu sector, anota qué fu
 - No compres menciones ni fabrices independencia.
 
 La marca se construye fuera de tu web. Lo que toca ahora es hacerlo con orden.
+
+Decidir en qué fuentes merece la pena estar, según tu sector, es parte de mi trabajo como [consultor GEO](https://emirodgar.com/consultor-geo).
 
 *Este artículo forma parte de la guía [Cómo auditar y proteger tu marca en las respuestas de la IA](https://emirodgar.com/proteccion-marca-ia).*
 

@@ -11,6 +11,7 @@ date: 27/01/2022
 date_modified: 04/03/2025
 lang: es_ES
 permalink: shopify-seo
+primary_cluster: ecommerce
 
 ---
 

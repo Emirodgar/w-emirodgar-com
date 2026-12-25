@@ -10,6 +10,7 @@ feed: 1
 date: 27/01/2022
 folder: seo
 permalink: bloquear-indexacion-contenido
+primary_cluster: technical-seo
 
 --- 
 

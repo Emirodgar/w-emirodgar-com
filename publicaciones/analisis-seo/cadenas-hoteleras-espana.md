@@ -8,6 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 0
 date: 11/09/2026
+date_modified: 25/12/2026
 last_update: 11 de septiembre de 2026
 folder: Turismo / Hostelería
 tag: SEO competitivo
@@ -246,4 +247,5 @@ permalink: /analisis-seo/cadenas-hoteleras-espana
 <li>No tomar al pie de la letra la caída de keywords totales de marzo-julio de 2026: afecta a las seis cadenas a la vez y sin reflejo en el tráfico, así que pinta más a recalibración de Semrush que a una pérdida real de posicionamiento — dicho esto, iberostar.com y riu.com son las que peor quedan incluso descontando ese efecto, y merecen seguimiento aparte.</li>
 <li>El perfil de backlinks de iberostar.com merece una revisión aparte fuera de esta comparativa: una proporción de más de 1.800 enlaces por dominio de referencia es atípica incluso para una cadena de su tamaño y vale la pena entender su origen exacto.</li>
 </ul>
+<p>¿Gestionas un hotel o una cadena? Así trabajo el <a href="https://emirodgar.com/seo-para-hoteles">SEO para hoteles y cadenas hoteleras</a>.</p>
 </div>

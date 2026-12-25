@@ -11,6 +11,7 @@ date_modified: 13/05/2021
 date: 03/05/2021
 image: https://emirodgar.com/cdn/images/og/analitica.png
 permalink: trucos-google-analytics
+primary_cluster: analytics
 
 ---
 

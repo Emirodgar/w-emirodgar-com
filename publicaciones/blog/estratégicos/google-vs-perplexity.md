@@ -10,6 +10,7 @@ date_modified: 13/11/2026
 folder: estrategicos
 layout: emirodgar_post
 permalink: google-vs-perplexity
+primary_cluster: geo
 
 ---
 

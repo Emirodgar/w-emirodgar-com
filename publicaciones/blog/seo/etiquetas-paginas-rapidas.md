@@ -10,6 +10,7 @@ folder: seo
 layout: emirodgar_post
 date: 19/05/2021
 permalink: etiqueta-pagina-rapida
+primary_cluster: web-performance
 
 --- 
 

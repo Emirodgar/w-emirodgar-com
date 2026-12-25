@@ -10,6 +10,7 @@ feed: 1
 folder: seo
 lang: es_ES
 permalink: cambio-algoritmo-google
+primary_cluster: seo-strategy
 
 ---
 

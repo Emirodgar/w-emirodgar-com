@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 05-10-2026
-date_modified: 12/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: csr-vs-ssr-rastreadores-javascript
+primary_cluster: ai-technical-seo
 
 ---
 
@@ -139,3 +140,5 @@ Si tu web está en CSR y todavía no sabes qué ven los bots de IA, esta es la p
 *Este artículo forma parte de la guía [SEO técnico en la era de la inteligencia artificial](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

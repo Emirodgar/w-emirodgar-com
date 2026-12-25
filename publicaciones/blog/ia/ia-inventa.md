@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 30-09-2025
-date_modified: 01-10-2026
+date_modified: 25/12/2026
 folder: ia
 permalink: por-que-la-ia-se-inventa-cosas-y-como-puede-evitarse
+primary_cluster: brand-authority
 ---
 
 ChatGPT y otros modelos de inteligencia artificial generan a veces respuestas falsas pero muy convincentes. La causa está en cómo se entrenan y, sobre todo, en cómo se evalúan. Y aunque no se puede eliminar del todo, sí se puede reducir bastante.
@@ -84,3 +85,5 @@ Contrasta los datos concretos con una fuente primaria, pide la fuente y ábrela.
 ## Más sobre la fiabilidad de los modelos
 
 Y no es el único reto de fiabilidad: el caso de [Grok y su (falta de) neutralidad](https://emirodgar.com/grok-ia-neutralidad-elon-musk) demuestra que las respuestas de un LLM también pueden estar moldeadas por decisiones humanas, no solo por errores de entrenamiento. De hecho, [quién y cómo entrena realmente a Gemini](https://emirodgar.com/entrenamiento-google-gemini), desde los *raters* que lo evalúan hasta las decisiones de diseño de sus propios ingenieros, explica buena parte de por qué estos modelos aciertan o fallan como lo hacen.
+
+*Este artículo forma parte de la guía [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo).*

@@ -4,13 +4,14 @@ description:
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 date: 15/05/2022
-date_modified: 04/11/2026
+date_modified: 25/12/2026
 author: Emirodgar
 lang: es_ES
 sitemap: 1
 feed: 1
 folder: seo
 permalink: bloquear-indexacion-js-css
+primary_cluster: technical-seo
 
 ---
 
@@ -59,6 +60,7 @@ Por último, podemos bloquear los archivos CSS ya que esta medida no afectará a
 
 Un caso particular de bloqueo de contenido es el de los muros de pago: te explico [cómo trabajar el SEO de contenidos de pago](https://emirodgar.com/contenidos-pago-google) sin caer en cloaking.
 
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTkwOTUwMzcxMiwtMTE1MjY0OTg4OCwtMT

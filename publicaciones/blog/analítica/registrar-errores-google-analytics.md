@@ -10,6 +10,7 @@ folder: analitica
 date: 08/02/2022
 image: https://emirodgar.com/cdn/images/og/analitica.png
 permalink: registrar-errores-web-con-google-analytics-tag-manager
+primary_cluster: analytics
 
 ---
 

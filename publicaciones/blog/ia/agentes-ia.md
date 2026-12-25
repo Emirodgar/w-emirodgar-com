@@ -6,9 +6,11 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 20/03/2025
+date_modified: 25/12/2026
 folder: ia
 layout: emirodgar_post
 permalink: agentes-ia
+primary_cluster: ai-agents
 
 ---
 
@@ -68,3 +70,5 @@ Si estás convencido y quieres avanzar, te recomiendo la lectura de [What Are AI
 ![image](https://github.com/user-attachments/assets/bab186e7-1f66-4c9b-b6e3-2d0a0c608570){:class="img-responsive"}
 
 *Este artículo forma parte de la guía [Cómo preparar tu web para agentes de IA](https://emirodgar.com/preparar-web-agentes-ia).*
+
+*Este artículo forma parte de la guía [SEO técnico en la era de la inteligencia artificial](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).*

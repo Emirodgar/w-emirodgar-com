@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 13-10-2026
-date_modified: 16/10/2026
+date_modified: 25/12/2026
 folder: seo
 permalink: migracion-seo
+primary_cluster: migrations
 redirect_from:
   - caida-seo-real-madrid
 
@@ -138,4 +139,6 @@ La moraleja es que el SEO no es una ciencia exacta de manual. A veces conviene s
 
 Una redirección 301 transfiere señales, pero no sustituye al contenido. En la [migración de ALD Automotive a Ayvens](https://emirodgar.com/ayvens-ald-seo) se ve bien: dos años después, la marca antigua sigue posicionando por delante de la nueva, y un subdominio de pruebas indexado repartió señales. Por eso insisto en dos cosas: mantener algo de contenido que explique el cambio de marca y asegurarse de que ningún entorno de pruebas queda indexable.
 
-Si estás planificando un cambio de plataforma en tu tienda, también tienes mi [servicio de consultoría SEO para ecommerce](https://emirodgar.com/consultor-seo-ecommerce), y para el caso de Shopify, la [guía SEO para Shopify](https://emirodgar.com/shopify-seo).
+Si necesitas a alguien que dirija el proceso contigo, así trabajo como [consultor de migraciones SEO](https://emirodgar.com/consultoria-migraciones-seo). Si estás planificando un cambio de plataforma en tu tienda, también tienes mi [servicio de consultoría SEO para ecommerce](https://emirodgar.com/consultor-seo-ecommerce), y para el caso de Shopify, la [guía SEO para Shopify](https://emirodgar.com/shopify-seo).
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

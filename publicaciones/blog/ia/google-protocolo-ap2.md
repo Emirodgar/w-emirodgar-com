@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 19-09-2025
+date_modified: 25/12/2026
 folder: ia
 permalink: google-ap2-protocolo-compras-online-ia
+primary_cluster: ai-agents
 ---
 
 Imagina que tu asistente de inteligencia artificial no solo te busca información, sino que también puede **comprar por ti de forma totalmente segura**. ¿Y si pudieras decirle "compra estas zapatillas cuando estén de oferta por menos de 50 €" y olvidarte del tema? Pues parece que ese futuro está a la vuelta de la esquina.
@@ -66,3 +68,5 @@ En definitiva, el AP2 no es solo un nuevo protocolo de pago. Es una pieza fundam
 Es otra pieza más de [cómo está cambiando el proceso de compra en la era de la IA](https://emirodgar.com/como-cambia-el-proceso-de-compra-en-la-era-de-la-inteligencia-artificial), y de cómo herramientas como [Logic Apps de Microsoft](https://emirodgar.com/microsoft-conecta-ia-logic-apps) permiten que la IA no solo recomiende, sino que también actúe.
 
 *Este artículo forma parte de la guía [Cómo preparar tu web para agentes de IA](https://emirodgar.com/preparar-web-agentes-ia).*
+
+*Este artículo forma parte de la guía [SEO para ecommerce](https://emirodgar.com/seo-ecommerce).*

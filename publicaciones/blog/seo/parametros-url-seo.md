@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
+date_modified: 25/12/2026
 folder: seo
 permalink: parametros-url-seo
+primary_cluster: technical-seo
 
 --- 
 
@@ -33,6 +35,8 @@ Como dijo John en Twitter, el proceso para que los rastreadores entiendan cuál 
 El punto más relevante para garantizar el éxito y evitar contenido duplicado será usar la [etiqueta `canonical`](https://emirodgar.com/etiqueta-canonica) pero debemos ser consecuentes con ello y apoyar esa misma decisión a través de las redirecciones, enlazado interno, sitemaps XML, etc. Es decir, toda nuestra estructura web debe apuntar siempre a la versión que queremos indexar.
 
 Aunque **el contenido duplicado no genera una penalización**, el uso de parámetros a gran escala podría afectar a los resultados de la estrategia SEO, por ello siempre es recomendable gestionar los parámetros de forma correcta.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTIwMzI4Nzk3ODEsMTI2Mzc1MTIzNSwyMT

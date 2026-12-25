@@ -10,6 +10,7 @@ author: Emirodgar
 date: 06/11/2023
 date_modified: 09/12/2026
 permalink: bloquear-rastreador-ia
+primary_cluster: ai-technical-seo
 
 ---
 

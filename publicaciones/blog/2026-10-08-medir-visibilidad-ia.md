@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 16/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: medir-visibilidad-ia
+primary_cluster: geo-analytics
 
 ---
 
@@ -279,5 +280,26 @@ Si tuviera que montarlo hoy para una web con poco tiempo:
 - Desconfía de cualquier cifra de visibilidad que no pueda explicar cómo se ha medido.
 
 Mejor una medición modesta y honesta que un panel precioso que nadie puede defender.
+
+Este es el método que sigo en mis [auditorías GEO](https://emirodgar.com/auditoria-geo). Si quieres un punto de partida y no tienes tiempo de montarlo, ahí explico qué incluyen. Y si después de medir hay que mejorar lo que sale, es el trabajo que hago como [consultor de visibilidad en IA](https://emirodgar.com/consultor-geo).
+
+## Más sobre medición
+
+**Visibilidad y negocio**
+
+* [El informe de IA generativa de Search Console](https://emirodgar.com/informe-ia-generativa-search-console)
+* [Zero-click y caída del CTR](https://emirodgar.com/zero-click-caida-ctr-ia)
+* [Monetizar la visibilidad en IA](https://emirodgar.com/monetizar-visibilidad-ia)
+* [Estimar el crecimiento SEO](https://emirodgar.com/estimacion-crecimiento-seo)
+
+**Datos de Google y reporting**
+
+* [Por qué GA4 y Search Console no coinciden](https://emirodgar.com/datos-gsc-ga4)
+* [La posición media no es un buen KPI](https://emirodgar.com/posicion-media-search-console-kpi)
+* [Regex en Search Console](https://emirodgar.com/regex-google-search-console)
+* [CTR en los resultados de Google](https://emirodgar.com/ctr-resultados-google)
+* [Informe de progreso de una auditoría](https://emirodgar.com/informe-progreso-auditoria-seo)
+
+Para todo lo demás, tienes el [índice de analítica digital](https://emirodgar.com/publicaciones-analitica).
 
 *Este artículo forma parte de la guía [GEO deja de adivinar y empieza a probar](https://emirodgar.com/geo-empieza-a-probar).*

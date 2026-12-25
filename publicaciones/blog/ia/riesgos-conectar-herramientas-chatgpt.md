@@ -10,6 +10,7 @@ feed: 1
 date: 22-09-2025
 folder: ia
 permalink: riesgos-conectar-herramientas-chatgpt
+primary_cluster: ai-tools
 
 ---
 

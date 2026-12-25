@@ -1,5 +1,5 @@
 ---
-title: Cómo usamos ChatGPT de verdad y por qué cambiará tu estrategia SEO
+title: Qué enseñan 1.800 conversaciones reales de ChatGPT sobre el SEO
 description: Un análisis de miles de prompts de ChatGPT revela cómo lo usan los usuarios realmente (¡piden resultados, no enlaces!) y qué significa esto para el futuro del SEO y tu estrategia de contenidos.
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 14-08-2025
-date_modified: 12/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: analisis-chatgpt-seo
+primary_cluster: geo
 ---
 
 Hace muy poco, un pequeño fallo de indexación en Google dejó al descubierto algo fascinante: **conversaciones reales de usuarios con ChatGPT**. Un pequeño tesoro para los que nos dedicamos a entender cómo busca la gente en internet.
@@ -47,6 +48,8 @@ Las personas ya no solo buscan información, buscan ejecución.
 Si te dedicas al marketing de contenidos, al B2B, al SEO o al mundo de la inteligencia artificial, es el momento de replantearlo todo. Como [consultor SEO](https://emirodgar.com/consultor-seo), mi consejo es claro: empieza a pensar en "resultados" y no solo en "palabras clave".
 
 El juego está cambiando, y los que no ajusten su estrategia se van a encontrar hablando solos.
+
+Esta muestra es pequeña y no representa a todos los usuarios. Para el uso general, mira [el estudio de OpenAI sobre para qué se usa ChatGPT](https://emirodgar.com/estudio-usos-chatgpt).
 
 *Este artículo forma parte de la guía [Cómo optimizar para AEO y aparecer en respuestas de ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt).*
 

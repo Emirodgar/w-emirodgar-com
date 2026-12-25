@@ -10,6 +10,7 @@ feed: 1
 date: 08-10-2025
 folder: marketing
 permalink: por-que-las-decisiones-de-compra-no-siempre-siguen-la-logica
+primary_cluster: ecommerce
 
 ---
 

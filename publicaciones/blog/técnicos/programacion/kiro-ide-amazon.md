@@ -10,6 +10,7 @@ feed: 1
 date: 25-09-2025
 folder: programacion
 permalink: kiro-ide-amazon-revolucion-programacion
+primary_cluster: ai-tools
 
 ---
 

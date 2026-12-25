@@ -18,11 +18,11 @@ Listado de publicaciones sobre SEO, IA aplicada y transformación digital
     <li><a href="https://emirodgar.com/publicaciones-seo">SEO Técnico</a></li>
     <li><a href="https://emirodgar.com/publicaciones-analitica">Analítica &amp; Datos</a></li>
     <li><a href="https://emirodgar.com/publicaciones-ia">IA &amp; Agentes</a></li>
-    <li><a href="https://emirodgar.com/publicaciones-geo">GEO &amp; Transformación Digital</a></li>
+    <li><a href="https://emirodgar.com/publicaciones-geo">GEO &amp; Búsqueda con IA</a></li>
     <li><a href="https://emirodgar.com/publicaciones-programacion">Recursos Técnicos</a></li>
 	  <li><a href="https://emirodgar.com/publicaciones-marketing">Marketing</a></li>
 	  <li><a href="https://emirodgar.com/publicaciones-estrategicas">Estratégicos</a></li>
-	  <li><a href="https://emirodgar.com/publicaciones-offtopic">Offtopic</a></li>
+	  <li><a href="https://emirodgar.com/publicaciones-offtopic">Archivo personal</a></li>
   </ul>
 </nav>
 
@@ -54,8 +54,6 @@ Busca por título o categoría, o consulta la lista completa ordenada por fecha,
 {% for page in site.pages %}{% if page.title != null and page.date != null and page.folder == "marketing" %}    <tr data-cat="Marketing" data-date="{{ page.date }}" data-modified="{{ page.date_modified }}"><td class="pl-col-cat"><span class="pl-badge-cat">Marketing</span></td><td class="pl-col-title"><a href="{{ page.url }}">{{ page.title }}</a></td><td class="pl-col-date">{{ page.date }}</td></tr>
 {% endif %}{% endfor %}
 {% for page in site.pages %}{% if page.title != null and page.date != null and page.folder == "estrategicos" %}    <tr data-cat="Estratégicos" data-date="{{ page.date }}" data-modified="{{ page.date_modified }}"><td class="pl-col-cat"><span class="pl-badge-cat">Estratégicos</span></td><td class="pl-col-title"><a href="{{ page.url }}">{{ page.title }}</a></td><td class="pl-col-date">{{ page.date }}</td></tr>
-{% endif %}{% endfor %}
-{% for page in site.pages %}{% if page.title != null and page.date != null and page.folder == "offtopic" %}    <tr data-cat="Offtopic" data-date="{{ page.date }}" data-modified="{{ page.date_modified }}"><td class="pl-col-cat"><span class="pl-badge-cat">Offtopic</span></td><td class="pl-col-title"><a href="{{ page.url }}">{{ page.title }}</a></td><td class="pl-col-date">{{ page.date }}</td></tr>
 {% endif %}{% endfor %}
   </tbody>
 </table>

@@ -11,6 +11,7 @@ feed: 1
 date: 15-10-2025  
 folder: ia
 permalink: alternativas-docker  
+primary_cluster: ai-tools
 
 ---
 

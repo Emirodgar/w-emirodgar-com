@@ -6,10 +6,11 @@ sitemap: 1
 feed: 1
 folder: programacion
 date: 27/01/2022
-date_modified: 12/10/2026
+date_modified: 25/12/2026
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: cambiar-user-agent-chrome
+primary_cluster: technical-seo
 
 ---
 
@@ -73,6 +74,8 @@ Puedes consultar el listado oficial y actualizado en la [documentación de rastr
 - **Desde código**, por ejemplo con Puppeteer o Playwright, para automatizar pruebas con distintos user agents.
 
 Para más información, consulta la [documentación oficial de Chrome DevTools](https://developer.chrome.com/docs/devtools/device-mode/override-user-agent).
+
+Si lo que quieres es ver tu web como la ve Google, cambiar el User Agent no basta. Aquí explico [cómo emular a Googlebot](https://emirodgar.com/emular-googlebot).
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTEyNjQzNDcyMzEsOTA4ODgwMzEzLC0zMT

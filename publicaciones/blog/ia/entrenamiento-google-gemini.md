@@ -11,6 +11,7 @@ date: 19-09-2025
 date_modified: 17/09/2026
 folder: ia
 permalink: entrenamiento-google-gemini
+primary_cluster: ai-tools
 ---
 
 Cada vez que interactuamos con una inteligencia artificial como Gemini, solemos ver un pequeño icono de una chispa o una estrella, vendiéndonos la idea de que estamos ante una especie de "magia tecnológica". Pero, ¿y si te dijera que detrás de esa fachada brillante hay un ejército de miles de personas **sobrecargadas de trabajo y mal pagadas**?

@@ -11,6 +11,7 @@ date: 19/05/2021
 date_modified: 25/11/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: pilares-seo
+primary_cluster: seo-strategy
 
 ---
 

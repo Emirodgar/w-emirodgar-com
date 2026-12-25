@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 19-09-2025
-date_modified: 09/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: datos-estructurados-seo-llm
+primary_cluster: ai-technical-seo
 ---
 
 El mundo del SEO está en plena ebullición con la llegada de la inteligencia artificial generativa, y con ella, un montón de dudas. Una de las preguntas que más resuenan en la cabeza de muchos profesionales es: **¿qué pasa ahora con los datos estructurados?** ¿Siguen siendo importantes o los nuevos modelos de lenguaje como los que usa Google simplemente los ignoran?
@@ -88,3 +89,5 @@ Así que la próxima vez que alguien te diga que el `schema` ya no importa por l
 *Este artículo forma parte de la guía [SEO técnico en la era de la inteligencia artificial](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo).*

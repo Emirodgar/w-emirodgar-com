@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1  
 feed: 1  
 date: 14-10-2025  
+date_modified: 25/12/2026
 folder: seo
 permalink: regex-google-search-console  
+primary_cluster: geo-analytics
 ---  
 
 
@@ -125,3 +127,4 @@ Eso sí, ten en cuenta que al aplicar filtros regex, Search Console suma las mé
 
 Y si lo que necesitas es compartir esos informes sin exponer datos sensibles, aquí tienes [cómo ocultarlos al compartir pantalla](https://emirodgar.com/ocultar-datos-gsc).
 
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*

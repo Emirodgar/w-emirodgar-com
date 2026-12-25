@@ -11,6 +11,7 @@ date: 27/01/2022
 date_modified: 13/10/2026
 folder: seo
 permalink: google-vs-buscadores
+primary_cluster: seo-strategy
 
 --- 
 

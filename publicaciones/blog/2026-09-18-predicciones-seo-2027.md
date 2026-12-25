@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 18-09-2026
-date_modified: 12/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: predicciones-seo-2027
+primary_cluster: geo
 
 ---
 
@@ -67,3 +68,5 @@ Su propuesta es que alguien con poder decida con evidencia incompleta, explique 
 *Este artículo forma parte de la guía [GEO deja de adivinar y empieza a probar](https://emirodgar.com/geo-empieza-a-probar).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [Estrategia SEO para dirección y marketing](https://emirodgar.com/estrategia-seo).*

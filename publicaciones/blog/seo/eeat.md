@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 03-03-2025
-date_modified: 16/12/2026
+date_modified: 25/12/2026
 folder: seo
 permalink: eeat-seo
+primary_cluster: brand-authority
 
 ---
 
@@ -66,3 +67,5 @@ Shepard cita también el trabajo de Olivier de Segonzac, que relaciona campos in
 La prueba que propone para revisar una página me parece la mejor parte: **quita todo lo que aporta la experiencia humana y mira cuánta información importante pierdes**. Si pierdes poco, la página no era muy humana, por muchas frases personales que le hayas añadido al final. Es lo mismo que defiende Lily Ray en el apartado anterior: la experiencia tiene que estar en el diseño del contenido desde el principio, no añadida como adorno.
 
 Si ya conoces estos conceptos y quieres ir más allá, te interesará ver [qué hay realmente detrás del E-E-A-T de Google](https://emirodgar.com/que-hay-realmente-detras-del-e-e-a-t-de-google) según las filtraciones de su API, o el [análisis de las 15.000 webs que Google considera más fiables](https://emirodgar.com/analisis-paginas-fiables-google), un buen ejemplo práctico de autoridad y confianza.
+
+*Este artículo forma parte de la guía [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo).*

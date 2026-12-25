@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 18/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: google-ai-mode-seo
+primary_cluster: google-ai
 
 ---
 
@@ -121,6 +122,8 @@ Los límites son los suyos y conviene respetarlos: un solo sitio, un solo experi
 
 Es el mismo SEO de siempre, pero con una pregunta más: si te citan y qué hacen después.
 
+Si te preocupa cómo afecta a tu web, lo trabajo dentro de mi [servicio de consultoría GEO](https://emirodgar.com/consultor-geo).
+
 *Este artículo forma parte de la guía [AI Overviews en Google qué significa para editores y marcas en 2026](https://emirodgar.com/ai-overviews-google-publishers).*
 
-*Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+*Este artículo forma parte de la guía de referencia [Qué es GEO](https://emirodgar.com/que-es-geo).*

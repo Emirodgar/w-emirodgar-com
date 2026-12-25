@@ -11,6 +11,7 @@ date: 08-10-2025
 date_modified: 18/11/2026  
 folder: seo
 permalink: como-google-clasifica-imagenes  
+primary_cluster: web-performance
 ---  
 
 

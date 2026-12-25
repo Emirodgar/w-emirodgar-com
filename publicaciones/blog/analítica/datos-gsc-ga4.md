@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 26-03-2025
-date_modified: 13/10/2026
+date_modified: 25/12/2026
 folder: analitica
 permalink: datos-gsc-ga4
+primary_cluster: geo-analytics
 ---
 
 
@@ -102,3 +103,5 @@ Esa limitación pesa especialmente en el informe de IA generativa, donde la expo
 
 
 ¿Tienes dudas sobre cómo interpretar estos datos? ¡Déjalas en los comentarios o contacta conmigo en [Emirodgar.com](https://emirodgar.com)! 🚀
+
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*

@@ -5,11 +5,13 @@ lang: es_ES
 author: Emirodgar
 layout: emirodgar_post
 date: 19/05/2021
+date_modified: 25/12/2026
 sitemap: 1
 feed: 1
 folder: seo
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: optimizacion-imagenes-seo
+primary_cluster: web-performance
 
 ---
 
@@ -137,7 +139,7 @@ Hay métodos automáticos para [optimizar en bloque nuestras imágenes](https://
 
 Google ha diseñado su propio formato de imagen, [WebP](https://developers.google.com/speed/webp/), con el que ahorramos entre un 20%-40% de tamaño sin perder calidad. Pero ojo, [no todos los navegadores web aún dan soporte](https://caniuse.com/#feat=webp) a este formato.
 
-
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTQ0ODc0NzY0NCwyNzIyMzIxNThdfQ==

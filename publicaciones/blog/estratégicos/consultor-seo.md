@@ -6,7 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 27/01/2022
-date_modified: 28/11/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -194,6 +194,8 @@ La inversión requerida varía según la complejidad del sitio web, el estado t�
 | **Consultoría por Horas / Ad-hoc** | 60€ – 120€/hora | $65 – $130 USD/hora | Sesiones estratégicas, resolución de problemas puntuales o soporte a desarrolladores. |
 | **Proyectos Complejos / Migraciones** | Desde 1.200€ | Desde $1.300 USD | Acompañamiento en rediseños, cambios de dominio o migraciones de CMS sin perder tráfico. |
 
+Si quieres saber qué incluye cada opción y cuándo te sale a cuenta, lo desarrollo en [presupuesto SEO](https://emirodgar.com/presupuesto-seo).
+
 ### ¿Cuánto puede cobrar un consultor SEO en el extremo alto del mercado?
 
 Las cifras de la tabla son las que manejo en España y LatAm, pero el techo del mercado está mucho más arriba. Eli Schwartz, autor de *Product-Led SEO* y consultor en solitario para empresas como Tinder, Coinbase o LinkedIn, defiende en esta conversación con Tim Soulo que ningún consultor SEO debería cobrar a un cliente menos de 10.000 $ al mes. Según cuenta, conoce a consultores independientes que facturan más de 100.000 $ mensuales a un solo cliente, porque cobran por el valor que aportan y no por las horas que dedican.
@@ -217,8 +219,10 @@ Según el tipo de proyecto, puede interesarte profundizar en alguno de estos enf
 
 * **[Consultor SEO Freelance](https://emirodgar.com/consultor-seo-freelance):** cómo trabajo sin la estructura ni los sobrecostes de una agencia, con trato directo de principio a fin.
 * **[Consultor SEO Internacional](https://emirodgar.com/consultor-seo-internacional):** estrategias de posicionamiento multi-país para empresas que se expanden a México, Colombia, Argentina o Chile, con homologación ICEX Next. También con página específica para [México](https://emirodgar.com/consultor-seo-mexico) y [Colombia](https://emirodgar.com/consultor-seo-colombia).
-* **[Consultor SEO para Automoción y Renting](https://emirodgar.com/consultor-seo-automocion):** arquitectura de URLs por modelo, SEO técnico de escaparates con ofertas cambiantes y medición de la visibilidad en IA para marcas y operadores de renting y alquiler.
+* **[Consultor SEO para Automoción](https://emirodgar.com/consultor-seo-automocion):** arquitectura de URLs por modelo, coordinación con concesionarios y medición de la visibilidad en IA para marcas y redes de venta.
 * **[Consultor SEO para Ecommerce](https://emirodgar.com/consultor-seo-ecommerce):** optimización técnica de catálogos grandes, navegación por facetas, datos estructurados de producto y migraciones sin pérdida de tráfico.
+
+Si buscas experiencia en tu mercado, en [SEO por sectores](https://emirodgar.com/sectores) tienes también medios, hoteles, renting, marketplaces y universidades.
 
 ---
 
@@ -233,7 +237,7 @@ Para proteger la reputación y la facturación de tu negocio, evalúa siempre lo
 
 > **Advertencia de Seguridad:** Desconfía de cualquier profesional o agencia que **garantice la primera posición en Google**, prometa resultados inmediatos en menos de 30 días o utilice técnicas automatizadas desactualizadas (*Black Hat SEO*). El SEO es un proceso progresivo que requiere validación técnica y adaptación continua a los algoritmos.
 
-Si quieres comparar opciones antes de decidir, aquí tienes mi [ranking de los mejores consultores SEO en España](https://emirodgar.com/mejores-consultores-seo-espana).
+Tienes más ayuda en [cómo elegir agencia SEO](https://emirodgar.com/como-elegir-agencia-seo) y en [consultor, agencia o alguien interno](https://emirodgar.com/contratar-consultor-seo). Y si quieres comparar opciones antes de decidir, aquí tienes mi [ranking de los mejores consultores SEO en España](https://emirodgar.com/mejores-consultores-seo-espana).
 
 ---
 
@@ -246,3 +250,5 @@ Si buscas un análisis honesto sobre las posibilidades reales de crecimiento org
 * **Ubicación:** España (Servicios para España, México, Colombia, Argentina, Chile y resto de Hispanoamérica)
 
 [👉 Reservar Consultoría SEO Inicial](https://emirodgar.com/contacto)
+
+Si tu empresa está en Salamanca, tienes los servicios y casos locales en [consultor SEO en Salamanca](https://emirodgar.com/consultor-seo-salamanca).

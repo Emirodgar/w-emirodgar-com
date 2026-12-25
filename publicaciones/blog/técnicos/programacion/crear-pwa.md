@@ -7,6 +7,7 @@ feed: 1
 folder: programacion
 layout: emirodgar_post
 date: 15/05/2021
+date_modified: 25/12/2026
 permalink: como-crear-una-progressive-web-app
 author:
   twitter: emirodgar
@@ -109,6 +110,9 @@ Puedes utilizar el proyecto open source [PWA Builder](https://pwa.cafe/) como pl
 ## Marketplace de PWAs
 
 Al igual que ocurre con las aplicaciones de Android o iOS, las PWA también tienen su propia página que las agrupa y nos permite acceder a ellas fácilmente. Se llama [Appsco](https://appsco.pe).
+
+Si tu PWA pinta el contenido con JavaScript, comprueba antes [qué rastreadores lo ven](https://emirodgar.com/csr-vs-ssr-rastreadores-javascript).
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTE1MTU1MDY2MCwtMTc2Mjk5NjUzNyw3Mz
 I5MTkyMDMsNTc4MTEwMjIyXX0=

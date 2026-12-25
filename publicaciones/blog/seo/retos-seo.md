@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 19/09/2024
-date_modified: 14/10/2026
+date_modified: 25/12/2026
 folder: seo
 permalink: retos-seo
+primary_cluster: seo-strategy
 
 --- 
 
@@ -110,3 +111,5 @@ Las frecuentes actualizaciones del algoritmo de Google, especialmente aquellas c
 Espero que estos retos nos ayuden a salir reforzados y que nos conviertan en mejores profesionales del SEO.
 
 *Este artículo forma parte de la guía [GEO deja de adivinar y empieza a probar](https://emirodgar.com/geo-empieza-a-probar).*
+
+*Este artículo forma parte de la guía [Estrategia SEO para dirección y marketing](https://emirodgar.com/estrategia-seo).*

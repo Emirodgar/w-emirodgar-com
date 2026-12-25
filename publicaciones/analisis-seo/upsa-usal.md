@@ -8,6 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 0
 date: 10/09/2026
+date_modified: 25/12/2026
 last_update: 10 de septiembre de 2026
 folder: Educación superior
 tag: SEO competitivo
@@ -24,7 +25,7 @@ permalink: /analisis-seo/upsa-usal
 
 <div class="pd-section">
 <h2 class="pd-section-title">Resumen ejecutivo</h2>
-<p class="as-lead">En volumen bruto, <b>usal.es</b> gana con claridad: 18 veces más tráfico orgánico estimado, 19 veces más keywords y casi el doble de Authority Score que <b>upsa.es</b>. Pero esa distancia es engañosa si se mira de cerca: buena parte de la cola larga de USAL viene de contenido no institucional alojado en sus subdominios (blogs personales, un diccionario, resultados deportivos), su presencia en el Top 10 lleva cayendo de forma sostenida desde 2024 (-29%) y aún no ha tocado suelo. UPSA, con mucho menos volumen, tiene un perfil de keywords casi puramente de marca, ha mantenido el tráfico estable en dos años (+14%) y su Top 10 está hoy un 6% por encima de donde empezó, tras un pico del +48% a comienzos de 2025.</p>
+<p class="as-lead">En volumen bruto, <b>usal.es</b> gana con claridad: 12 veces más tráfico orgánico estimado, 19 veces más keywords y casi el doble de Authority Score que <b>upsa.es</b>. Pero esa distancia es engañosa si se mira de cerca: buena parte de la cola larga de USAL viene de contenido no institucional alojado en sus subdominios (blogs personales, un diccionario, resultados deportivos), su presencia en el Top 10 lleva cayendo de forma sostenida desde 2024 (-29%) y aún no ha tocado suelo. UPSA, con mucho menos volumen, tiene un perfil de keywords casi puramente de marca, ha mantenido el tráfico estable en dos años (+14%) y su Top 10 está hoy un 6% por encima de donde empezó, tras un pico del +48% a comienzos de 2025.</p>
 </div>
 
 <div class="pd-section">
@@ -156,7 +157,7 @@ permalink: /analisis-seo/upsa-usal
 <div class="pd-section">
 <h2 class="pd-section-title">Ranking</h2>
 <ul class="pd-list">
-<li><b>1º usal.es</b> — domina en escala bruta (18x más tráfico, 19x más keywords, 9x más dominios de referencia, Authority Score 55 vs 39), pero su Top 10 lleva cayendo sin freno desde mayo de 2024 y aún no toca suelo, y una parte relevante de esa cola larga es contenido incidental (dictionary/deportes/blogs personales en subdominios) ajeno a la actividad de "estudiar en la USAL".</li>
+<li><b>1º usal.es</b> — domina en escala bruta (12x más tráfico, 19x más keywords, 9x más dominios de referencia, Authority Score 55 vs 39), pero su Top 10 lleva cayendo sin freno desde mayo de 2024 y aún no toca suelo, y una parte relevante de esa cola larga es contenido incidental (dictionary/deportes/blogs personales en subdominios) ajeno a la actividad de "estudiar en la USAL".</li>
 <li><b>2º upsa.es</b> — mucho menor en volumen absoluto, pero con la foto de tendencia más sana del par: tráfico +14% en dos años, Top 10 +6% neto (pico +48% en enero de 2025) y un perfil de keywords casi enteramente de marca/transaccional.</li>
 </ul>
 </div>
@@ -224,4 +225,5 @@ permalink: /analisis-seo/upsa-usal
 <li>La métrica más sana para vigilar mes a mes en este par es el Top 10: UPSA lo tiene en mejora neta desde 2024, USAL en caída sostenida y todavía sin tocar suelo — si esa tendencia se mantiene en la próxima actualización, es el dato que más debería preocupar a USAL.</li>
 <li>No saques conclusiones de negocio del nº de keywords o de backlinks brutos de este par sin contrastarlos antes con datos propios: aquí en concreto son ruido de base de datos, no señal.</li>
 </ul>
+<p>¿Gestionas la web de una universidad o de una escuela? Aquí explico cómo trabajo el <a href="https://emirodgar.com/seo-para-universidades">SEO para universidades</a>.</p>
 </div>

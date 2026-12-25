@@ -8,7 +8,9 @@ feed: 1
 folder: seo
 author: Emirodgar
 date: 20/02/2024
+date_modified: 25/12/2026
 permalink: buen-seo
+primary_cluster: seo-strategy
 
 ---
 
@@ -32,3 +34,5 @@ Asimismo, la figura del "gurú del SEO" está desvaneciéndose, dando paso a una
 A medida que la industria del SEO continúa madurando, es crucial mantener la comunidad unida. No debemos olvidarnos de lo que realmente importa: **el impacto en los resultados empresariales**. En este contexto evolutivo, la verdadera excelencia en SEO radica en su capacidad para **permanecer discretamente eficaz, beneficiando a todos los involucrados sin necesidad de reconocimiento explícito**.
 
 Podéis encontrar información adicional en mi publicación de [7 habilidades que definen a un buen SEO](https://emirodgar.com/habilidades-seo)
+
+*Este artículo forma parte de la guía [Estrategia SEO para dirección y marketing](https://emirodgar.com/estrategia-seo).*

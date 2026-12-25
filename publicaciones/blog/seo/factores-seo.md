@@ -10,6 +10,7 @@ date: 27/01/2022
 date_modified: 21/10/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: factores-seo
+primary_cluster: seo-strategy
 
 ---
 

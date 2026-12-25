@@ -10,6 +10,7 @@ feed: 1
 date: 24-09-2025
 folder: seo
 permalink: robots-txt-arquitectura-web
+primary_cluster: technical-seo
 ---
 
 Seguro que más de una vez has recurrido al archivo `robots.txt` para tapar agujeros. Es una solución rápida y aparentemente eficaz para evitar que Google rastree URLs que no te interesan, como filtros, parámetros o secciones de poco valor. Pero, seamos sinceros, la mayoría de las veces, **usar el `robots.txt` de esta manera es como poner una tirita sobre una herida que necesita puntos**. Sabemos que Google puede ignorar (y de hecho lo hace en muchas ocasiones) esas instrucciones.

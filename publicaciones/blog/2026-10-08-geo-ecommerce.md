@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 16/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: geo-ecommerce
+primary_cluster: ecommerce
 
 ---
 
@@ -161,6 +162,10 @@ Mi lectura para una tienda: el agente todavía no compra, investiga y compara, y
 
 En ecommerce, el SEO siempre fue un trabajo de datos de producto. Con la IA, más todavía.
 
+Si necesitas ordenar feed, fichas y presencia fuera de tu tienda, lo trabajo dentro de mi [consultoría GEO para empresas](https://emirodgar.com/consultor-geo).
+
 *Este artículo forma parte de la guía [Cómo preparar tu web para agentes de IA](https://emirodgar.com/preparar-web-agentes-ia).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [SEO para ecommerce](https://emirodgar.com/seo-ecommerce).*

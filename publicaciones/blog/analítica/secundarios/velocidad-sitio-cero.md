@@ -10,6 +10,7 @@ folder: analitica
 date: 08/02/2022
 image: https://emirodgar.com/cdn/images/og/analitica.png
 permalink: velocidad-sitio-analytics
+primary_cluster: analytics
 
 ---
 

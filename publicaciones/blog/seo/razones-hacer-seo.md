@@ -4,12 +4,14 @@ description: Algunos datos que seguramente no sabías sobre el SEO y el impacto 
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 date: 19/05/2021
+date_modified: 25/12/2026
 author: Emirodgar
 sitemap: 1
 feed: 1
 folder: seo
 lang: es_ES
 permalink: razones-hacer-seo
+primary_cluster: seo-strategy
 
 --- 
 
@@ -75,6 +77,9 @@ Los resultados suelen aparecer a medio/largo plazo por lo que es crucial monitor
  - El recuento promedio de palabras de una publicación de blog de primer resultado en la primera página de Google [es de 1,890 palabras](http://backlinko.com/search-engine-ranking).
  - En promedio, el contenido que mejor posiciona suele tener un mayor número de enlaces provienentes de páginas relacionadas con el término de búsqueda.
  - La primera publicación de clasificación en una página de resultados de motor de búsqueda (SERP) obtendrá el 32.5% de los clics.
+
+Si ya tienes claro que quieres invertir, en mis [servicios de consultoría SEO y GEO](https://emirodgar.com/servicios) puedes ver por dónde empezar según tu situación.
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbNDk0MjcxNTA0LC0xMzk4MTEwNjksMjEwNz
 Q1ODMwMyw2MDYxNTgzMzcsMTQxNDMxOTIxMCwtODk3OTY4ODE1

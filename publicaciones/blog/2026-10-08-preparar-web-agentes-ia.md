@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 14/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: preparar-web-agentes-ia
+primary_cluster: ai-agents
 
 ---
 
@@ -131,6 +132,8 @@ Primero que el contenido esté en el HTML inicial. Después, los controles reale
 Tu interfaz ya es una interfaz de software para los agentes, aunque nadie la haya documentado ni testeado. Mejor probarla tú antes que enterarte por una venta perdida.
 
 *Esta guía forma parte de [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [SEO técnico en la era de la inteligencia artificial](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).*
 
 ## Más sobre este tema
 

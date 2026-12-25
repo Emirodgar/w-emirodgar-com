@@ -8,9 +8,10 @@ feed: 1
 folder: seo
 layout: emirodgar_post
 date: 19/05/2021
-date_modified: 16/12/2026
+date_modified: 25/12/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: core-web-vitals-problemas
+primary_cluster: web-performance
 
 ---
 
@@ -120,3 +121,4 @@ Por lo tanto, no es necesario invertir recursos en solucionar un problema que ya
 Si solo nos basamos en GSC para evaluar las CWV, podemos estar tomando decisiones con información incompleta o desactualizada. 
 Complementar con herramientas como Marfeel o soluciones personalizadas es clave para obtener una visión más realista del rendimiento web.
 
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

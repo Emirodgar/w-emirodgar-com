@@ -10,6 +10,7 @@ sitemap: 1
 feed: 1
 folder: seo
 permalink: atributos-enlaces-google
+primary_cluster: technical-seo
 
 --- 
 

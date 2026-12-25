@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 30-09-2025
-date_modified: 12/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: como-la-ia-esta-cambiando-la-forma-en-que-buscamos-en-internet
+primary_cluster: geo
 ---
 
 Los hábitos de búsqueda llevan años marcados por Google, pero la inteligencia artificial generativa está empezando a modificar la forma en que encontramos respuestas.
@@ -50,4 +51,4 @@ Para editores y medios, la buena noticia es que aunque este tráfico sea menor, 
 
 *Este artículo forma parte de la guía [GEO deja de adivinar y empieza a probar](https://emirodgar.com/geo-empieza-a-probar).*
 
-*Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+*Este artículo forma parte de la guía de referencia [Qué es GEO](https://emirodgar.com/que-es-geo).*

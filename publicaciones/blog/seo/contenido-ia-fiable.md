@@ -10,6 +10,7 @@ feed: 1
 date: 30-09-2025
 folder: ia
 permalink: contenido-con-ia-como-usarlo-sin-perder-la-confianza-del-publico
+primary_cluster: geo
 ---
 
 

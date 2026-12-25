@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 20-11-2026
-date_modified: 20-11-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: chatgpt-business-hub-reclamar-marca
+primary_cluster: brand-authority
 
 ---
 
@@ -112,3 +113,5 @@ Si tu marca ya está reclamada por otra persona, abre su perfil, pulsa el menú 
 5. **Medir lo que Business Hub no cuenta** (competidores, menciones sin enlace, exactitud) con prompts reales y varias ejecuciones.
 
 *Este artículo forma parte de la guía [Cómo auditar y proteger tu marca en las respuestas de la IA](https://emirodgar.com/proteccion-marca-ia) y de [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial), por si queréis profundizar más.*
+
+*Este artículo forma parte de la guía [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo).*

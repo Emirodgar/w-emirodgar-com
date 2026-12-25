@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 25-09-2025
+date_modified: 25/12/2026
 folder: programacion
 permalink: /crear-asistente-conocimiento-ia-rag/
+primary_cluster: relevance-engineering
 
 ---
 
@@ -79,3 +81,5 @@ En resumen, construir un asistente con RAG ya no es ciencia ficción. Es una for
 En esta misma línea de IA aplicada al desarrollo, te puede interesar [Kiro, el IDE de Amazon centrado en objetivos](https://emirodgar.com/kiro-ide-amazon-revolucion-programacion) en lugar de solo autocompletar código, o [Notebook LM](https://emirodgar.com/notebook-lm-google-ia-investigacion) si lo que buscas es una herramienta ya lista para usar sin programar nada.
 
 Y si vas a desplegar tu propio asistente en un servidor, quizá te interese revisar antes las [alternativas a Docker](https://emirodgar.com/alternativas-docker) para contenerizarlo.
+
+*Este artículo forma parte de la guía [Ingeniería de relevancia, cómo buscan y eligen información Google y la IA](https://emirodgar.com/ingenieria-relevancia).*

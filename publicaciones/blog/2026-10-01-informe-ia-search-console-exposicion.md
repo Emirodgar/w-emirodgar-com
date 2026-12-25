@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 01-10-2026
-date_modified: 16/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: informe-ia-generativa-search-console
+primary_cluster: geo-analytics
 
 ---
 
@@ -182,4 +183,8 @@ Dicho esto, creo que la idea de fondo es acertada. Un informe de visibilidad no 
 
 Si lo pruebas, empieza por lo simple: exporta las páginas, agrúpalas por sección, añade una sola métrica de negocio y compara. Con eso ya sabes qué parte de tu web merece que le dediques más tiempo.
 
+Este cruce de exposición y negocio también forma parte de la [auditoría GEO](https://emirodgar.com/auditoria-geo), junto con las menciones, las citas y las fuentes.
+
 *Este artículo forma parte de la guía [AI Overviews en Google qué significa para editores y marcas en 2026](https://emirodgar.com/ai-overviews-google-publishers).*
+
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*

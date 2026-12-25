@@ -11,6 +11,7 @@ date: 22-09-2026
 date_modified: 18/11/2026
 folder: geo
 permalink: segmentar-bloqueo-bots
+primary_cluster: ai-technical-seo
 
 ---
 

@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
+date_modified: 25/12/2026
 folder: seo
 permalink: datos-estructurados-periodico
+primary_cluster: media
 
 --- 
 
@@ -55,6 +57,8 @@ De momento, Google [sólo soporta los siguientes elementos](https://developers.g
 Si vamos a escribir un artículo que proporciona instrucciones para completar una tarea o lograr un resultado siguiendo una serie de pasos, debemos etiquetarlo como [`HowTo`](https://schema.org/HowTo).
 
 En este caso es importante que el artículo también esté etiquetado como `NewsArticle` o `Article`.  Al igual que antes, recomendamos consultar la [documentación de Google](https://developers.google.com/search/docs/advanced/structured-data/how-to) para ajustarlos a los requisitos para disponer de resultados enriquecidos.
+
+El marcado es solo una parte. Aquí explico el trabajo completo de [SEO para un periódico o medio digital](https://emirodgar.com/seo-para-medios).
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTc0NzQ0MTA2OCwxMzk4MDAzMjQ0LC0yMD

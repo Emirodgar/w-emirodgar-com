@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08/02/2022
+date_modified: 25/12/2026
 folder: analitica
 permalink: funnel-compra-ecommerce
+primary_cluster: ecommerce
 
 --- 
 
@@ -170,6 +172,9 @@ Los diferentes valores de  `Fase de compra` que debemos usar son los siguientes:
 Por último, pero no menos importante, si queremos poder visualizar el porcentaje de personas que avanzan en nuestro funnel, lo podremos hacer seleccionando dos métricas de forma invertida (es decir, primero la que tiene menos valor y después la anterior), pulsamos botón derecho y seleccionamos la opción de `combinar datos`. Automáticamente aparecerá el valor que estamos buscando.
 
 ![data studio combinar datos](https://emirodgar.com/cdn/images/posts/data-studio-combinar-datos.jpg){:class="img-responsive"}
+
+*Este artículo forma parte de la guía [SEO para ecommerce](https://emirodgar.com/seo-ecommerce).*
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTE0NzQ4NjI3MjgsMjY4NjEzOTk4LDI4Mj
 Q5NjgwOSw5NzMxMTAyMTAsLTEzNTE3MTQ4NjAsNTMzMDkzMjEy

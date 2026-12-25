@@ -10,6 +10,7 @@ feed: 1
 date: 08/02/2022
 folder: analitica
 permalink: ga4-not-set
+primary_cluster: analytics
 
 --- 
 

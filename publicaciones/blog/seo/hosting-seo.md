@@ -4,13 +4,14 @@ description: No es un factor SEO directo pero sí puede afectar a nuestra estrat
 image: https://emirodgar.com/cdn/images/og/auditoria.png
 layout: emirodgar_post
 date: 19/05/2021
-date_modified: 26/10/2026
+date_modified: 25/12/2026
 author: Emirodgar
 folder: seo
 lang: es_ES
 sitemap: 1
 feed: 1
 permalink: hosting-seo
+primary_cluster: web-performance
 
 ---
 
@@ -87,6 +88,9 @@ Un buen servidor web nos tiene que permitir llevar a cabo acciones específicas 
 -   Servidores DNS y configuraciones asociadas
 
 Un buen hosting debe darnos acceso completo a las configuraciones antes mencionadas dado que si no fuéramos capaces de poder operar con redirecciones o personalizar ciertos aspectos de nuestra página estaríamos limitando enormemente factores cruciales para nuestra estrategia SEO.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMzE3NzI5MjkzLDEwMDM3MTAwOTJdfQ==
 -->

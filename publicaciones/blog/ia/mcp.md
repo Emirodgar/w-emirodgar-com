@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 30-09-2025
+date_modified: 25/12/2026
 folder: ia
 permalink: que-es-mcp
+primary_cluster: ai-agents
 
 ---
 
@@ -76,3 +78,5 @@ El **Protocolo de Contexto de Modelo (MCP)** simplifica y potencia la conexión 
 Estamos ante un estándar que, si se consolida, **puede transformar la relación entre las personas y la tecnología**: menos clics, menos complicaciones y más productividad.
 
 *Este artículo forma parte de la guía [Cómo preparar tu web para agentes de IA](https://emirodgar.com/preparar-web-agentes-ia).*
+
+*Este artículo forma parte de la guía [SEO técnico en la era de la inteligencia artificial](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).*

@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 18-11-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: keywords-siguen-importando-ia
+primary_cluster: relevance-engineering
 
 ---
 
@@ -68,4 +70,4 @@ Las keywords no son la verdad única ni un dogma, pero tirarlas a la basura sin 
 
 *Este artículo forma parte de la guía [GEO deja de adivinar y empieza a probar](https://emirodgar.com/geo-empieza-a-probar).*
 
-*Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+*Este artículo forma parte de la guía de referencia [Qué es GEO](https://emirodgar.com/que-es-geo).*

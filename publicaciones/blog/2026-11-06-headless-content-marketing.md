@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 06-11-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: headless-content-marketing
+primary_cluster: relevance-engineering
 
 ---
 
@@ -101,3 +103,5 @@ El método y sus límites los tienes en [cómo medir tu visibilidad en la IA sin
 Su cierre es que la única respuesta equivocada es no responder. Estoy de acuerdo en eso, aunque no en responder a lo loco.
 
 *Este artículo forma parte de la guía [Cómo optimizar para AEO y aparecer en respuestas de ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt).*
+
+*Este artículo forma parte de la guía [Ingeniería de relevancia, cómo buscan y eligen información Google y la IA](https://emirodgar.com/ingenieria-relevancia).*

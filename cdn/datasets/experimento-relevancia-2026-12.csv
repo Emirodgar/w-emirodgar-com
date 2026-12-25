@@ -1,0 +1,41 @@
+﻿id,consulta,tipo,url_correcta,bm25_solo_pasaje,bm25_con_titulo,lsa_solo_pasaje,lsa_con_titulo,hibrido_solo_pasaje,hibrido_con_titulo
+1,qué diferencia hay entre GEO y AEO,literal,https://emirodgar.com/que-es-geo,2,1,1,1,1,1
+2,qué es el query fan-out,literal,https://emirodgar.com/contenido-citable-query-fan-out,2,1,2,1,2,1
+3,para qué sirve el fichero llms.txt,literal,https://emirodgar.com/llms-txt,2,1,3,1,3,1
+4,qué es el protocolo MCP,literal,https://emirodgar.com/que-es-mcp,3,1,1,1,2,1
+5,qué rastreadores ejecutan JavaScript,literal,https://emirodgar.com/csr-vs-ssr-rastreadores-javascript,2,1,4,1,2,1
+6,cómo aparecer en Google Discover,literal,https://emirodgar.com/google-discover-visibilidad,1,1,2,1,1,1
+7,qué significa not set en GA4,literal,https://emirodgar.com/ga4-not-set,1,1,1,1,1,1
+8,cómo bloquear GPTBot,literal,https://emirodgar.com/bloquear-rastreador-ia,2,2,2,2,2,2
+9,qué es la indexación selectiva,literal,https://emirodgar.com/indexacion-selectiva,3,1,4,1,4,1
+10,qué es una entidad en SEO,literal,https://emirodgar.com/entidades-seo-geo,3,1,2,1,2,1
+11,cómo usar expresiones regulares en Search Console,literal,https://emirodgar.com/regex-google-search-console,1,1,1,1,1,1
+12,cómo configurar el user id en Tag Manager,literal,https://emirodgar.com/userid-analytics-tag-manager,2,1,2,1,2,1
+13,qué es una redirección 307,literal,https://emirodgar.com/redireccion-307,1,1,1,1,1,1
+14,qué es el bosque oscuro,literal,https://emirodgar.com/bosque-oscuro,4,2,2,2,3,2
+15,cómo hacer SEO en YouTube,literal,https://emirodgar.com/seo-videos-youtube,2,2,1,1,1,1
+16,qué es la etiqueta canonical,literal,https://emirodgar.com/etiqueta-canonica,1,1,1,1,1,1
+17,cómo optimizar core web vitals,literal,https://emirodgar.com/core-web-vitals-problemas,6,2,6,2,7,2
+18,cómo aparecer en Top Stories,literal,https://emirodgar.com/top-stories,1,1,1,1,1,1
+19,qué es headless content marketing,literal,https://emirodgar.com/headless-content-marketing,1,1,1,1,1,1
+20,qué es Google AP2,literal,https://emirodgar.com/google-ap2-protocolo-compras-online-ia,1,1,1,1,1,1
+21,un chatbot cuenta mentiras sobre mi empresa,parafraseada,https://emirodgar.com/ia-informacion-erronea-marca,11,11,6,5,9,7
+22,me voy a cambiar de dominio y no quiero perder visitas,parafraseada,https://emirodgar.com/migracion-seo,6,3,1,1,2,1
+23,los números de dos herramientas de Google no cuadran entre sí,parafraseada,https://emirodgar.com/datos-gsc-ga4,1,1,1,1,1,1
+24,la gente ve la respuesta en el buscador y ya no entra en mi web,parafraseada,https://emirodgar.com/zero-click-caida-ctr-ia,48,49,25,23,33,36
+25,el asistente se inventa datos que no existen,parafraseada,https://emirodgar.com/por-que-la-ia-se-inventa-cosas-y-como-puede-evitarse,1,1,1,1,1,1
+26,quiero que recomienden mi alojamiento cuando alguien planea un viaje,parafraseada,https://emirodgar.com/geo-hoteles-turismo,12,12,32,30,27,23
+27,mi tienda no sale cuando alguien pide consejo de compra a un asistente,parafraseada,https://emirodgar.com/geo-ecommerce,1,1,2,1,2,1
+28,cómo sé si me nombran los asistentes,parafraseada,https://emirodgar.com/medir-visibilidad-ia,8,7,4,2,4,4
+29,quiero ocultar mis cifras al enseñar la pantalla,parafraseada,https://emirodgar.com/ocultar-datos-gsc,1,1,1,1,1,1
+30,mi negocio de barrio no aparece en el mapa,parafraseada,https://emirodgar.com/posicionamiento-seo-local,30,29,15,7,18,14
+31,"página dos, tres y cuatro de un catálogo",parafraseada,https://emirodgar.com/paginacion-listados-buenas-practicas-seo,71,73,105,63,82,79
+32,mi web va lenta,parafraseada,https://emirodgar.com/mejorar-tiempo-carga-web,2,1,6,10,2,4
+33,dar permisos de mi correo a un chatbot es peligroso,parafraseada,https://emirodgar.com/riesgos-conectar-herramientas-chatgpt,1,1,1,1,1,1
+34,ya no sirve perseguir palabras clave,parafraseada,https://emirodgar.com/keywords-siguen-importando-ia,39,36,23,24,27,30
+35,periódicos que cobran por dejar usar sus noticias,parafraseada,https://emirodgar.com/google-paga-editores-ia,5,6,2,4,6,7
+36,hablar de mi marca en otras webs aunque no me enlacen,parafraseada,https://emirodgar.com/menciones-marca-digital-pr-ia,7,6,3,2,8,3
+37,cuándo cambiar el día que aparece en un artículo antiguo,parafraseada,https://emirodgar.com/actualizar-fecha-modificacion-contenido,1,1,2,1,1,1
+38,borrar una dirección que ya sale en el buscador,parafraseada,https://emirodgar.com/eliminar-url-google,40,42,11,12,19,20
+39,cuánto tráfico voy a ganar si invierto en posicionamiento,parafraseada,https://emirodgar.com/estimacion-crecimiento-seo,57,54,111,118,79,76
+40,leer una web antigua que ya no existe,parafraseada,https://emirodgar.com/wayback-machine-seo,151,150,175,175,170,165

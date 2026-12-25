@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27-10-2026
-date_modified: 03-11-2026
+date_modified: 25/12/2026
 folder: seo
 permalink: informe-progreso-auditoria-seo
+primary_cluster: technical-seo
 
 ---
 
@@ -107,3 +108,5 @@ Y una cautela sobre el argumento comercial: se suele decir que un buen reporting
 - Cuenta causas, no URLs, y priorízalas con clics y valor de negocio.
 - Distingue entre resuelta y verificada, y anota por qué descartas lo que descartas.
 - Un informe de una página que responda "mejora o empeora y qué hacemos ahora" vale más que cuarenta con el listado completo.
+
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*

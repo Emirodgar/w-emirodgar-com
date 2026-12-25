@@ -8,8 +8,10 @@ feed: 1
 folder: seo
 layout: emirodgar_post
 date: 19/05/2021
+date_modified: 25/12/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: ctr-resultados-google
+primary_cluster: geo-analytics
 
 ---
 
@@ -76,6 +78,8 @@ Aquí van algunas recomendaciones interesantes extraídas del análisis de estos
 > Social Influence analizó el [impacto de los títulos en el CTR](https://www.tandfonline.com/doi/abs/10.1080/15534510.2013.847859#.U1AV2PldXLF) de los resultados de Google.
 
 Tiene sentido orientar los títulos a preguntas puesto que cuando alguien realiza una búsqueda, [está principalmente buscando respuestas](https://www.blog.google/products/search/providing-more-comprehensive-results-your-questions-search/). Incluir una pregunta en el título implícitamente está diciendo que tenemos la respuesta en el contenido.
+
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTU5MTk3NDI2MywxOTg5NjcyODkxLDE1OT

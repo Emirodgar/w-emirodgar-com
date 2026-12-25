@@ -9,8 +9,9 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 09/11/2023
-date_modified: 14/10/2026
+date_modified: 25/12/2026
 permalink: priorizar-indexacion
+primary_cluster: technical-seo
 
 ---
 
@@ -97,6 +98,4 @@ En el caso del rastreo e indexación, debe ser el número de páginas indexadas 
 
 ![image](https://github.com/Emirodgar/w-emirodgar-com/assets/4302127/7c5d3b4a-da96-4653-8976-c81d66837b9c){:class="img-responsive"}
 
-
-
-
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

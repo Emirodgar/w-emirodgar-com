@@ -8,12 +8,13 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 12-08-2025
-date_modified: 12/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: seo-perplexity
+primary_cluster: geo
 ---
 
-Metehan Yeşilyurt, un [experto SEO](https://emirodgar.com/experto-seo) ha destapado más de 50 [factores SEO](https://emirodgar.com/factores-seo) que influyen en cómo Perplexity, una herramienta de inteligencia artificial, utiliza y clasifica los contenidos de una web para ofrecer sus respuestas.
+Metehan Yeşilyurt, un experto SEO, ha destapado más de 50 [factores SEO](https://emirodgar.com/factores-seo) que influyen en cómo Perplexity, una herramienta de inteligencia artificial, utiliza y clasifica los contenidos de una web para ofrecer sus respuestas.
 
 Aunque Perplexity no es lo mismo que Google, entender cómo funciona puede darnos pistas sobre las tendencias del posicionamiento en los sistemas de IA. La mayoría de los [pilares SEO](https://emirodgar.com/pilares-seo) de siempre siguen siendo válidos, pero ahora debemos adaptarlos a un nuevo tipo de "rastreador".
 
@@ -68,3 +69,5 @@ Estos descubrimientos nos dan pistas muy claras sobre cómo la inteligencia arti
 Los factores SEO de toda la vida, como la autoridad y la relevancia, se refuerzan aún más en el entorno de la inteligencia artificial. Adaptar tu forma de trabajar a estas nuevas reglas será clave para seguir posicionando tu web con éxito.
 
 *Este artículo forma parte de la guía [Cómo optimizar para AEO y aparecer en respuestas de ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt).*
+
+*Este artículo forma parte de la guía de referencia [Qué es GEO](https://emirodgar.com/que-es-geo).*

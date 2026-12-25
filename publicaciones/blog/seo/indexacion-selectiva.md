@@ -9,8 +9,9 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 28/11/2023
-date_modified: 18/12/2026
+date_modified: 25/12/2026
 permalink: indexacion-selectiva
+primary_cluster: technical-seo
 
 --- 
 
@@ -59,3 +60,8 @@ Cuando a Google le cuesta indexar un sitio nuevo, no basta con enviarle todo y e
 Durante dos meses Google solo conocía un centenar de URLs y apenas indexaba 10. A finales de noviembre le abrimos muchas más y las no indexadas saltaron a unas 1.450, pero las indexadas no se movieron. Así que a mediados de diciembre recortamos lo que le enviábamos y nos quedamos con 252 URLs no indexadas, las que de verdad queremos que entren.
 
 La lección es la misma que con la indexación selectiva en sitios grandes: más URLs no significa más páginas indexadas. Con un sitio nuevo, que todavía no tiene la confianza de Google, conviene concentrar el rastreo en pocas páginas buenas y ampliar solo cuando estas empiezan a entrar en el índice.
+
+
+Si llevas un portal o una web de anuncios, donde este problema se multiplica, aquí explico cómo trabajo el [SEO para marketplaces y clasificados](https://emirodgar.com/seo-para-marketplaces).
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

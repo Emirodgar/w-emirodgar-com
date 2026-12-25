@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
+date_modified: 25/12/2026
 folder: seo
 permalink: datos-estructurados
+primary_cluster: technical-seo
 
 --- 
 
@@ -36,9 +38,9 @@ Recomiendo hacer uso de la herramienta de [Technical SEO](https://technicalseo.c
 Una vez generados disponemos de dos [herramientas SEO](https://emirodgar.com/herramientas-seo-gratis) para validar los códigos antes de ser incluidos en nuestra página:
 
 - [Schema Markup Validator](https://validator.schema.org/): herramienta de Schema.org para validar cualquier dato estructurado (independiente de cualquier buscador).  
-- [Prueba de resultados enriquecidos](https://search.google.com/test/rich-results): herramienta de Google que nos indicará si nuestros códigos estructurados pueden generar datos enriquecidos. 
+- [Prueba de resultados enriquecidos](https://search.google.com/test/rich-results): herramienta de Google que nos indicará si nuestros códigos estructurados pueden generar datos enriquecidos.
 
-
+*Este artículo forma parte de la guía [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTEzNDcxODQxNjksLTE3ODc0NTkyMTcsLT

@@ -1,80 +1,109 @@
 ---
-title: SEO para Ecommerce
-description: Estrategias específicas para potenciar los resultados SEO de tu plataforma de venta online
+title: SEO para ecommerce, guía para tiendas online
+description: Guía de SEO para ecommerce. Categorías, filtros, fichas, productos agotados, datos estructurados, imágenes y qué cambia con las compras asistidas por IA.
 lang: es_ES
+author: emirodgar
 sitemap: 1
 feed: 1
-folder: seo
 date: 27/01/2022
+date_modified: 25/12/2026
+folder: seo
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: seo-ecommerce
-
+primary_cluster: ecommerce
 ---
 
-## ¿Cómo podemos potenciar las ventas a través del SEO?
+El **SEO para ecommerce** se parece al de cualquier web, con un problema añadido: la cantidad. Una tienda con mil productos y seis filtros puede generar decenas de miles de URLs sin que nadie lo haya decidido.
 
-Trabajar el SEO de un ecommerce será esencial para potenciar y maximizar nuestras ventas a través de una inversión reducida. A continuación detallamos algunos de los puntos que podemos optimizar.
+En esta guía repaso qué trabajar y en qué orden, para que puedas hacerlo tú o entender lo que te proponen. Si buscas a alguien que lo haga contigo, eso lo cuento en [consultor SEO para ecommerce](https://emirodgar.com/consultor-seo-ecommerce).
 
-## Resultados orgánicos
+## Por dónde empezar
 
-La primera aproximación -y más conocida- es a través de los **resultados de búsqueda orgánicos**. Los buscadores rastrean e indexan las diversas páginas de nuestro sitio web y cuando consideran que puede aportar valor a un usuario, se lo ofrecen.
+1. Que Google pueda rastrear e indexar lo que vende, y solo eso.
+2. Categorías que respondan a cómo busca la gente.
+3. Fichas con información que no tengan las demás tiendas.
+4. Datos de producto correctos en la web y en Merchant Center.
+5. Medir ventas, no solo visitas.
 
-Para aparecer mejor posicionados tendremos que alinearnos con los [factores SEO](https://emirodgar.com/factores-seo) de cada buscador y trabajar por ofrecer la mejor experiencia posible a nuestros visitantes.
+## Las categorías son tus páginas más importantes
 
-Será decisión final del usuario visitar o no nuestra página pero al menos estaremos apareciendo en búsquedas de nuestros potenciales clientes. Este será un buen momento para trabajar estrategias de optimización sobre los [títulos y descripciones](https://emirodgar.com/titulos-descripciones-seo) para mejorar el [CTR de nuestros resultados](https://emirodgar.com/ctr-resultados-google).
+Quien busca «zapatillas de trail mujer» quiere elegir, así que Google suele enseñar listados. Por eso la categoría merece más trabajo que la ficha:
 
-### Uso de datos estructurados 
+* **Una categoría por intención.** Si dos listados responden a la misma búsqueda, sobra uno.
+* **Nombres de cliente, no de almacén.** Mira cómo lo buscan antes de bautizarla.
+* **Texto que ayude a elegir.** Dos párrafos útiles valen más que mil palabras al final de la página.
+* **Enlaces internos** desde la portada, el menú y las categorías hermanas. Aquí explico [cómo auditarlos](https://emirodgar.com/auditoria-enlazado-interno).
 
-En los ecommerce más del 90% de las páginas son productos que queremos vender por ello es recomendable hacer uso de datos estructurados que permitan a los buscadores extraer la información relevante de forma simple y enriquecer nuestros resultados en las futuras búsquedas.
+## Filtros sin control, el problema típico
 
-Para ello tendremos que incluir en las páginas de producto el [código estructurado `Product`](https://developers.google.com/search/docs/advanced/structured-data/product).
+Cada combinación de talla, color y precio puede crear una URL. Google propone [dos caminos](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation) según lo que quieras hacer con ellas:
 
-> Google no permite etiquetar datos estructurados contenido para adultos ni diferente al mostrado en la web. Ambos deben ofrecer la misma información.
+* **Si no necesitas que aparezcan en Google,** bloquea su rastreo en robots.txt o usa fragmentos (`#`) para los filtros. La etiqueta canonical y el `nofollow` también ayudan, aunque Google los considera menos eficaces a largo plazo.
+* **Si quieres que aparezcan,** usa siempre el mismo orden de filtros, separa los parámetros con `&` y devuelve un 404 cuando la combinación no tenga productos.
 
-Dentro de los múltiples campos que podemos utilizar para etiquetar un `Product` algunos pueden ser utilizados también para potenciar las imágenes.
+¿Cuáles indexar? Las que la gente busca y tienen producto suficiente. «Zapatillas de trail mujer Gore-Tex», quizá. «Talla 38, azul, de 60 a 70 €», no.
 
--   Para mostrar la información de tu producto en el **visor de imágenes enriquecidas** debemos incluir las propiedades  `name`,  `image`,  `price`  y  `priceCurrency`.
--   Para mostrar la información de tu producto en la función de **artículos relacionados** debemos incluir las propiedades  `name`,  `image`,  `price`,  `priceCurrency`  y  `availability`.
+Para profundizar, tienes [parámetros en la URL](https://emirodgar.com/parametros-url-seo), [etiqueta canonical](https://emirodgar.com/etiqueta-canonica) y [paginación en listados](https://emirodgar.com/paginacion-listados-buenas-practicas-seo).
 
-Aunque `Product` es el más relevante, recomendamos incluir también los siguientes datos estructurados:
+## La ficha de producto
 
-- [Empresa local](https://developers.google.com/search/docs/advanced/structured-data/local-business): para ofrecer información acerca de horarios de apertura, métodos de contacto, logo, etc.
-- [Fragmento de opinión](https://developers.google.com/search/docs/data-types/review-snippet): para enviar calificación de los productos así como opiniones cualificadas.
-- [Instrucciones](https://developers.google.com/search/docs/advanced/structured-data/how-to): si disponemos de artículos que explican cómo hacer uso de nuestros productos.
-- [Preguntas y respuestas](https://developers.google.com/search/docs/advanced/structured-data/faqpage): si tenemos una sección específica para ello.
-- [Breadcrumb](https://developers.google.com/search/docs/advanced/structured-data/breadcrumb): para ayudar a los buscadores a entender la arquitectura de nuestro sitio.
-- [Vídeo](https://developers.google.com/search/docs/data-types/video): si disponemos de vídeos, recomendamos etiquetarlos también. 
+* **Título claro,** con marca, modelo y el atributo que decide la compra.
+* **Descripción propia.** La del fabricante la tienen todos. Añade para quién es, para quién no y las dudas que te llegan por atención al cliente.
+* **Opiniones reales,** visibles en la página.
+* **Precio, stock, envío y devoluciones** en texto, sin tener que abrir tres pestañas.
 
-Una vez implementados haremos uso del [validador de Schema.org](https://validator.schema.org/) para saber que están bien y la [prueba de resultados enriquecidos](https://search.google.com/test/rich-results) para saber si podrán ser utilizados en los resultados de búsqueda.
+¿Sigue mereciendo la pena escribirla si los agentes leen feeds? Lo analizo en [el copy de producto y la IA](https://emirodgar.com/copy-pagina-producto-ia).
 
-### Sitemaps
+## Productos agotados y descatalogados
 
-Para facilitar que los buscadores rastreen e indexen la mayor parte de nuestro sitio web es importante hacer uso de Sitemaps XML. En nuestro caso, y dado la importancia que tienen también las imágenes, siempre recomendamos implementar un **sitemap XML de imágenes**.
+| Situación | Qué haría |
+|---|---|
+| Agotado, pero vuelve | Mantener la página, marcarlo como agotado y ofrecer alternativas |
+| Descatalogado con sustituto claro | Redirección 301 al sustituto |
+| Descatalogado sin sustituto, con visitas o enlaces | Mantenerla informando y enlazando a su categoría |
+| Descatalogado y sin valor | 404 o 410 |
 
+Lo que no haría es redirigir todo a la portada. No ayuda al usuario, y Google puede tratarlo como un error.
 
-## Búsquedas de imágenes
+Para enterarte a tiempo, puedes [monitorizar el stock con Google Analytics](https://emirodgar.com/monitorizar-stock-ecommerce-analytics).
 
-Las imágenes juegan un papel fundamental a la hora de conseguir vender nuestros productos, por ello es importante que [estén bien optimizadas](https://emirodgar.com/optimizacion-imagenes-seo) para que sean indexadas y ofrecidas en los portales específicos para ello como [Google Imágenes](https://www.google.es/imghp?hl=es) o Google Lens (app).
+## Datos estructurados y Merchant Center
 
-Gracias a esto un potencial comprador podría hacer una búsqueda inversa (a través de una imagen que tiene del producto que quiere comprar) y terminar llegando a nuestro ecommerce.
+Marca las fichas con [`Product`](https://developers.google.com/search/docs/appearance/structured-data/product), con precio, moneda y disponibilidad, y añade valoraciones solo si las tienes. `BreadcrumbList` ayuda a entender la jerarquía, y `LocalBusiness` tiene sentido si hay tienda física.
 
-Si tu ecommerce está en Shopify, tengo una [guía específica con recomendaciones para esta plataforma](https://emirodgar.com/shopify-seo).
+Dos avisos:
 
-## Google My Business
+* **Lo marcado tiene que coincidir con lo que se ve.** Un precio en el código y otro en la página da problemas.
+* **Las preguntas frecuentes ya no dan resultado enriquecido.** Google dejó de mostrarlo en mayo de 2026. Tener preguntas útiles sigue siendo buena idea, pero hazlo por tus clientes.
 
-Tener presencia en Google Maps y a nivel de empresa dentro de los resultados de búsqueda de Google sólo será posible a través de un perfil de My Business.
+Sube también tu catálogo a **Google Merchant Center**. No es solo para anuncios: los productos pueden aparecer en resultados gratuitos.
 
-Este servicio está comúnmente asociado a estrategias de [SEO local](https://emirodgar.com/posicionamiento-seo-local) pero va mucho más allá al permitirnos ofrecer a nuestros potenciales clientes productos y servicios así como análisis de las búsquedas por las que nos encuentran, definir horarios de atención al cliente, formas de contacto, etc.
+Más detalle en [datos estructurados para SEO](https://emirodgar.com/datos-estructurados).
 
+## Imágenes
 
-## Canales de pago (sinergia)
+En moda, decoración o recambios mucha gente busca con los ojos. Usa fotos propias, nombres de archivo descriptivos, texto alternativo y un peso razonable. Aquí tienes la guía de [optimización de imágenes](https://emirodgar.com/optimizacion-imagenes-seo).
 
-Aunque no es SEO, sí puede ser un buen complemento a nuestra estrategia y ayudarnos así a conseguir una mayor visibilidad en los resultados de búsqueda, tanto pagados (campañas de pago) como gratuitos (seo/orgánico).
+## Si también tienes tienda física
 
-A nivel de Google tenemos Google Ads (que son los anuncios pagados que aparecen antes de los resultados SEO) y también Google Merchant Center, donde podremos publicar directamente nuestros productos en la pestaña de Shopping / Compras de los resultados de búsqueda.
-<!--stackedit_data:
-eyJoaXN0b3J5IjpbLTcwODgyNjI4Myw3MzY3MjYyNjksMTgxND
-E4NDM3MCwxODcwODI3NzM1LC0xMDM2MjkzMjQ2LC0xMTc4ODI3
-NjIwLDY0NDI2OTU5NF19
--->
+Tu [ficha de Google](https://emirodgar.com/perfiles-google-business) y el [SEO local](https://emirodgar.com/posicionamiento-seo-local) atraen a quien busca cerca y quiere recogerlo hoy.
+
+## Qué cambia con la IA
+
+Parte de la comparación ya ocurre dentro de un asistente. Cambia menos de lo que parece en la web y más en la información de producto, que tiene que ser completa y coherente en todas partes.
+
+* [GEO para ecommerce](https://emirodgar.com/geo-ecommerce), cómo aparecer en las compras con IA
+* [Cómo compra la gente con IA](https://emirodgar.com/compradores-ia-demanda-dificil-de-keywordizar)
+* [Google AP2](https://emirodgar.com/google-ap2-protocolo-compras-online-ia), el protocolo para que un agente pueda pagar
+
+## Medir ventas
+
+El tráfico de una tienda puede subir mientras bajan las ventas. Separa por tipo de página y mira en qué paso se pierde la gente, con un [funnel de compra en Google Analytics](https://emirodgar.com/funnel-compra-ecommerce).
+
+## Casos reales
+
+* [Un ecommerce con más de 250.000 URLs](https://emirodgar.com/caso-exito-seo-ecommerce) que llevaba un año cayendo.
+* [La caída de Nike](https://emirodgar.com/analisis-seo/caida-de-nike), comparada con Adidas y otras marcas.
+
+¿Tu tienda está en Shopify? Tengo una [guía específica](https://emirodgar.com/shopify-seo). Y si vas a cambiar de plataforma, lee antes cómo [planificar la migración](https://emirodgar.com/migracion-seo).

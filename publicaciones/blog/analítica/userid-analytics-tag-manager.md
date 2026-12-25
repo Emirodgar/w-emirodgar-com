@@ -10,6 +10,7 @@ folder: analitica
 date: 10/05/2021
 image: https://emirodgar.com/cdn/images/og/analitica.png
 permalink: userid-analytics-tag-manager
+primary_cluster: analytics
 
 ---
 

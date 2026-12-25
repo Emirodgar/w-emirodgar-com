@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 14-12-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: entidades-seo-geo
+primary_cluster: brand-authority
 
 ---
 
@@ -71,5 +73,29 @@ Uno no sustituye al otro. Pero quien solo cuente enlaces se está perdiendo la m
 - Trabajarla es ser coherente en todas partes, explicar atributos concretos y conseguir que otros confirmen lo que dices.
 
 Tu marca no es solo lo que cuentas de ti, sino lo que internet puede corroborar sobre ti.
+
+Revisar esa coherencia, dentro y fuera de tu web, es uno de los bloques de mi [consultoría GEO](https://emirodgar.com/consultor-geo).
+
+## Más sobre entidades, marca y reputación
+
+**Explicar quién eres**
+
+* [Datos estructurados para SEO](https://emirodgar.com/datos-estructurados)
+* [Datos estructurados y la IA](https://emirodgar.com/datos-estructurados-seo-llm)
+* [ChatGPT Business Hub, reclamar tu marca](https://emirodgar.com/chatgpt-business-hub-reclamar-marca)
+
+**Ganar autoridad**
+
+* [Qué es el E-E-A-T y cómo mejorarlo](https://emirodgar.com/eeat-seo)
+* [Qué hay detrás del E-E-A-T](https://emirodgar.com/que-hay-realmente-detras-del-e-e-a-t-de-google)
+* [Menciones de marca y digital PR](https://emirodgar.com/menciones-marca-digital-pr-ia)
+* [Trabajar tu marca para el SEO](https://emirodgar.com/trabajar-tu-marca-para-el-seo)
+* [Las webs que Google considera más fiables](https://emirodgar.com/analisis-paginas-fiables-google)
+
+**Corregir lo que se dice de ti**
+
+* [Auditar y proteger tu marca en la IA](https://emirodgar.com/proteccion-marca-ia)
+* [Qué hacer si la IA repite información falsa](https://emirodgar.com/ia-informacion-erronea-marca)
+* [Por qué la IA se inventa cosas](https://emirodgar.com/por-que-la-ia-se-inventa-cosas-y-como-puede-evitarse)
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*

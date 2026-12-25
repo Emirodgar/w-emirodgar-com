@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 16-12-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: predicciones-geo
+primary_cluster: geo
 
 ---
 
@@ -109,4 +111,4 @@ El denominador común es el mismo que llevo repitiendo todo el año: lo que la I
 
 Dentro de un año me pondré nota. ¿Cuáles creéis que fallaré?
 
-*Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+*Este artículo forma parte de la guía de referencia [Qué es GEO](https://emirodgar.com/que-es-geo).*

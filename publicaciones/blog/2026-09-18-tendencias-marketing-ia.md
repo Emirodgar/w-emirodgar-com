@@ -10,6 +10,7 @@ feed: 1
 date: 18-09-2026
 folder: geo
 permalink: tendencias-marketing-ia
+primary_cluster: geo
 
 ---
 

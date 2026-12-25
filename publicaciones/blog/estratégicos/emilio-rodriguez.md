@@ -6,7 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 24/01/2022
-date_modified: 14/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 permalink: emilio-rodriguez
@@ -242,6 +242,8 @@ A lo largo de los años he apostado por seguir formándome y aprendiendo. Estas 
 ## Contacto y enlaces {#contacto}
 
 Puedes saber más de mí a través de mi perfil de [Twitter](https://twitter.com/emirodgar) o [LinkedIn](https://www.linkedin.com/in/emirodgar/), donde [comparto también mi actividad](https://emirodgar.com/influencer-seo). También echo una mano en los foros de Webmasters Stack Exchange ([perfil](https://webmasters.stackexchange.com/users/86914/emirodgar)) y Quora ([perfil](https://es.quora.com/profile/Emilio-Rodr%C3%ADguez-1)) ayudando en SEO y Analítica.
+
+Y si quieres conocerme fuera del trabajo, aquí tienes [los libros que recomiendo](https://emirodgar.com/libros-recomendados) y mi [archivo personal](https://emirodgar.com/publicaciones-offtopic).
 
 <div class="bio-card bio-cta">
 <p class="bio-card-title">¿Hablamos?</p>

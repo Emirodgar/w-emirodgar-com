@@ -11,6 +11,7 @@ date: 03-01-2025
 date_modified: 21-12-2026
 folder: seo
 permalink: emular-googlebot
+primary_cluster: technical-seo
 ---
 
 

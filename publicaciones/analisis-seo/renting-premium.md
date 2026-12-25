@@ -8,6 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 0
 date: 28/11/2026
+date_modified: 25/12/2026
 last_update: 28 de noviembre de 2026
 folder: Automoción / Movilidad
 tag: SEO competitivo
@@ -146,5 +147,5 @@ permalink: /analisis-seo/renting-premium
 <li><b>Más allá de Google:</b> qué marcas y qué fuentes aparecen cuando se pregunta a ChatGPT, Gemini o Perplexity por un renting premium, y si nombran a la marca en el texto de la respuesta. Es la parte de este observatorio que más me interesa, porque casi nadie la está midiendo en el sector.</li>
 <li><b>Más operadores:</b> la financiera de cada marca frente a Ayvens, Arval y Sixt en las búsquedas comunes.</li>
 </ul>
-<p class="as-lead">Si trabajas en el marketing digital de una de estas marcas o de un operador de renting y quieres ver tu caso con más detalle, cuéntame en <a href="/contacto">contacto</a>. También tienes cómo trabajo en el sector en <a href="/consultor-seo-automocion">consultor SEO para automoción y renting</a>.</p>
+<p class="as-lead">Si trabajas en el marketing digital de una de estas marcas o de un operador de renting y quieres ver tu caso con más detalle, cuéntame en <a href="/contacto">contacto</a>. También puedes ver cómo trabajo el <a href="/consultor-seo-automocion">SEO para marcas de automoción</a> y el <a href="/seo-para-renting">SEO para renting</a>.</p>
 </div>

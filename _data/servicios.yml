@@ -1,0 +1,33 @@
+# Texto de la llamada final según el servicio. Lo usa _includes/relacionados.html.
+/consultor-geo:
+  title: "¿Quieres aplicarlo en tu empresa?"
+  text: "Trabajo para que la IA encuentre tu información, la cite y hable bien de ti."
+  link: "Ver el servicio de consultoría GEO"
+/auditoria-geo:
+  title: "¿Sabes qué dice la IA de tu marca?"
+  text: "Reviso qué responde, qué fuentes usa y qué puedes cambiar."
+  link: "Ver qué incluye la auditoría GEO"
+/auditoria-seo:
+  title: "¿Lo revisamos en tu web?"
+  text: "Busco qué frena tu visibilidad en Google y en qué orden arreglarlo."
+  link: "Ver qué incluye la auditoría SEO"
+/consultoria-migraciones-seo:
+  title: "¿Vas a cambiar de dominio, de CMS o de diseño?"
+  text: "Preparo la migración antes del lanzamiento y la sigo después."
+  link: "Ver la consultoría de migraciones"
+/consultor-seo-ecommerce:
+  title: "¿Tienes una tienda online?"
+  text: "Trabajo el SEO de catálogos, categorías y fichas de producto."
+  link: "Ver el servicio de SEO para ecommerce"
+/consultor-seo:
+  title: "¿Lo vemos en tu proyecto?"
+  text: "Cuéntame dónde estás y te digo con honestidad si puedo ayudarte."
+  link: "Ver cómo trabajo como consultor SEO"
+/seo-para-medios:
+  title: "¿Gestionas un medio?"
+  text: "Trabajo la búsqueda, Discover y la IA con redacciones y equipos técnicos."
+  link: "Ver SEO para medios"
+/seo-para-hoteles:
+  title: "¿Gestionas un hotel o una cadena?"
+  text: "Trabajo el SEO y la visibilidad en IA para ganar reserva directa."
+  link: "Ver SEO para hoteles"

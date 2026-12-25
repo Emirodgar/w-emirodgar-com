@@ -11,6 +11,7 @@ date: 29-09-2025
 date_modified: 03-11-2026
 folder: seo
 permalink: como-clasifica-google-las-consultas-en-8-categorias-distintas
+primary_cluster: google-ai
 
 ---
 

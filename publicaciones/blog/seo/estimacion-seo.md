@@ -9,11 +9,13 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 10/02/2022
+date_modified: 25/12/2026
 permalink: estimacion-crecimiento-seo
+primary_cluster: seo-strategy
 
 --- 
 
-Cuando trabajamos una estrategia SEO es prioritario establecer unos [objetivos](https://emirodgar.com/objetivo-seo) que nos permitan cualificar los resultados que obtenemos y saber si avanzamos en la línea adecuada.
+Cuando trabajamos una [estrategia SEO](https://emirodgar.com/estrategia-seo) es prioritario establecer unos [objetivos](https://emirodgar.com/objetivo-seo) que nos permitan cualificar los resultados que obtenemos y saber si avanzamos en la línea adecuada.
 
 Basándose en ello podemos hacer estimaciones para entender, desde el principio, los múltiples escenarios en los que podremos encontrarnos, tanto el más favorable como el peor escenario posible. De esa forma estaremos mejor preparados ante posibles eventualidades.
 
@@ -35,6 +37,8 @@ Algunas herramientas que nos pueden ayudar con esta predicción, son las siguien
 - [Prophet](https://facebook.github.io/prophet/) proyecto open-source desarrollado por Facebook para predecir evoluciones basadas en series de datos.
 - [Plantillas en Data Studio](https://www.searchenginejournal.com/forecast-seo-data-studio/311579/) están preparados para cargar información de múltiples herramientas externas y visualizar fácilmente las predicciones.
 - [Plantillas en Google Sheets](https://moz.com/blog/seo-forecasting-in-google-sheets) descargamos los datos de ciertas herramientas como Semrush o Ahrefs y visualizamos la predicción de forma rápida.
+
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTQ2NDM5MzA1M119

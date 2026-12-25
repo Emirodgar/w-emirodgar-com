@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 25-09-2025
+date_modified: 25/12/2026
 folder: geo
 permalink: como-optimizar-para-aeo-y-aparecer-en-chatgpt
+primary_cluster: geo
 
 ---
 
@@ -86,6 +88,8 @@ Si quieres adelantarte, empieza hoy: analiza qué preguntas resuelves mejor que 
 
 *Esta guía forma parte de [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
 
+Si buscas ayuda para aplicarlo en tu web, aquí cuento [cómo trabajo la visibilidad de una marca en ChatGPT y otros asistentes](https://emirodgar.com/consultor-geo).
+
 ## Más sobre este tema
 
 - [Cómo escribir contenido que la IA pueda citar y cubrir el query fan-out](https://emirodgar.com/contenido-citable-query-fan-out)
@@ -96,3 +100,5 @@ Si quieres adelantarte, empieza hoy: analiza qué preguntas resuelves mejor que 
 - [¿Sigue importando el copy de tus páginas de producto si los agentes de IA leen feeds y schema?](https://emirodgar.com/copy-pagina-producto-ia)
 - [De dónde saca ChatGPT la información, 4 fuentes y qué puedes hacer en cada una](https://emirodgar.com/de-donde-saca-chatgpt-la-informacion)
 - [Cómo compra la gente con IA, la demanda que no cabe en una keyword y la lista de proveedores que no controlas](https://emirodgar.com/compradores-ia-demanda-dificil-de-keywordizar)
+
+*Este artículo forma parte de la guía de referencia [Qué es GEO](https://emirodgar.com/que-es-geo).*

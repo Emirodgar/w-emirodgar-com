@@ -7,6 +7,7 @@ sitemap: 1
 feed: 1
 folder: programacion
 date: 27/01/2022
+date_modified: 25/12/2026
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: optimizacion-seo-jekyll
@@ -72,6 +73,9 @@ De esta forma nos aseguramos que cualquier URL cuenta con la información mínim
 > Los datos estructurados de Jekyll están bastante limitados por lo que recomiendo [este artículo](http://aramzs.github.io/jekyll/schema-dot-org/2018/04/27/how-to-make-your-jekyll-site-structured.html)  para poder profundizar en esta línea y conseguir un marcado semántico mucho más consolidado.
 
 Otros aspectos de Jekyll que conviene cuidar de cara al SEO: [mostrar la fecha de publicación y actualización](https://emirodgar.com/fecha-publicacion-jekyll), [colorear correctamente los bloques de código](https://emirodgar.com/colorear-codigo-jekyll) y [aplicar redirecciones cuando cambies una URL](https://emirodgar.com/redirecciones-seo-jekyll).
+
+Lo que no depende de Jekyll, como el rastreo, la indexación o el rendimiento, lo explico en la guía de [SEO técnico](https://emirodgar.com/seo-tecnico).
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTExMzI3NDA4NywtMTUzODIwODc1MiwyMD
 I1ODc2NTY2XX0=

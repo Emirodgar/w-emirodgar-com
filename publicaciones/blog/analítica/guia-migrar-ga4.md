@@ -10,6 +10,7 @@ feed: 1
 date: 18/03/2022
 folder: analitica
 permalink: google-analytics-migracion-ga4
+primary_cluster: analytics
 
 --- 
 

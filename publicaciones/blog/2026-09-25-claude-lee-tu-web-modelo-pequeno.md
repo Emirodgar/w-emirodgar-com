@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 25-09-2026
-date_modified: 12/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: claude-lee-tu-web-modelo-pequeno
+primary_cluster: relevance-engineering
 
 ---
 
@@ -64,3 +65,5 @@ Como toda filtración, esto hay que cogerlo con la cautela correspondiente: no e
 *Este artículo forma parte de la guía [SEO técnico en la era de la inteligencia artificial](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [Ingeniería de relevancia, cómo buscan y eligen información Google y la IA](https://emirodgar.com/ingenieria-relevancia).*

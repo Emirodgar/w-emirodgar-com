@@ -10,6 +10,7 @@ layout: emirodgar_post
 date: 19/05/2021
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: habilidades-seo
+primary_cluster: seo-strategy
 
 ---
 

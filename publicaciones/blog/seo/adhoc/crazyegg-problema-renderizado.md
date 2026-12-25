@@ -10,6 +10,7 @@ feed: 1
 folder: seo
 date: 08/02/2022
 permalink: crazyegg-problema-renderizado
+primary_cluster: technical-seo
 
 --- 
 

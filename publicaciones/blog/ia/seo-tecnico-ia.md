@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 30-09-2025
-date_modified: 18-11-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: seo-tecnico-en-la-era-de-la-inteligencia-artificial
+primary_cluster: ai-technical-seo
 
 ---
 
@@ -115,3 +116,8 @@ En este equilibrio está la clave: hacer tu contenido **comprensible para todos*
 - [Filtración sobre Claude, que ya no lee tu web directamente y primero la resume un modelo pequeño](https://emirodgar.com/claude-lee-tu-web-modelo-pequeno)
 - [¿Qué leen los bots de la IA? Fuentes y su impacto en el posicionamiento](https://emirodgar.com/que-leen-los-bots-de-la-ia)
 - [Safari implementa un servidor MCP para optimizar SEO y las Core Web Vitals](https://emirodgar.com/safari-servidor-mcp-seo-cwv)
+- [Cómo preparar tu web para agentes de IA](https://emirodgar.com/preparar-web-agentes-ia)
+- [Qué es el protocolo MCP](https://emirodgar.com/que-es-mcp)
+- [Agentes IA](https://emirodgar.com/agentes-ia)
+- [Cómo montar un agente de IA para SEO con Claude](https://emirodgar.com/agente-seo-claude)
+- [Listado de robots para bloquear](https://emirodgar.com/listado-robots-bloquear)

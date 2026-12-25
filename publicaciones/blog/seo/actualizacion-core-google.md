@@ -11,6 +11,7 @@ folder: seo
 date: 27/01/2022
 date_modified: 16/12/2026
 permalink: google-core-update
+primary_cluster: seo-strategy
 
 --- 
 

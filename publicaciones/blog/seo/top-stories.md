@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
-date_modified: 18/12/2026
+date_modified: 25/12/2026
 folder: seo
 permalink: top-stories
+primary_cluster: media
 
 --- 
 
@@ -64,6 +65,8 @@ Es tráfico cortoplacista, pero no desaparece del todo. Tras el pico, el experim
 ## Google News también incorpora IA (octubre 2026)
 
 Google News ya no es solo una lista de enlaces. El 15 de octubre de 2026 Google [actualizó su piloto de IA en Google News](https://blog.google/products-and-platforms/products/news/news-ai-pilot-update-publishers/): más de 400 publicaciones participan en un programa en el que Google les paga por contenido mejorado que alimenta **resúmenes detallados de artículos** en las páginas de los editores y **resúmenes de audio** personalizables, con atribución y enlaces a la fuente. Es un programa de licencias por invitación, no algo a lo que te puedas apuntar, pero deja claro que mantener tu sitio limpio, rastreable y con buena reputación editorial es la base para entrar en cualquier iniciativa futura. Te cuento el trasfondo en [Google empieza a pagar a los editores por su contenido en IA](https://emirodgar.com/google-paga-editores-ia).
+
+Si tenéis un medio y no conseguís entrar en estos espacios, podéis ver cómo trabajo el [SEO para periódicos y medios digitales](https://emirodgar.com/seo-para-medios).
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTY2OTY1NjI0LDcwNDk5MzU2OF19

@@ -7,9 +7,11 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 27/01/2022
+date_modified: 25/12/2026
 lang: es_ES
 layout: emirodgar_post
 permalink: rastrear-javascript
+primary_cluster: technical-seo
 
 --- 
 
@@ -61,6 +63,8 @@ El esquema final de trabajo que realiza Googlebot será el siguiente:
  6. El resultado final obtenido en el punto anterior será enviado a su íncide para que pueda ser indexado posicionado en las futuras búsquedas.
 
 El punto 3 tiene una consecuencia práctica: Googlebot descubre las URLs nuevas por los enlaces `<a href>` del HTML. Si una [paginación](https://emirodgar.com/paginacion-listados-buenas-practicas-seo) o un menú depende de eventos JavaScript en lugar de enlaces reales, esas páginas no entran en el listado de rastreo.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMzIzNTMyODQzLDE0MjExOTc0NywtMTA5Mz

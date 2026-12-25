@@ -10,6 +10,7 @@ feed: 1
 date: 26/10/2023
 folder: analitica
 permalink: ga4-enlaces-externos
+primary_cluster: analytics
 
 --- 
 

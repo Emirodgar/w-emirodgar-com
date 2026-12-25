@@ -8,6 +8,7 @@ feed: 1
 folder: programacion
 layout: emirodgar_post
 date: 27/01/2022
+date_modified: 25/12/2026
 permalink: bloquear-acceso-pais
 
 ---
@@ -50,6 +51,9 @@ Aunque dependerá del servidor que hayamos seleccionado, el código resultante s
 Otra opción es extraer la IP del visitante en el momento de acceso a nuestra página web, obtener el país de forma dinámica a través de alguna API ([GeoPlugin](http://www.geoplugin.net), [IP-API](https://ip-api.com/), [IP registry](https://ipregistry.co/), etc) y aplicar una redirección evitando que el usuario pueda interactuar con nuestro sitio.
 
 Este proceso es más costoso que el anterior a nivel de recursos puesto que por cada petición de acceso tenemos que hacer una validación a través de un script. De la otra forma es el propio servidor quién hace la comprobación y además se ahorra el tiempo de conexión con la API.
+
+Si lo que quieres frenar son bots y no países, mira [cómo segmentar el bloqueo](https://emirodgar.com/segmentar-bloqueo-bots).
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTcxNjgyNDkwLC00NjYxODg3ODIsNzQzNz
 E5NDg4XX0=

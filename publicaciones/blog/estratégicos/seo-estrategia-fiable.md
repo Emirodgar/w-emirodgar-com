@@ -5,6 +5,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 14/10/2025
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -44,3 +45,5 @@ Hoy, casi dos años después, la diferencia entre ambos proyectos es evidente. E
 
 
 Desconozco si le habrá compensado durante este tiempo y de qué manera le habrá afectado esta caída, dado que no hemos vuelto a hablar. Desde luego, mi interés en ese proyecto es puramente profesional y ni me alegro ni me apeno por lo que ha pasado. Es aprendizaje que me llevo.
+
+*Este artículo forma parte de la guía [Estrategia SEO para dirección y marketing](https://emirodgar.com/estrategia-seo).*

@@ -4,12 +4,14 @@ description: Podemos mostrar contenidos de pago a Google pero que no sean accesi
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 date: 19/05/2021
+date_modified: 25/12/2026
 author: Emirodgar
 lang: es_ES
 sitemap: 1
 feed: 1
 folder: seo
 permalink: contenidos-pago-google
+primary_cluster: media
 
 --- 
 
@@ -65,7 +67,10 @@ Para que [Google pueda rastrear e indexar nuestras páginas](https://emirodgar.c
 
 > Cuidado con [bloquear ficheros como Javascript o CSS](https://emirodgar.com/bloquear-indexacion-js-css) ya que podría causar problemas en el proceso de indexación.
 
-Para garantizar un mayor control en los accesos a los contenidos de pago también podemos [detectar los accesos de Googlebot](https://emirodgar.com/detectar-googlebot) a nuestra página aunque no es recomendable ofrecer al robot un contenido distinto que a los usuarios ya que eso sería cloaking. Lo podemos usar a modo de verificación de que el proceso funciona correctamente. 
+Para garantizar un mayor control en los accesos a los contenidos de pago también podemos [detectar los accesos de Googlebot](https://emirodgar.com/detectar-googlebot) a nuestra página aunque no es recomendable ofrecer al robot un contenido distinto que a los usuarios ya que eso sería cloaking. Lo podemos usar a modo de verificación de que el proceso funciona correctamente.
+
+Si tu medio tiene muro de pago y no sabes si está bien configurado, lo reviso dentro de mi servicio de [SEO para medios de comunicación](https://emirodgar.com/seo-para-medios).
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTU1NTIxNzAzMiwxNDk5MzQ3MDk0LDcwNz
 A3ODI4NSwtMTczNzEzMDEyNV19

@@ -10,6 +10,7 @@ feed: 1
 date: 06-10-2025  
 folder: ia
 permalink: /microsoft-conecta-ia-logic-apps  
+primary_cluster: ai-tools
 ---  
 
 La automatización y la inteligencia artificial se acaban de dar la mano. **Microsoft ha lanzado una nueva función que permite a las IA conectarse con miles de aplicaciones sin necesidad de programar**, algo que hasta ahora requería conocimientos técnicos avanzados.  

@@ -11,6 +11,7 @@ date: 30-09-2025
 date_modified: 12/11/2026
 folder: ia
 permalink: como-cambia-el-proceso-de-compra-en-la-era-de-la-inteligencia-artificial
+primary_cluster: geo
 
 ---
 

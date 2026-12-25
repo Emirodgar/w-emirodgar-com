@@ -10,6 +10,7 @@ folder: seo
 author: Emirodgar
 lang: es_ES
 permalink: titulos-descripciones-seo
+primary_cluster: seo-strategy
 
 ---
 

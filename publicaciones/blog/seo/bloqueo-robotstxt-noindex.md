@@ -9,8 +9,9 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 09/11/2023
-date_modified: 27/10/2026
+date_modified: 25/12/2026
 permalink: bloqueo-robotstxt-noindex
+primary_cluster: technical-seo
 
 ---
 
@@ -96,3 +97,5 @@ El resultado es lo peor de los dos mundos: Google gasta recursos en descubrir es
 6. **Solo cuando estén fuera del índice**, puedes volver a bloquear el rastreo si el objetivo es ahorrar presupuesto de rastreo en secciones enormes. Lo explico en [indexación selectiva](https://emirodgar.com/indexacion-selectiva).
 
 En resumen: `robots.txt` decide qué se rastrea y `noindex` decide qué se indexa. Si quieres que algo no aparezca en Google, no lo bloquees, déjalo rastrear con `noindex`.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

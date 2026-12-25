@@ -10,6 +10,7 @@ feed: 1
 date: 15-10-2026
 folder: seo
 permalink: pagina-alternativa-canonica-adecuada
+primary_cluster: technical-seo
 
 ---
 

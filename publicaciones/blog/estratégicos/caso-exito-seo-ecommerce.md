@@ -5,7 +5,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 18/12/2026
-date_modified: 18/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -88,7 +88,7 @@ Trabajé con el equipo técnico que desarrollaba la nueva web en cinco bloques:
 - **Durante:** monitorizar fallos con los logs del servidor y la herramienta de analítica, coordinar equipos y detectar enlaces internos que generaban redirecciones.
 - **Después:** vigilar el impacto SEO, localizar páginas o secciones que se habían quedado colgadas o no recuperaban su tráfico, y proponer durante varias semanas acciones correctivas para proteger el posicionamiento y las conversiones.
 
-Si estáis preparando un cambio de plataforma, tenéis el método completo en la guía sobre [cómo planificar, ejecutar y evaluar una migración SEO](https://emirodgar.com/migracion-seo).
+Si estáis preparando un cambio de plataforma, tenéis el método completo en la guía sobre [cómo planificar, ejecutar y evaluar una migración SEO](https://emirodgar.com/migracion-seo). Y si queréis que lo llevemos juntos, esta es mi [consultoría de migraciones SEO](https://emirodgar.com/consultoria-migraciones-seo).
 
 ### Resultados
 

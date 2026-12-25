@@ -8,9 +8,10 @@ feed: 1
 folder: seo
 lang: es_ES
 date: 27/01/2022
-date_modified: 14/10/2026
+date_modified: 25/12/2026
 layout: emirodgar_post
 permalink: etiqueta-canonica
+primary_cluster: technical-seo
 
 --- 
 
@@ -71,6 +72,9 @@ Los factores SEO que nos ayudarán a canonicalizar una URL serán:
 - Dominio seleccionado como preferido
 
 Básicamente se trata de ser consistente y ofrecer una visión global que esté alineada con la URL canónica que estamos presentando, si no, Google podría ignorarla completamente.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTE4Nzg3NjE1MDcsMTQzMTg3MTIwOCwxMz
 I1MTY3ODY1LC0xMDk4NzcxNDU3LC0xODM4NTQxMDUzLC0yMDAw

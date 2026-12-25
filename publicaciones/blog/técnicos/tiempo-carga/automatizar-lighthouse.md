@@ -6,11 +6,12 @@ author: Emirodgar
 sitemap: 1
 feed: 1
 date: 27/01/2022
-date_modified: 04/11/2026
+date_modified: 25/12/2026
 folder: programacion
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: automatizar-analisis-lighthouse
+primary_cluster: web-performance
 
 ---
 
@@ -149,6 +150,9 @@ https://docs.google.com/spreadsheets/d/[ID]/edit#gid=0
 ```
 
 A partir de este momento podremos utilizar dicha URL como fuente de origen de los datos en lugar de los ficheros JSON que habíamos subido inicialmente.
+
+Para interpretar los resultados y saber qué arreglar primero, sigue por [Core Web Vitals, problemas y soluciones](https://emirodgar.com/core-web-vitals-problemas).
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTk3MjMyOTk5MCwtODMxOTU3Njg4LC03Nz
 c2NTMwNTFdfQ==

@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 20-08-2026
-date_modified: 13/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: /ai-overviews-google-publishers
+primary_cluster: media
 ---
 
 Si eres editor de contenidos, redactor o responsable de marketing digital, y no llevas en coma los últimos 24 meses, habrás oído hablar de las **AI Overviews** de Google. Pero seguro que aún tienes dudas sobre cómo funcionan o cómo te afectan. En mi día a día trabajando con varios medios veo aún mucho desconocimiento sobre la IA de Google, así que voy a intentar arrojar algo de luz en este artículo. Comenzaré por el error más peligroso: creer que **robots.txt te protege de que tu contenido aparezca en estos resúmenes de IA**. 
@@ -84,6 +85,8 @@ Por desgracia para muchos, las **AI Overviews no desaparecerán**. Google las se
 Lo que me gustaría que quedase muy claro es que el `robots.txt` no es tu salvaguarda. Para sobrevivir a esta odisea, adapta tu contenido, tu modelo de tráfico y tu mentalidad SEO a una realidad donde la IA sintetiza respuestas a escala. Quienes lo hagan rápido, ganarán. Quienes esperen, seguirán perdiendo tráfico e ingresos sin entender por qué.
 
 *Esta guía forma parte de [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+Si gestionas un medio y necesitas saber qué secciones están perdiendo clics, puedes ver cómo lo abordo en [SEO para medios de comunicación](https://emirodgar.com/seo-para-medios).
 
 ## Más sobre este tema
 

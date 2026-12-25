@@ -8,6 +8,8 @@ feed: 1
 folder: programacion
 layout: emirodgar_post
 permalink: error-formato-sitemap-xml
+primary_cluster: technical-seo
+date_modified: 25/12/2026
 
 ---
 
@@ -42,9 +44,9 @@ AddType application/xml .xml
 ```
 
 Si por otro lado se trata de un fichero (php, asp, etc) que crea de forma dinámica el documento xml, entonces tendremos que asegurarnos de que al final de la ejecución envía como cabecera el formato adecuado en el que queremos que sea procesado en el navegador.
-Esto dependerá del lenguaje que estemos usando pero el envío de la cabecera deberá incluir algo como `"application/xml; charset=UTF-8"` lo cuál le dará información al navegador acerca de cómo debe ejecutar dicho documento XML (con formato). 
+Esto dependerá del lenguaje que estemos usando pero el envío de la cabecera deberá incluir algo como `"application/xml; charset=UTF-8"` lo cuál le dará información al navegador acerca de cómo debe ejecutar dicho documento XML (con formato).
 
-
+El sitemap es solo una parte del rastreo. El resto está en la guía de [SEO técnico](https://emirodgar.com/seo-tecnico).
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTUwMDA5NDA1MF19

@@ -8,9 +8,10 @@ feed: 1
 folder: seo
 layout: emirodgar_post
 date: 11/07/2019
-date_modified: 16/05/2021
+date_modified: 25/12/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: listado-robots-bloquear
+primary_cluster: ai-technical-seo
 
 ---
 
@@ -1082,6 +1083,9 @@ Disallow:/
 User-agent: ZyBorg
 Disallow:/
 ```
+
+*Este artículo forma parte de la guía [SEO técnico en la era de la inteligencia artificial](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).*
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbNjEyODIzODUyLDczMDE5MDAxNCwtNzQ3MD
 UwNzk1XX0=

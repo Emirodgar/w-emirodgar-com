@@ -1,0 +1,90 @@
+{%- comment -%}
+  Bloques finales de un artículo según su primary_cluster (_data/clusters.yml).
+  Solo enlaza páginas publicadas y que el texto no haya enlazado ya.
+{%- endcomment -%}
+{%- assign cl = site.data.clusters[page.primary_cluster] -%}
+{%- if cl -%}
+{%- assign max = 3 -%}
+{%- assign n = 0 -%}
+{%- assign usados = "|" | append: page.url | append: "|" -%}
+{%- capture items -%}
+  {%- for u in page.related -%}
+    {%- assign p = site.pages | where: "url", u | first -%}
+    {%- if p and n < max -%}
+      {%- assign n = n | plus: 1 -%}
+      {%- assign usados = usados | append: p.url | append: "|" -%}
+      <li><a href="{{ p.url }}">{{ p.title }}</a></li>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign grupo = site.pages | where: "primary_cluster", page.primary_cluster -%}
+  {%- assign pos = 0 -%}
+  {%- for p in grupo -%}{%- if p.url == page.url -%}{%- assign pos = forloop.index -%}{%- endif -%}{%- endfor -%}
+  {%- comment -%} Empieza por el siguiente del grupo y da la vuelta, para repartir los enlaces. {%- endcomment -%}
+  {%- assign resto = grupo | slice: pos, grupo.size -%}
+  {%- assign ronda = resto | concat: grupo -%}
+  {%- for p in ronda -%}
+    {%- if n >= max -%}{%- break -%}{%- endif -%}
+    {%- capture clave -%}|{{ p.url }}|{%- endcapture -%}
+    {%- capture abs -%}emirodgar.com{{ p.url }}"{%- endcapture -%}
+    {%- capture rel -%}href="{{ p.url }}"{%- endcapture -%}
+    {%- unless usados contains clave or content contains abs or content contains rel or p.url == cl.pillar -%}
+      {%- assign n = n | plus: 1 -%}
+      {%- assign usados = usados | append: p.url | append: "|" -%}
+      <li><a href="{{ p.url }}">{{ p.title }}</a></li>
+    {%- endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- capture guia -%}
+  {%- if cl.pillar and cl.pillar != page.url -%}
+    {%- capture abs -%}emirodgar.com{{ cl.pillar }}"{%- endcapture -%}
+    {%- unless content contains abs -%}
+      {%- assign p = site.pages | where: "url", cl.pillar | first -%}
+      {%- if p -%}<li><a href="{{ p.url }}"><strong>{{ p.title }}</strong></a></li>{%- endif -%}
+    {%- endunless -%}
+  {%- endif -%}
+{%- endcapture -%}
+{%- assign estudios = page.research | default: cl.research -%}
+{%- capture datos -%}
+  {%- for u in estudios -%}
+    {%- capture abs -%}emirodgar.com{{ u }}"{%- endcapture -%}
+    {%- unless content contains abs or u == page.url -%}
+      {%- assign p = site.pages | where: "url", u | first -%}
+      {%- if p -%}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{%- endif -%}
+    {%- endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if guia != "" or items != "" or datos != "" %}
+<aside class="rel" aria-label="Contenido relacionado">
+  {%- if guia != "" or items != "" %}
+  <h2>Sigue con {{ cl.name }}</h2>
+  <ul>{{ guia }}{{ items }}</ul>
+  {%- endif %}
+  {%- if datos != "" %}
+  <h2>Investigaciones relacionadas</h2>
+  <ul>{{ datos }}</ul>
+  {%- endif %}
+</aside>
+{%- endif %}
+{%- assign su = page.related_service | default: cl.service -%}
+{%- assign sv = site.data.servicios[su] -%}
+{%- assign sp = site.pages | where: "url", su | first -%}
+{%- if sv and sp %}
+<div class="rel-cta">
+  <p class="rel-cta-title">{{ sv.title }}</p>
+  <p>{{ sv.text }}</p>
+  <p><a href="{{ su }}">{{ sv.link }}</a></p>
+</div>
+{%- endif %}
+<style>
+.rel{margin:2.5rem 0 1.5rem;padding-top:1.5rem;border-top:1px solid #e4e4e4}
+.rel h2{font-size:1.25rem;font-weight:bold;margin:0 0 .5rem}
+.rel ul{list-style:none;margin:0 0 1.5rem;padding:0}
+.rel li{border-bottom:1px solid #eee}
+.rel li a{display:block;padding:.65rem 0;color:#333;line-height:1.4;text-decoration:none}
+.rel li a:hover,.rel li a:focus{text-decoration:underline}
+.rel-cta{margin:1.5rem 0 2.5rem;padding:1.25rem 1.5rem;background:#333;color:#fff;border-radius:6px}
+.rel-cta p{margin:0 0 .4rem;color:#fff}
+.rel-cta .rel-cta-title{font-size:1.25rem;font-weight:bold}
+.rel-cta a{color:#fff;font-weight:bold;text-decoration:underline}
+</style>
+{%- endif -%}

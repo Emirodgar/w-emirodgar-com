@@ -9,6 +9,7 @@ date: 24/05/2023
 folder: estrategicos
 layout: emirodgar_post
 permalink: ga4-squarespace
+primary_cluster: ecommerce
 
 ---
 

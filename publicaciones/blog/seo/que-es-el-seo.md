@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
+date_modified: 25/12/2026
 folder: seo
 permalink: que-es-el-seo
+primary_cluster: seo-strategy
 
 --- 
 
@@ -27,7 +29,7 @@ Por norma general los resultados de pago vienen precedidos de la palabra "anunci
 
 Si te manejas mejor con definiciones cortas, aquí tienes un [glosario de términos SEO](https://emirodgar.com/glosario-terminos-seo) básicos. Y si te preguntas por qué merece la pena invertir en ello, aquí tienes [las razones para hacer SEO](https://emirodgar.com/razones-hacer-seo).
 
-
+Y si lo que buscas es ayuda profesional, aquí tienes mis [servicios de consultoría SEO y GEO](https://emirodgar.com/servicios).
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTgxMDI0MTUyOCwxMjkxMDI1MTA2LC0xMz

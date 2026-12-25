@@ -9,6 +9,7 @@ folder: seo
 author: Emirodgar
 date: 27/01/2022
 permalink: url-almohadilla-seo
+primary_cluster: technical-seo
 
 ---
 

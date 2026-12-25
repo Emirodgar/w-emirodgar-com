@@ -8,14 +8,59 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 20-09-2024
-date_modified: 03-03-2025
+date_modified: 25/12/2026
 folder: seo
 permalink: seo-tecnico
+primary_cluster: technical-seo
 
 ---
 
 El **SEO técnico** es el pilar fundamental sobre el que se construye una estrategia de posicionamiento web. Como [consultor SEO](https://emirodgar.com/consultor-seo), he visto cómo una correcta implementación de estos elementos puede marcar la diferencia entre el éxito y el fracaso de un sitio web. En este artículo, hablaremos de los aspectos clave del SEO técnico que todo profesional del marketing digital debe conocer.
 
+
+## Guías de SEO técnico por área {#guias}
+
+El checklist de más abajo sirve para revisar. Si necesitas resolver algo concreto, aquí tienes cada tema desarrollado:
+
+### Rastreo e indexación
+
+* [Mi página no se indexa](https://emirodgar.com/pagina-no-indexa)
+* [Indexación selectiva](https://emirodgar.com/indexacion-selectiva)
+* [Priorizar la indexación](https://emirodgar.com/priorizar-indexacion)
+* [Google rastrea mi web con mucha frecuencia](https://emirodgar.com/google-rastreo)
+* [Conflictos entre robots.txt y noindex](https://emirodgar.com/bloqueo-robotstxt-noindex)
+* [Etiqueta canonical](https://emirodgar.com/etiqueta-canonica)
+* [Eliminar una URL de Google](https://emirodgar.com/eliminar-url-google)
+* [Error de formato en el sitemap XML](https://emirodgar.com/error-formato-sitemap-xml)
+
+### Arquitectura web
+
+* [Auditoría de enlazado interno](https://emirodgar.com/auditoria-enlazado-interno)
+* [Robots.txt y arquitectura deficiente](https://emirodgar.com/robots-txt-arquitectura-web)
+* [Paginación en listados](https://emirodgar.com/paginacion-listados-buenas-practicas-seo)
+* [Parámetros en la URL](https://emirodgar.com/parametros-url-seo)
+* [Mayúsculas y minúsculas en la URL](https://emirodgar.com/mayusculas-minusculas-url)
+* [Migración SEO](https://emirodgar.com/migracion-seo)
+
+### Renderizado y JavaScript
+
+* [CSR o SSR, qué rastreadores ven tu JavaScript](https://emirodgar.com/csr-vs-ssr-rastreadores-javascript)
+* [Rastrear e indexar páginas con JavaScript](https://emirodgar.com/rastrear-javascript)
+* [Bloquear la indexación de JS y CSS](https://emirodgar.com/bloquear-indexacion-js-css)
+* [Emular a Googlebot](https://emirodgar.com/emular-googlebot)
+* [Detectar a Googlebot](https://emirodgar.com/detectar-googlebot)
+
+### Rendimiento web
+
+* [Core Web Vitals, problemas y soluciones](https://emirodgar.com/core-web-vitals-problemas)
+* [Mejorar el tiempo de carga](https://emirodgar.com/mejorar-tiempo-carga-web)
+* [Cómo afecta un CDN](https://emirodgar.com/cdn-seo)
+* [Cómo afecta el hosting](https://emirodgar.com/hosting-seo)
+* [Carga de imágenes bajo demanda](https://emirodgar.com/lazy-load-carga-bajo-demanda-imagenes)
+* [Optimización de imágenes](https://emirodgar.com/optimizacion-imagenes-seo)
+* [Automatizar Lighthouse para muchas páginas](https://emirodgar.com/automatizar-analisis-lighthouse)
+
+Lo que cambia con los rastreadores de inteligencia artificial lo cuento aparte, en [SEO técnico en la era de la IA](https://emirodgar.com/seo-tecnico-en-la-era-de-la-inteligencia-artificial).
 
 # Rastreo, Renderizado e Indexación... y mucho más
 
@@ -202,7 +247,7 @@ Para asegurarte de que tu sitio está optimizado técnicamente, te dejo acciones
 | HTTPS | Verificar que todo el sitio usa HTTPS y las redirecciones son correctas |
 | Mobile Friendly | Realizar pruebas de usabilidad móvil en todas las páginas clave |
 | Datos Estructurados | Validar la implementación correcta de schema.org |
-| Core Web Vitals | Analizar y optimizar LCP, FID y CLS |
+| Core Web Vitals | Analizar y optimizar LCP, INP y CLS |
 | Hreflang | Revisar la correcta implementación en sitios multilingües |
 
 -------

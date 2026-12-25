@@ -11,6 +11,7 @@ date: 14-08-2025
 date_modified: 12/11/2026
 folder: ia
 permalink: ia-google
+primary_cluster: google-ai
 ---
 
 Vamos a empezar con una pequeña luz de esperanza en el mundo del SEO y la IA. Parece que Google se está poniendo las pilas y empieza a añadir enlaces contextuales de verdad en sus respuestas de IA. Y sí, me refiero a enlaces que llevan a la fuente original, no a esos molestos enlaces punteados que te devuelven a otra búsqueda de Google. La pescadilla que se muerde la cola 🙄.

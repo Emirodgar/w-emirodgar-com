@@ -7,6 +7,7 @@ sitemap: 1
 feed: 1
 folder: programacion
 date: 17/05/2019
+date_modified: 25/12/2026
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: javascript-detectar-amp
@@ -23,6 +24,9 @@ De esta forma haciendo uso de `getElementsByTagName` podremos comprobar si el el
     document.getElementsByTagName('html')[0].hasAttribute('⚡')
 
 En el caso de ser AMP al menos uno de los dos comandos anteriores devolverá `true`, si no, ambos devolverán `false`.
+
+Si todavía estás valorando AMP, aquí cuento [qué es y cómo afecta al SEO](https://emirodgar.com/amp).
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTIwNzEyMTg4MDcsLTE4MTc0NjEzMDVdfQ
 ==

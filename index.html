@@ -94,6 +94,7 @@
 		}
 </script>
 
+<style>@media (min-width:992px) and (max-width:1199px){#primary-menu .nav-inicio{display:none}}</style>
 </head>
 
 <body class="stretched side-push-panel no-transition">
@@ -105,7 +106,7 @@
                     <div id="logo"><a href="https://emirodgar.com" class="standard-logo"><b>EMIRODGAR</b><i style="font-size:19px;"> seo</i></a></div>
                     <nav id="primary-menu">
                         <ul class="one-page-menu" data-easing="easeInOutExpo" data-speed="1250" data-offset="65">
-                            <li>
+                            <li class="nav-inicio">
                                 <a href="#" data-href="#wrapper">
                                     <div>Inicio</div>
                                 </a>
@@ -121,8 +122,13 @@
                                 </a>
                             </li>
                             <li>
-                                <a href="#" data-href="#section-services">
+                                <a href="/servicios">
                                     <div>Servicios</div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/sectores">
+                                    <div>Sectores</div>
                                 </a>
                             </li>
                             <li>
@@ -687,9 +693,7 @@ Cada vez más consultas se resuelven con agentes de IA que deciden por el usuari
 {% endif %}{% endfor %}
 {% for page in site.pages %}{% if page.title != null and page.date != null and page.folder == "marketing" %}<span data-cat="Marketing" data-url="{{ page.url }}" data-date="{{ page.date }}" data-modified="{{ page.date_modified }}" data-title="{{ page.title | escape }}"></span>
 {% endif %}{% endfor %}
-{% for page in site.pages %}{% if page.title != null and page.date != null and page.folder == "estrategicos" %}<span data-cat="Estratégicos" data-url="{{ page.url }}" data-date="{{ page.date }}" data-modified="{{ page.date_modified }}" data-title="{{ page.title | escape }}"></span>
-{% endif %}{% endfor %}
-{% for page in site.pages %}{% if page.title != null and page.date != null and page.folder == "offtopic" %}<span data-cat="Offtopic" data-url="{{ page.url }}" data-date="{{ page.date }}" data-modified="{{ page.date_modified }}" data-title="{{ page.title | escape }}"></span>
+{% for page in site.pages %}{% if page.title != null and page.date != null and page.feed == 1 and page.folder == "estrategicos" %}<span data-cat="Estratégicos" data-url="{{ page.url }}" data-date="{{ page.date }}" data-modified="{{ page.date_modified }}" data-title="{{ page.title | escape }}"></span>
 {% endif %}{% endfor %}
     </div>
 

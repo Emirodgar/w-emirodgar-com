@@ -10,6 +10,7 @@ feed: 1
 date: 19-10-2026
 folder: geo
 permalink: network-devtools-google-chatgpt
+primary_cluster: relevance-engineering
 
 ---
 

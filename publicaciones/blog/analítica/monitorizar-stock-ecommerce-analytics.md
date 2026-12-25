@@ -9,8 +9,9 @@ sitemap: 1
 feed: 1
 folder: analitica
 date: 08/02/2022
-date_modified: 09/02/2022
+date_modified: 25/12/2026
 permalink: monitorizar-stock-ecommerce-analytics
+primary_cluster: ecommerce
 
 --- 
 
@@ -115,6 +116,9 @@ Usaremos el método `event` del objeto `gtag` para enviar el valor de la dimensi
 En este caso estaremos asociando a cada página vista de producto, la dimensión personalizada `dimension1` con los valores `Stock` o `Sin stock`. En este caso utilizo `dimension1`, pero en cada implementación debemos revisar cuál es el *slot* al que se nos ha asignado nuestra dimensión personalizada.
 
 > **En GA4** este sistema de *slots* numerados (`dimension1`, `dimension2`...) ya no existe. Envías el parámetro con el nombre que quieras (por ejemplo `stock_status`) directamente en el evento, y luego lo registras como dimensión personalizada en el panel de administración de GA4 usando ese mismo nombre, sin necesidad de asignarle un índice.
+
+*Este artículo forma parte de la guía [SEO para ecommerce](https://emirodgar.com/seo-ecommerce).*
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTExMzM3OTUyMjksLTExMTU3OTA5NTksLT
 M4NTEyMzc1NCwxNTIzODY3MjM3LDEwNzQ4ODIzNTddfQ==

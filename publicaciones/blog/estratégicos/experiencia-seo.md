@@ -8,9 +8,10 @@ feed: 1
 layout: emirodgar_post
 folder: estrategicos
 date: 19/05/2021
-date_modified: 25/11/2026
+date_modified: 25/12/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: experiencia-seo
+primary_cluster: seo-strategy
 
 ---
 
@@ -43,6 +44,8 @@ Parte de ese aprendizaje viene también de los libros: aquí tienes los [mejores
 ![Project and SEO manager en Smartup](https://i.imgur.com/LIrGTNU.png){:class="img-responsive"}
 
 Un resumen más ordenado de mi trayectoria, con certificaciones, ponencias y apariciones en medios, está en [Emilio Rodríguez García](https://emirodgar.com/emilio-rodriguez).
+
+*Este artículo forma parte de la guía [Estrategia SEO para dirección y marketing](https://emirodgar.com/estrategia-seo).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbNzM3NDc4NzAwLC0yMzUyNzYzMjgsLTQwNj

@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 18-11-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: compradores-ia-demanda-dificil-de-keywordizar
+primary_cluster: relevance-engineering
 
 ---
 
@@ -71,4 +73,8 @@ Sin esperar a saber si es expansión o sustitución, hay cosas que sirven en amb
 
 Los dos textos son opinión informada y una encuesta pequeña, no un estudio de mercado. Me sirven para hacer mejores preguntas más que para fijar objetivos.
 
+Si quieres comprobar si entras en esas listas de proveedores, es una de las preguntas que responde una [auditoría de visibilidad en IA](https://emirodgar.com/auditoria-geo).
+
 *Este artículo forma parte de la guía [Cómo optimizar para AEO y aparecer en respuestas de ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt).*
+
+*Este artículo forma parte de la guía [SEO para ecommerce](https://emirodgar.com/seo-ecommerce).*

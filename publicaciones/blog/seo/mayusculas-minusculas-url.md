@@ -8,9 +8,10 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 27/01/2022
-date_modified: 04/03/2025
+date_modified: 25/12/2026
 lang: es_ES
 permalink: mayusculas-minusculas-url
+primary_cluster: technical-seo
 
 ---
 
@@ -47,8 +48,7 @@ No, Google lo ha dicho muchas veces: **no hay penalización por contenido duplic
 - **Si posicionan varias versiones de la URL se hace más difícil analizar los resultados**. Para analizar los resultados de la estrategia, si cada página (o sección) está dividida en múltiples versiones, se hará más difícil hacer seguimiento de los resultados.
 - **Si posicionamos para términos competidos por varias URLs, lo haremos de una forma más ineficiente** ya que en lugar de aunar recursos y posicionar de forma fuerte y consolidada, lo haremos divididos.
 
-
-
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMzgxMzA4NDU5LC0xODAyMDg3ODY5LC0yMD

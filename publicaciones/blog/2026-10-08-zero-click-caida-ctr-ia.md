@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 08-10-2026
-date_modified: 14/12/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: zero-click-caida-ctr-ia
+primary_cluster: google-ai
 
 ---
 
@@ -161,6 +162,10 @@ Un matiz de tono. No prometas recuperar el tráfico de 2023, porque nadie sabe s
 
 El clic es solo una de las formas en que una web aporta valor. Ahora toca medir el resto.
 
+Si tienes que explicar una caída y no sabes qué parte se debe a la IA, puedo ayudarte a separarla con una [auditoría GEO](https://emirodgar.com/auditoria-geo).
+
 *Este artículo forma parte de la guía [AI Overviews en Google qué significa para editores y marcas en 2026](https://emirodgar.com/ai-overviews-google-publishers).*
 
 *Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+
+*Este artículo forma parte de la guía [Medir tu visibilidad en IA sin engañarte](https://emirodgar.com/medir-visibilidad-ia).*

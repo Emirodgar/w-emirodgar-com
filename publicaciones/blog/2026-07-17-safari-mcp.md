@@ -10,6 +10,7 @@ feed: 1
 date: 16-07-2026
 folder: geo
 permalink: /safari-servidor-mcp-seo-cwv
+primary_cluster: ai-agents
 ---
 
 Safari acaba de lanzar una función que nos ayudará a ser más eficientes en la forma en que **depuramos y optimizamos los aspectos técnicos de nuestros sitios web**. Se trata de un **servidor [MCP](https://emirodgar.com/que-es-mcp)** (Model Context Protocol) integrado que permite usar herramientas de IA para identificar y resolver problemas de SEO y Core Web Vitals de manera más eficiente.

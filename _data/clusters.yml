@@ -1,0 +1,94 @@
+# Clústeres de contenido. Alimentan _includes/relacionados.html.
+#
+# En el front matter de cada artículo:
+#   primary_cluster: geo          (obligatorio para que salga el bloque)
+#   related: [/url-1, /url-2]     (opcional, van primero y en ese orden)
+#   research: [/analisis-seo/x]   (opcional, sustituye a las del clúster)
+#   related_service: /url         (opcional, sustituye al servicio del clúster)
+#
+# Las URLs que no existen o tienen published: false no se muestran.
+
+geo:
+  name: "GEO y visibilidad en IA"
+  pillar: /que-es-geo
+  service: /consultor-geo
+  research: [/analisis-seo/renting-premium]
+
+google-ai:
+  name: "Google y sus resultados con IA"
+  pillar: /google-ai-mode-seo
+  service: /consultor-geo
+  research: [/analisis-seo/renting-premium]
+
+relevance-engineering:
+  name: "ingeniería de relevancia"
+  pillar: /ingenieria-relevancia
+  service: /auditoria-geo
+
+ai-agents:
+  name: "agentes de IA"
+  pillar: /preparar-web-agentes-ia
+  service: /consultor-geo
+
+brand-authority:
+  name: "entidades y autoridad de marca"
+  pillar: /entidades-seo-geo
+  service: /consultor-geo      # pasará a /visibilidad-marca-ia si llega a existir
+
+geo-analytics:
+  name: "medición de la visibilidad en IA"
+  pillar: /medir-visibilidad-ia
+  service: /auditoria-geo      # pasará a /analitica-geo si llega a existir
+
+analytics:
+  name: "analítica digital"
+  pillar: /publicaciones-analitica
+  service: /auditoria-seo
+
+technical-seo:
+  name: "SEO técnico"
+  pillar: /seo-tecnico
+  service: /auditoria-seo      # pasará a /consultor-seo-tecnico si llega a existir
+
+ai-technical-seo:
+  name: "SEO técnico para IA"
+  pillar: /seo-tecnico-en-la-era-de-la-inteligencia-artificial
+  service: /auditoria-geo
+
+web-performance:
+  name: "rendimiento web"
+  pillar: /core-web-vitals-problemas
+  service: /auditoria-seo
+
+migrations:
+  name: "migraciones SEO"
+  pillar: /migracion-seo
+  service: /consultoria-migraciones-seo
+
+ecommerce:
+  name: "SEO para ecommerce"
+  pillar: /seo-ecommerce
+  service: /consultor-seo-ecommerce
+
+local-seo:
+  name: "SEO local"
+  pillar: /posicionamiento-seo-local
+  service: /consultor-seo
+
+media:
+  name: "SEO para medios"
+  service: /seo-para-medios
+
+tourism:
+  name: "GEO y SEO para turismo"
+  service: /seo-para-hoteles
+  research: [/analisis-seo/cadenas-hoteleras-espana, /analisis-seo/hoteles-costa-del-sol]
+
+seo-strategy:
+  name: "estrategia SEO"
+  pillar: /estrategia-seo
+  service: /consultor-seo
+
+ai-tools:
+  name: "herramientas de IA"
+  pillar: /publicaciones-ia

@@ -4,13 +4,14 @@ description:
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 date: 19/05/2021
-date_modified: 09/12/2026
+date_modified: 25/12/2026
 author: Emirodgar
 lang: es_ES
 sitemap: 1
 feed: 1
 folder: seo
 permalink: google-rastreo
+primary_cluster: technical-seo
 
 --- 
 
@@ -66,6 +67,8 @@ El problema contrario es más habitual. Lo que recomienda Google, y lo que yo mi
 - **Las cabeceras `If-Modified-Since` e `If-None-Match`.** Google las admite, aunque no las envía en todos los rastreos. Responder un `304` cuando la página no ha cambiado ahorra trabajo a los dos.
 
 Y si el servidor va sobrado y aun así las URLs importantes se rastrean tarde, Google sugiere ampliar la capacidad durante un mes y comprobar si sube el número de peticiones. Si no sube, el problema no era el servidor, sino el valor que Google ve en esas páginas, que es lo que decía Mueller más arriba.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTUzODk1NTg4MCwxOTM0NDQ3MTQ3LC0zND

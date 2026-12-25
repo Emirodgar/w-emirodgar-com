@@ -8,14 +8,28 @@
 - [Consultor SEO](https://emirodgar.com/consultor-seo): servicios de consultoría SEO
 - [Consultor SEO en Salamanca](https://emirodgar.com/consultor-seo-salamanca): servicio local
 - [Auditoría SEO](https://emirodgar.com/auditoria-seo): qué incluye una auditoría
-- [Estrategia SEO](https://emirodgar.com/estrategia-seo): enfoque estratégico
-- [Consultor SEO para automoción y renting](https://emirodgar.com/consultor-seo-automocion): servicio para marcas y operadores del motor
+- [Estrategia SEO](https://emirodgar.com/estrategia-seo): guía para dirección y marketing
+- [Presupuesto SEO](https://emirodgar.com/presupuesto-seo): precios orientativos y cálculo de rentabilidad
+- [Contratar SEO](https://emirodgar.com/contratar-consultor-seo): consultor, agencia o alguien interno
+- [Cómo elegir agencia SEO](https://emirodgar.com/como-elegir-agencia-seo): preguntas, señales de alarma y evaluación
+- [Servicios](https://emirodgar.com/servicios): qué servicio encaja con cada situación
+- [Consultor GEO](https://emirodgar.com/consultor-geo): visibilidad en ChatGPT, Gemini, Perplexity y respuestas de IA de Google
+- [Auditoría GEO](https://emirodgar.com/auditoria-geo): qué dice la IA de una marca y con qué fuentes
+- [Consultoría de migraciones SEO](https://emirodgar.com/consultoria-migraciones-seo): cambios de dominio, CMS o diseño
+- [SEO por sectores](https://emirodgar.com/sectores): sectores, estudios y proyectos relacionados
+- [SEO para medios de comunicación](https://emirodgar.com/seo-para-medios): servicio para periódicos y medios digitales
+- [SEO para hoteles](https://emirodgar.com/seo-para-hoteles): servicio para hoteles, cadenas y destinos
+- [SEO para renting](https://emirodgar.com/seo-para-renting): servicio para operadores, portales y alquiler de vehículos
+- [Consultor SEO para automoción](https://emirodgar.com/consultor-seo-automocion): servicio para marcas y concesionarios
+- [SEO para marketplaces](https://emirodgar.com/seo-para-marketplaces): servicio para portales y clasificados
+- [SEO para universidades](https://emirodgar.com/seo-para-universidades): servicio para universidades y centros educativos
 - [Casos de éxito SEO](https://emirodgar.com/casos-exito-seo): resultados reales
 - [Caso de éxito SEO en ecommerce](https://emirodgar.com/caso-exito-seo-ecommerce): crecimiento de un catálogo de 250.000 URLs y migración de plataforma
 
 ## GEO, AEO y SEO para IA
 
-- [Qué es GEO y en qué se diferencia del SEO y del AEO](https://emirodgar.com/que-es-geo)
+- [Qué es GEO, guía de referencia](https://emirodgar.com/que-es-geo)
+- [Ingeniería de relevancia](https://emirodgar.com/ingenieria-relevancia): cómo buscan y eligen información Google y la IA, con un experimento propio
 - [Cómo optimizar para AEO y aparecer en ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt)
 - [Cómo escribir contenido que la IA pueda citar y cubrir el query fan-out](https://emirodgar.com/contenido-citable-query-fan-out)
 - [Cómo medir tu visibilidad en la IA](https://emirodgar.com/medir-visibilidad-ia)

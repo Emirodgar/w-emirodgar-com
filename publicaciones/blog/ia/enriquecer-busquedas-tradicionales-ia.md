@@ -8,9 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 24-09-2025
-date_modified: 12/11/2026
+date_modified: 25/12/2026
 folder: geo
 permalink: enriquecer-busquedas-tradicionales-ia
+primary_cluster: google-ai
 
 ---
 
@@ -52,4 +53,4 @@ Para quienes creamos contenido, la lección es concreta: dejar de pensar en una 
 
 *Este artículo forma parte de la guía [GEO deja de adivinar y empieza a probar](https://emirodgar.com/geo-empieza-a-probar).*
 
-*Este artículo forma parte de la guía [El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje](https://emirodgar.com/seo-inteligencia-artificial).*
+*Este artículo forma parte de la guía de referencia [Qué es GEO](https://emirodgar.com/que-es-geo).*

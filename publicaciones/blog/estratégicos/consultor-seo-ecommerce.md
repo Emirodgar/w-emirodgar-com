@@ -6,7 +6,7 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 11/09/2026
-date_modified: 18/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
 layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
@@ -54,14 +54,16 @@ permalink: consultor-seo-ecommerce
     "name": "¿Cómo se evita el contenido duplicado en filtros y categorías de un ecommerce?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Con una combinación de canonical tags, parámetros controlados desde Google Search Console, y una decisión clara sobre qué combinaciones de filtros merece la pena indexar frente a las que solo deben ser navegables para el usuario."
+      "text": "Con una combinación de etiquetas canonical, reglas de rastreo en robots.txt para los filtros y una decisión clara sobre qué combinaciones de filtros merece la pena indexar frente a las que solo deben ser navegables para el usuario."
     }
   }]
 }]
 </script>
 {% endraw %}
 
-Trabajo como **consultor SEO especializado en ecommerce** desde 2007, con proyectos en e-commerce B2C, marketplaces y catálogos B2B en España y Latinoamérica. El SEO de una tienda online tiene retos técnicos propios que no aparecen en un blog o una web corporativa, y son los que más impacto tienen en el tráfico y en las ventas.
+Trabajo como **consultor SEO especializado en ecommerce** desde 2007, con proyectos en e-commerce B2C, [marketplaces](https://emirodgar.com/seo-para-marketplaces) y catálogos B2B en España y Latinoamérica. El SEO de una tienda online tiene retos técnicos propios que no aparecen en un blog o una web corporativa, y son los que más impacto tienen en el tráfico y en las ventas.
+
+Esta página explica cómo trabajo y para quién. Si prefieres hacerlo por tu cuenta, tienes la [guía de SEO para ecommerce](https://emirodgar.com/seo-ecommerce).
 
 ## Los problemas de SEO más habituales en un ecommerce
 
@@ -86,6 +88,17 @@ Trabajo como **consultor SEO especializado en ecommerce** desde 2007, con proyec
 * En la migración de uno de los 10 ecommerce con más tráfico de España evitamos la caída habitual tras el cambio de plataforma y la visibilidad subió a corto plazo.
 
 Te cuento cómo lo hicimos en el [caso de éxito SEO en ecommerce](https://emirodgar.com/caso-exito-seo-ecommerce).
+
+## Lo que he publicado sobre ecommerce
+
+* [GEO para ecommerce, cómo aparecer en las compras con IA](https://emirodgar.com/geo-ecommerce)
+* [Guía SEO para Shopify](https://emirodgar.com/shopify-seo)
+* [La caída de Nike frente a Adidas y otras marcas](https://emirodgar.com/analisis-seo/caida-de-nike)
+* [El copy de producto cuando los agentes leen feeds](https://emirodgar.com/copy-pagina-producto-ia)
+* [Cómo compra la gente con IA](https://emirodgar.com/compradores-ia-demanda-dificil-de-keywordizar)
+* [Google AP2 y las compras con agentes](https://emirodgar.com/google-ap2-protocolo-compras-online-ia)
+* [Funnel de compra en Google Analytics](https://emirodgar.com/funnel-compra-ecommerce)
+* [Monitorizar el stock con Analytics](https://emirodgar.com/monitorizar-stock-ecommerce-analytics)
 
 ## Para qué tipo de ecommerce tiene sentido este servicio
 

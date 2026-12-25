@@ -10,6 +10,7 @@ feed: 1
 date: 18-09-2026
 folder: ia
 permalink: prompts-claude-anthropic
+primary_cluster: ai-tools
 
 ---
 

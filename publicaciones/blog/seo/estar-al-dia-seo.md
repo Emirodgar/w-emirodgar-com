@@ -8,6 +8,7 @@ folder: seo
 layout: emirodgar_post
 date: 19/05/2021
 permalink: como-estar-al-dia-en-seo
+primary_cluster: seo-strategy
 
 ---
 

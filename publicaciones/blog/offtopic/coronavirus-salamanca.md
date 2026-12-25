@@ -1,6 +1,6 @@
 ---
-title: Coronavirus en Salamanca - Teléfonos e información actualizada
-description: Información actualizada de la propagación del coronavirus en Salamanca provincia
+title: Coronavirus en Salamanca, archivo de marzo de 2020
+description: Recopilación de marzo de 2020 sobre el inicio de la pandemia en Salamanca. Se conserva como archivo y su información sanitaria ya no es válida.
 layout: emirodgar_post
 author: Emirodgar
 sitemap: 1
@@ -9,9 +9,12 @@ feed: 1
 folder: offtopic
 lang: es_ES
 permalink: coronavirus-salamanca
+date_modified: 25/12/2026
 
 ---
 
+
+> **Página de archivo.** La escribí en marzo de 2020, durante las primeras semanas de la pandemia, y no está actualizada. No la uses para tomar decisiones de salud. Los teléfonos, las recomendaciones y las restricciones pueden haber cambiado. Para información vigente, consulta [Salud Castilla y León](https://www.saludcastillayleon.es/). En una emergencia, llama al 112.
 
 - [Teléfonos e información](#telefonos)
 - [Hospitales](#hospitales)

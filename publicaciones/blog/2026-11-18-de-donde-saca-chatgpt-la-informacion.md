@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 18-11-2026
+date_modified: 25/12/2026
 folder: geo
 permalink: de-donde-saca-chatgpt-la-informacion
+primary_cluster: relevance-engineering
 
 ---
 
@@ -95,4 +97,8 @@ Consecuencia práctica: igual que pasa con [Google y su inteligencia personal](h
 
 Casi todos estos datos vienen de Ahrefs y de estudios de EE. UU. en inglés, así que sirven como dirección y no como objetivo para tu mercado.
 
+Para saber qué fuentes usa en tu caso concreto hay que mirar respuestas reales de tu sector, que es lo que hago en una [auditoría GEO](https://emirodgar.com/auditoria-geo).
+
 *Este artículo forma parte de la guía [Cómo optimizar para AEO y aparecer en respuestas de ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt).*
+
+*Este artículo forma parte de la guía [Ingeniería de relevancia, cómo buscan y eligen información Google y la IA](https://emirodgar.com/ingenieria-relevancia).*

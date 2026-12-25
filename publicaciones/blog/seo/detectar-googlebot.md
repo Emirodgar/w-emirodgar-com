@@ -4,13 +4,14 @@ description: Cómo comprobar que una visita es realmente Googlebot u otro robot 
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 date: 19/05/2021
-date_modified: 21/12/2026
+date_modified: 25/12/2026
 author: Emirodgar
 lang: es_ES
 sitemap: 1
 feed: 1
 folder: seo
 permalink: detectar-googlebot
+primary_cluster: technical-seo
 
 --- 
 
@@ -124,3 +125,5 @@ Se solucionó revirtiendo el cambio y evitando que Googlebot viera el aviso. En 
 *   [How to verify that Bingbot is Bingbot](https://blogs.bing.com/webmaster/2012/08/31/how-to-verify-that-bingbot-is-bingbot)
 *   [Verificar Applebot](https://support.apple.com/en-us/119829)
 *   [Documentación de rastreadores de OpenAI](https://developers.openai.com/api/docs/bots)
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

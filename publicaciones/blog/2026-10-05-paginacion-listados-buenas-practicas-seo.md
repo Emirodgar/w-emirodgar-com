@@ -8,8 +8,10 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 05-10-2026
+date_modified: 25/12/2026
 folder: seo
 permalink: paginacion-listados-buenas-practicas-seo
+primary_cluster: technical-seo
 
 ---
 
@@ -130,3 +132,5 @@ Una página única con todos los elementos puede funcionar si es pequeña y carg
 - Si un producto solo se llega desde la página 40, enlázalo también desde otros sitios.
 
 Si tienes un listado grande, empieza por una prueba sencilla: rastréalo sin JavaScript y mira hasta qué página llega el rastreador.
+
+*Este artículo forma parte de la guía [SEO técnico, guías y checklist](https://emirodgar.com/seo-tecnico).*

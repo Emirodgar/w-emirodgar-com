@@ -1,6 +1,6 @@
 ---
 title: El SEO en la era de la IA - Cómo optimizar para los modelos de lenguaje
-description: 
+description: Guía práctica de SEO para IA. Qué revisar en rastreo, contenido, datos estructurados y marca para aparecer en ChatGPT, Perplexity y Google.
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
 author: Emirodgar
@@ -9,13 +9,15 @@ sitemap: 1
 feed: 1
 folder: geo
 date: 28/11/2023
-date_modified: 14/12/2026
+date_modified: 25/12/2026
 permalink: seo-inteligencia-artificial
+primary_cluster: geo
 
 --- 
 
 El tráfico que llega desde las plataformas de inteligencia artificial (basadas en modelos de lenguaje conocidos por las siglas LLMs) está creciendo mes a mes y, además, es de **buena calidad**, dado que los usuarios han realizado una búsqueda más enriquecida.
 
+Esta guía es la parte práctica: qué revisar y qué hacer. Si buscas la definición y las diferencias con el SEO y el AEO, empieza por [qué es GEO](https://emirodgar.com/que-es-geo).
 
 ## ¿Cómo funciona el SEO para IA?
 
@@ -25,7 +27,7 @@ Para aparecer en las respuestas generadas por IA en las **AI Overviews** (AIO) d
 
 Algunos aspectos clave que debemos trabajar:
 
- - **Facilitar el rastreo a nuestro sitio**, de la misma manera que siempre lo hemos hecho para los rastreadores de los buscadores tradicionales. Recomiendo revisar el proyecto [llms.txt](https://llmstxt.org/) que ayudará a las plataformas de IA a entender cómo se estructura nuestro sitio.
+ - **Facilitar el rastreo a nuestro sitio**, de la misma manera que siempre lo hemos hecho para los rastreadores de los buscadores tradicionales. El archivo [llms.txt](https://emirodgar.com/llms-txt) es opcional: no hay pruebas de que aumente las citas y Google dice que no lo necesita, así que no lo pondría entre las prioridades.
  - **Asegurarnos de que el contenido es accesible** y no está generado por JavaScript. Los rastreadores de IA no pueden (de momento) renderizar JavaScript.
  - **Generar contenidos simples y fáciles de entender**. Esto es clave para aparecer en los resultados de los LLMs.
  - **Utilizar marcado de datos estructurados** para ayudar a contextualizar nuestro contenido. Esto es de gran valor para el proceso de los LLMs de *retrieval-augmented generation* (RAG).
@@ -156,3 +158,5 @@ Está claro que **el peso de marca y autoridad tienen gran influencia**, posible
 - **Entidades**: [Qué es una entidad en SEO y GEO y cómo se trabaja](https://emirodgar.com/entidades-seo-geo)
 - **GEO turístico**: [GEO para hoteles](https://emirodgar.com/geo-hoteles-turismo) y [rutas culturales y destinos en la IA](https://emirodgar.com/rutas-culturales-destinos-ia)
 - **Contenido y prompts con IA**: [Guía para generar contenido con Inteligencia Artificial](https://emirodgar.com/guia-contenidos-ia)
+
+¿Prefieres que lo trabajemos juntos? En la página de [consultoría GEO](https://emirodgar.com/consultor-geo) explico qué hago, cómo empiezo y qué no puedo prometer.

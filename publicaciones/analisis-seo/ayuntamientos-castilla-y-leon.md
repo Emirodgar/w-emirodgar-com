@@ -8,6 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 0
 date: 14/09/2026
+date_modified: 25/12/2026
 last_update: 8 de octubre de 2026
 folder: Administración pública
 tag: SEO institucional
@@ -295,4 +296,5 @@ permalink: /analisis-seo/ayuntamientos-castilla-y-leon
 <li>En datos abiertos, Zamora y Ávila tienen margen claro: publicar un catálogo mínimo (callejero, equipamientos, ITE, presupuestos, padrón por barrios) con licencia CC BY 4.0 y federarlo en datos.gob.es los pondría al nivel de Valladolid sin necesidad de un portal propio. Salamanca tiene el mejor catálogo técnico, pero le conviene cambiar la licencia GFDL por una abierta de datos y registrarlo en datos.gob.es. Y Segovia debería asegurar que su portal responde y se mantiene.</li>
 <li>El solapamiento de keywords entre los cinco sigue siendo prácticamente nulo por diseño. Esta comparativa funciona como benchmark de gestión SEO municipal entre pares, no como una competencia real por los mismos usuarios.</li>
 </ul>
+<p>¿Quieres un análisis así de la web de tu institución? Se hace con una <a href="https://emirodgar.com/auditoria-seo">auditoría SEO</a>.</p>
 </div>
