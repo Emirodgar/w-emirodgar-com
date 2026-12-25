@@ -24,7 +24,7 @@ Yo soy ingeniero informático, así que me quedo sobre todo con la segunda pata.
 
 | Fase | Qué ocurre | Cómo te quedas fuera | Qué entra en juego |
 |---|---|---|---|
-| **Recuperar** | El sistema busca candidatos entre millones de documentos | No te rastrean, o nadie relaciona tu texto con la pregunta | Recuperación de información y [embeddings](https://emirodgar.com/embeddings-seo) |
+| **Recuperar** | El sistema busca candidatos entre millones de documentos | No te rastrean, o nadie relaciona tu texto con la pregunta | [Recuperación de información](https://emirodgar.com/recuperacion-informacion-seo) y [embeddings](https://emirodgar.com/embeddings-seo) |
 | **Seleccionar** | Ordena los candidatos y se queda con unos pocos | Otra fuente responde mejor, o le resulta más conocida | Selection rate optimization |
 | **Utilizar** | El modelo redacta la respuesta apoyándose en fragmentos | Tu dato está enterrado o no se entiende fuera de contexto | Grounding y [auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad) |
 
@@ -85,6 +85,7 @@ No es una disciplina que sustituya a las otras. El [GEO](https://emirodgar.com/q
 
 **Recuperar**
 
+* [Recuperación de información para SEO](https://emirodgar.com/recuperacion-informacion-seo)
 * [Embeddings y SEO](https://emirodgar.com/embeddings-seo)
 * [Similitud semántica](https://emirodgar.com/similitud-semantica-seo)
 * [Qué leen los bots de la IA](https://emirodgar.com/que-leen-los-bots-de-la-ia)

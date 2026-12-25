@@ -30,6 +30,7 @@
 
 - [Qué es GEO, guía de referencia](https://emirodgar.com/que-es-geo)
 - [Ingeniería de relevancia](https://emirodgar.com/ingenieria-relevancia): cómo buscan y eligen información Google y la IA, con un experimento propio
+- [Recuperación de información para SEO](https://emirodgar.com/recuperacion-informacion-seo)
 - [Embeddings y SEO](https://emirodgar.com/embeddings-seo)
 - [Similitud semántica en SEO](https://emirodgar.com/similitud-semantica-seo)
 - [Auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad)
