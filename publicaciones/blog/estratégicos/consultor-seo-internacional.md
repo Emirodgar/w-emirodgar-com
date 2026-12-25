@@ -67,7 +67,7 @@ Soy **consultor SEO homologado por el programa ICEX Next** (ICEX España Exporta
 
 Posicionar una web en varios países no es traducir el contenido y esperar resultados. Requiere decisiones técnicas y de contenido específicas para cada mercado:
 
-- **Arquitectura de dominio:** decidir entre ccTLD (`.mx`, `.co`, `.ar`), subdominios (`mx.midominio.com`) o subcarpetas (`midominio.com/mx/`) según presupuesto y objetivos.
+- **Arquitectura de dominio:** decidir entre ccTLD (`.mx`, `.cl`, `.ar`), subdominios (`mx.midominio.com`) o subcarpetas (`midominio.com/mx/`) según presupuesto y objetivos.
 - **Hreflang y señalización a Google:** indicar correctamente qué versión de una página corresponde a qué país e idioma, evitando contenido duplicado entre mercados.
 - **Keyword research por país:** los mismos productos o servicios se buscan con términos distintos en España, México, Colombia o Argentina — un keyword research genérico en español pierde matices locales importantes.
 - **Adaptación cultural del contenido:** modismos, unidades de medida, divisa, referencias legales y de producto propias de cada mercado.
