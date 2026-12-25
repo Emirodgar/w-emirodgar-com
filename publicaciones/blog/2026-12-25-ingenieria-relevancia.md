@@ -22,11 +22,11 @@ Yo soy ingeniero informático, así que me quedo sobre todo con la segunda pata.
 
 ## El recorrido, en tres fases
 
-| Fase | Qué ocurre | Cómo te quedas fuera | Qué entra en juego |
+| Fase | Qué ocurre | Cómo te quedas fuera | Dónde lo cuento |
 |---|---|---|---|
 | **Recuperar** | El sistema busca candidatos entre millones de documentos | No te rastrean, o nadie relaciona tu texto con la pregunta | [Recuperación de información](https://emirodgar.com/recuperacion-informacion-seo) y [embeddings](https://emirodgar.com/embeddings-seo) |
-| **Seleccionar** | Ordena los candidatos y se queda con unos pocos | Otra fuente responde mejor, o le resulta más conocida | Selection rate optimization |
-| **Utilizar** | El modelo redacta la respuesta apoyándose en fragmentos | Tu dato está enterrado o no se entiende fuera de contexto | Grounding y [auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad) |
+| **Seleccionar** | Ordena los candidatos y se queda con unos pocos | Otra fuente responde mejor, o le resulta más conocida | [Selection rate optimization](https://emirodgar.com/selection-rate-optimization) |
+| **Utilizar** | El modelo redacta la respuesta apoyándose en fragmentos | Tu dato está enterrado o no se entiende fuera de contexto | [Grounding](https://emirodgar.com/grounding-inteligencia-artificial) y [auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad) |
 
 Separar las fases evita un error frecuente, que es reescribir contenido cuando el problema es de rastreo, o buscar menciones cuando la página no responde a la pregunta.
 
@@ -92,12 +92,14 @@ No es una disciplina que sustituya a las otras. El [GEO](https://emirodgar.com/q
 
 **Seleccionar**
 
+* [Selection rate optimization](https://emirodgar.com/selection-rate-optimization)
 * [De dónde saca ChatGPT la información](https://emirodgar.com/de-donde-saca-chatgpt-la-informacion)
 * [Wikipedia, podcasts y Reddit como fuentes de la IA](https://emirodgar.com/wikipedia-podcasts-reddit-citas-ia)
 * [Claude y el modelo pequeño que resume tu web](https://emirodgar.com/claude-lee-tu-web-modelo-pequeno)
 
 **Utilizar**
 
+* [Grounding](https://emirodgar.com/grounding-inteligencia-artificial)
 * [Contenido citable y query fan-out](https://emirodgar.com/contenido-citable-query-fan-out)
 * [Auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad)
 * [Hubs de recomendación](https://emirodgar.com/como-crear-hubs-de-recomendacion-ai-ready)

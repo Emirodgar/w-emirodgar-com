@@ -33,6 +33,8 @@
 - [Recuperación de información para SEO](https://emirodgar.com/recuperacion-informacion-seo)
 - [Embeddings y SEO](https://emirodgar.com/embeddings-seo)
 - [Similitud semántica en SEO](https://emirodgar.com/similitud-semantica-seo)
+- [Selection rate optimization](https://emirodgar.com/selection-rate-optimization)
+- [Grounding en inteligencia artificial](https://emirodgar.com/grounding-inteligencia-artificial)
 - [Auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad)
 - [Cómo optimizar para AEO y aparecer en ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt)
 - [Cómo escribir contenido que la IA pueda citar y cubrir el query fan-out](https://emirodgar.com/contenido-citable-query-fan-out)
