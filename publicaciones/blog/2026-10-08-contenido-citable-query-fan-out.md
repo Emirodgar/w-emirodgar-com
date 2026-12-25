@@ -86,7 +86,7 @@ Todo esto lo tienes con más contexto en [cómo optimizar para AEO y aparecer en
 
 ### Que el pasaje se entienda suelto
 
-Esto es opinión mía, derivada de cómo funcionan los sistemas de recuperación: los textos largos se dividen en fragmentos antes de buscar en ellos, como expliqué en [el asistente con RAG](https://emirodgar.com/crear-asistente-conocimiento-ia-rag). Si un fragmento empieza con "como vimos antes" o "esto cuesta el doble", nadie sabe de qué hablas.
+Esto es opinión mía, derivada de cómo funcionan los sistemas de recuperación: los textos largos se dividen en fragmentos antes de buscar en ellos, como expliqué en [el asistente con RAG](https://emirodgar.com/crear-asistente-conocimiento-ia-rag/). Si un fragmento empieza con "como vimos antes" o "esto cuesta el doble", nadie sabe de qué hablas.
 
 - Nombra el sujeto en cada bloque: el producto, la marca, la condición.
 - Evita referencias a otras partes de la página ("el párrafo anterior", "la tabla de arriba").

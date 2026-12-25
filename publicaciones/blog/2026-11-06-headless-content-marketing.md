@@ -56,7 +56,7 @@ Son casos concretos, no un estudio con muestra. Sirven para ver que se puede mov
 
 El propio artículo los reconoce:
 
-- **Depende de RAG.** La estrategia funciona mientras los motores de IA se apoyen mucho en recuperar páginas de la web. Si cambian de enfoque, el castillo se cae. Si quieres entender cómo funciona esa recuperación, lo expliqué en [el asistente con RAG](https://emirodgar.com/crear-asistente-conocimiento-ia-rag).
+- **Depende de RAG.** La estrategia funciona mientras los motores de IA se apoyen mucho en recuperar páginas de la web. Si cambian de enfoque, el castillo se cae. Si quieres entender cómo funciona esa recuperación, lo expliqué en [el asistente con RAG](https://emirodgar.com/crear-asistente-conocimiento-ia-rag/).
 - **Google, según se ha publicado, intenta frenar** que ChatGPT rasque sus resultados de búsqueda.
 - **RAG parece fácil de manipular**, así que es razonable esperar que los proveedores cambien de enfoque.
 

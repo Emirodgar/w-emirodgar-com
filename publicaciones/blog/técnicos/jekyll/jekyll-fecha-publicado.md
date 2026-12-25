@@ -7,7 +7,7 @@ sitemap: 1
 feed: 1
 folder: programacion
 date: 27/01/2022
-layout: emirodgar_post_post
+layout: emirodgar_post
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: fecha-publicacion-jekyll
 

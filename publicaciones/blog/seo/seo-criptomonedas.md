@@ -8,6 +8,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 27/01/2022
+date_modified: 25/12/2026
 folder: seo
 permalink: seo-criptomonedas
 
@@ -15,7 +16,7 @@ permalink: seo-criptomonedas
 
 Soy un ferviente defensor del *blockchain* y las criptomonedas y como tal, ofrezco una serie de servicios SEO que pueden ser abonados directamente a través de monedas virtuales.
 
-Antes de nada, me gustaría incidir en que tengo más de [12 años de experiencia en el mundo SEO](https://emirodgar.com/experiencia-seo). He sido Director SEO en dos agencias de marketing digital internacionales y compagino el trabajo dando clases en las Universidades de Deusto (Bilbao) y Salamanca (USAL).
+Antes de nada, me gustaría incidir en que tengo más de [15 años de experiencia en el mundo SEO](https://emirodgar.com/experiencia-seo). He sido Director SEO en dos agencias de marketing digital internacionales y compagino el trabajo dando clases en las Universidades de Deusto (Bilbao) y Salamanca (USAL).
 
 ## Servicios SEO 
 

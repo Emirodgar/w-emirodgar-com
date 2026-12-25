@@ -8,13 +8,15 @@ feed: 1
 layout: emirodgar_post
 folder: estrategicos
 date: 19/05/2021
-date_modified: 25/11/2026
+date_modified: 25/12/2026
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: seo-experto
+redirect_from:
+  - experto-seo
 
 ---
 
-Con más de 10 años de [experiencia SEO](/experiencia-seo) he tenido la oportunidad de trabajar, formar y dirigir departamentos SEO en varias agencias digitales. Me gustaría dar mi visión sobre los aspectos de calidad que, en mi opinión, caracterizan a un **SEO experto** y cómo podríamos alcanzar ese nivel.
+Con más de 15 años de [experiencia SEO](/experiencia-seo) he tenido la oportunidad de trabajar, formar y dirigir departamentos SEO en varias agencias digitales. Me gustaría dar mi visión sobre los aspectos de calidad que, en mi opinión, caracterizan a un **SEO experto** y cómo podríamos alcanzar ese nivel.
 
 > Lectura relacionada: [7 habilidades de un buen SEO](https://emirodgar.com/habilidades-seo)
 
