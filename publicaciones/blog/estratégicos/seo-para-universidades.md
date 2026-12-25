@@ -132,7 +132,7 @@ Sí. El método es el mismo, adaptado al tamaño del centro. En una escuela pequ
 
 ## ¿Qué titulaciones necesitas llenar?
 
-Dime qué centro llevas y qué grados o másteres te preocupan. Miro cómo apareces en esas búsquedas y te digo dónde veo margen.
+Dime qué centro llevas y qué grados o másteres te preocupan. Con eso te digo si puedo ayudarte y qué haría falta revisar.
 
 * **Teléfono:** (+34) 923 015 199
 * **Email:** hola@emirodgar.com

@@ -83,7 +83,7 @@ permalink: seo-para-medios
 
 En un medio, un problema de rastreo no se nota al mes siguiente. Se nota esa misma mañana, cuando tu noticia sale después que la de los demás.
 
-Llevo desde 2015 trabajando el **SEO de medios de comunicación**: periódicos de tirada nacional, nativos digitales y cabeceras especializadas. He pasado con ellos por Panda, por el fin de AMP, por las actualizaciones de contenido útil y ahora por las respuestas de IA.
+Llevo desde 2015 trabajando el **SEO de medios de comunicación**: periódicos de tirada nacional, nativos digitales y cabeceras especializadas. He trabajado con ellos las secuelas de Panda, la retirada de AMP, las actualizaciones de contenido útil y ahora las respuestas de IA.
 
 ## Resultados en medios
 

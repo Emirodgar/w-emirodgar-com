@@ -133,7 +133,7 @@ En las búsquedas genéricas cuesta, aunque hay casos recientes de dominios que 
 
 ## ¿En qué búsquedas no apareces?
 
-Dime qué operador o portal llevas y te preparo una primera lectura de dónde estás frente a tu competencia.
+Dime qué operador o portal llevas y qué búsquedas te preocupan. Con eso te digo si puedo ayudarte y qué revisaría primero.
 
 * **Teléfono:** (+34) 923 015 199
 * **Email:** hola@emirodgar.com

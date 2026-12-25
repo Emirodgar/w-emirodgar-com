@@ -136,7 +136,7 @@ También lo hago con mi propia web. En la guía de [ingeniería de relevancia](h
 3. **Implantación.** Con tu equipo o con tu agencia, sobre las páginas que más importan.
 4. **Seguimiento.** Mismas preguntas y mismo método, para que la comparación sea válida.
 
-Además de la consultoría, doy clase en la Universidad de Salamanca, Deusto y UNIR, y he impartido formación sobre SEO e IA para SEGITTUR y la Universidad Europea. Más detalles en [mi trayectoria](https://emirodgar.com/emilio-rodriguez).
+Además de la consultoría, doy clase en la Universidad de Salamanca, Deusto y UNIR, y he impartido formación sobre SEO e IA para SEGITTUR y sobre medición y analítica en entornos de IA para la Universidad Europea. Más detalles en [mi trayectoria](https://emirodgar.com/emilio-rodriguez).
 
 ## Preguntas frecuentes
 

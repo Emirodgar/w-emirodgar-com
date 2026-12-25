@@ -12,7 +12,7 @@ image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: contratar-consultor-seo
 ---
 
-Antes de nada, un aviso: trabajo como consultor, así que tengo interés en una de las tres respuestas. Intento compensarlo contándote también cuándo no me contrataría a mí.
+Antes de nada, un aviso: trabajo como consultor y dirijo el SEO en una agencia, Smartup, así que tengo interés en dos de las tres respuestas. Intento compensarlo contándote también cuándo no me contrataría a mí.
 
 La pregunta útil es qué te falta. Puede faltarte **criterio** (saber qué hacer), **manos** (gente que lo haga) o **continuidad** (alguien que esté cada día). Cada opción resuelve bien una de las tres.
 

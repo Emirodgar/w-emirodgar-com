@@ -142,7 +142,7 @@ Sí. He trabajado en estrategias SEO internacionales para cadenas hoteleras y so
 
 ## ¿Cuánto dependes de las OTAs?
 
-Dime qué hotel o cadena llevas y qué parte de tus reservas llega por canal directo. Reviso cómo apareces en tus búsquedas principales y te digo dónde veo margen.
+Dime qué hotel o cadena llevas y qué parte de tus reservas llega por canal directo. Con eso te digo si puedo ayudarte y por dónde empezaría.
 
 * **Teléfono:** (+34) 923 015 199
 * **Email:** hola@emirodgar.com
