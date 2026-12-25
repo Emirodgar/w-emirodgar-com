@@ -26,7 +26,7 @@ Yo soy ingeniero informático, así que me quedo sobre todo con la segunda pata.
 |---|---|---|---|
 | **Recuperar** | El sistema busca candidatos entre millones de documentos | No te rastrean, o nadie relaciona tu texto con la pregunta | Recuperación de información y embeddings |
 | **Seleccionar** | Ordena los candidatos y se queda con unos pocos | Otra fuente responde mejor, o le resulta más conocida | Selection rate optimization |
-| **Utilizar** | El modelo redacta la respuesta apoyándose en fragmentos | Tu dato está enterrado o no se entiende fuera de contexto | Grounding y auditoría de citabilidad |
+| **Utilizar** | El modelo redacta la respuesta apoyándose en fragmentos | Tu dato está enterrado o no se entiende fuera de contexto | Grounding y [auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad) |
 
 Separar las fases evita un error frecuente, que es reescribir contenido cuando el problema es de rastreo, o buscar menciones cuando la página no responde a la pregunta.
 
@@ -96,6 +96,7 @@ No es una disciplina que sustituya a las otras. El [GEO](https://emirodgar.com/q
 **Utilizar**
 
 * [Contenido citable y query fan-out](https://emirodgar.com/contenido-citable-query-fan-out)
+* [Auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad)
 * [Hubs de recomendación](https://emirodgar.com/como-crear-hubs-de-recomendacion-ai-ready)
 * [Headless content marketing](https://emirodgar.com/headless-content-marketing)
 

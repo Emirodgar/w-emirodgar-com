@@ -124,7 +124,7 @@ No te dará una posición, porque en la IA no la hay. Tampoco podrá calcular cu
 
 ## Lo que puedes hacer tú antes
 
-Puedes revisar tus páginas por dentro por tu cuenta. La auditoría GEO añade lo que no se ve desde tu web: qué responde la IA, con qué fuentes y frente a qué competidores.
+Si quieres empezar por tu cuenta, tienes el método y una plantilla en [auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad). Sirve para revisar tus páginas por dentro. La auditoría GEO añade lo que no se ve desde tu web: qué responde la IA, con qué fuentes y frente a qué competidores.
 
 ## ¿Auditoría GEO o auditoría SEO?
 

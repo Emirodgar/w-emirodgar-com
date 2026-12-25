@@ -22,6 +22,7 @@ Este es el índice de todo lo que he publicado sobre visibilidad en buscadores y
 
 * [Ingeniería de relevancia](https://emirodgar.com/ingenieria-relevancia)
 * [Contenido citable y query fan-out](https://emirodgar.com/contenido-citable-query-fan-out)
+* [Auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad)
 
 ## Plataformas
 

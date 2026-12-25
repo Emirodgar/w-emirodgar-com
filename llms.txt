@@ -30,6 +30,7 @@
 
 - [Qué es GEO, guía de referencia](https://emirodgar.com/que-es-geo)
 - [Ingeniería de relevancia](https://emirodgar.com/ingenieria-relevancia): cómo buscan y eligen información Google y la IA, con un experimento propio
+- [Auditoría de citabilidad](https://emirodgar.com/auditoria-citabilidad)
 - [Cómo optimizar para AEO y aparecer en ChatGPT](https://emirodgar.com/como-optimizar-para-aeo-y-aparecer-en-chatgpt)
 - [Cómo escribir contenido que la IA pueda citar y cubrir el query fan-out](https://emirodgar.com/contenido-citable-query-fan-out)
 - [Cómo medir tu visibilidad en la IA](https://emirodgar.com/medir-visibilidad-ia)
