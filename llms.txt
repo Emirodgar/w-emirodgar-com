@@ -1,6 +1,6 @@
 # Emirodgar
 
-> Web personal de Emilio Rodríguez García, consultor SEO y especialista en IA, agentes y transformación digital desde 2007. Profesor en Deusto, USAL y UNIR. Publica guías, análisis y herramientas sobre SEO técnico y estratégico, GEO (Generative Engine Optimization), AEO y analítica web, en español.
+> Web personal de Emilio Rodríguez García, consultor SEO desde 2007 y especialista en IA, agentes y transformación digital. Profesor en Deusto, USAL y UNIR. Publica guías, análisis y herramientas sobre SEO técnico y estratégico, GEO (Generative Engine Optimization), AEO y analítica web, en español.
 
 ## Sobre el autor y servicios
 
