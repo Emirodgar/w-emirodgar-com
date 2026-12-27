@@ -6,7 +6,7 @@
 </div>
 {%- if site.data.fotos.size > 5 %}
 <p class="galeria-mas"><button class="pildora" type="button" aria-controls="galeria" aria-expanded="false" hidden>Mostrar más fotos</button></p>
-<script>
+<script data-cfasync="false">
 (function () {
   var g = document.getElementById('galeria'), b = document.querySelector('.galeria-mas button');
   g.classList.add('plegada'); b.hidden = false;
