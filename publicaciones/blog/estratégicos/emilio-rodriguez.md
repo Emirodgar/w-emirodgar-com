@@ -6,9 +6,11 @@ author: emirodgar
 sitemap: 1
 feed: 1
 date: 24/01/2022
-date_modified: 25/12/2026
+date_modified: 27/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
+miga: false
+cierre: false
 permalink: emilio-rodriguez
 
 ---
@@ -18,7 +20,7 @@ Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Sm
 *Última actualización: {{ page.date_modified }}*
 
 <div class="bio-card">
-<img class="bio-card-photo" src="https://emirodgar.com/assets/images/emirodgar.jpg" alt="Emilio Rodríguez García, Director SEO y analítica web en Smartup" width="120" height="120">
+<img class="bio-card-photo" src="https://emirodgar.com/assets/images/emirodgar-real.jpg" alt="Emilio Rodríguez García, Director SEO y analítica web en Smartup" width="120" height="120">
 <div class="bio-card-text">
 <p class="bio-card-title">En 30 segundos</p>
 <p>Director SEO y analítica web en <a href="https://www.smartupdigital.com">Smartup</a> desde 2018, con más de 15 años en SEO técnico y GEO. Profesor en la Universidad de Salamanca, Deusto y UNIR, asesor SEO homologado por ICEX España y ponente en foros como el de Tribuna Grupo en Ávila (2026).</p>
@@ -33,7 +35,7 @@ Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Sm
 <p class="bio-actions"><a class="bio-btn bio-btn-main" href="https://emirodgar.com/contacto">Contactar</a> <a class="bio-btn" href="https://emirodgar.com/casos-exito-seo">Casos de éxito</a> <a class="bio-btn" href="https://emirodgar.com/consultor-seo">Consultor SEO</a> <a class="bio-btn" href="https://www.linkedin.com/in/emirodgar/">LinkedIn</a></p>
 </div>
 <nav class="bio-toc" aria-label="Contenido de la página">
-<span>En esta página:</span> <a href="#reconocimiento">Reconocimiento</a> <a href="#en-medios">En medios</a> <a href="#biografia">Biografía</a> <a href="#certificaciones">Certificaciones</a> <a href="#trayectoria">Trayectoria</a> <a href="#ponencias-y-clases">Ponencias y clases</a> <a href="#contacto">Contacto</a>
+<span>En esta página:</span> <a href="#reconocimiento">Reconocimiento</a> <a href="#fotos">En imágenes</a> <a href="#en-medios">En medios</a> <a href="#biografia">Biografía</a> <a href="#certificaciones">Certificaciones</a> <a href="#trayectoria">Trayectoria</a> <a href="#ponencias-y-clases">Ponencias y clases</a> <a href="#contacto">Contacto</a>
 </nav>
 
 ## Reconocimiento {#reconocimiento}
@@ -45,9 +47,9 @@ Mi nombre es Emilio Rodríguez García, soy Director SEO y analítica web en [Sm
 - Ponente en mesas redondas de [CyLesMarketing 2024](https://emirodgar.es/congreso-cylesmarketing-2024-salamanca) y Tribuna Eventos 2026, y en formaciones para SEGITTUR y la Universidad Europea.
 - Entrevistado en [Onda Cero Valladolid](https://www.ondacero.es/emisoras/castilla-y-leon/valladolid/audios-podcast/castilla-leon-onda/castilla-leon-onda-2311202_202611236b044894f6da642efef8d2c0.html) (programa "Castilla y León en la Onda") y entrevistado por el [Club de Marketing de Castilla y León](https://open.spotify.com/episode/0RtgsLDmNWbfqufM7XvW9C) e [Indexando Marketing](https://www.indexandomarketing.com/experto-seo-emilio-rodriguez/).
 
-![Foto de grupo del foro de Tribuna Grupo en Ávila sobre el impacto de la IA en las empresas y las administraciones, con los expertos invitados y los consejeros de la Junta de Castilla y León y de la Comunidad de Madrid](https://emirodgar.com/cdn/images/posts/tribuna-eventos-avila-ia-foto-grupo.webp){:class="img-responsive"}
+## En imágenes {#fotos}
 
-*Foro de Tribuna Grupo en Ávila (23 de noviembre de 2026), con los expertos invitados y los consejeros Cristina Sanchidrián Blázquez, consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León, y Miguel López-Valverde Argüeso, consejero de Digitalización de la Comunidad de Madrid.*
+{% include galeria.html %}
 
 ## En medios {#en-medios}
 
@@ -171,7 +173,7 @@ También he colaborado como profesor en los centros de negocios de C2B (Campus 2
 
 ## Evolución SEO {#evolucion}
   
-Tras más de 6 años como [consultor SEO](https://emirodgar.com/consultor-seo) en Traffic4U pasé a dirigir el departamento SEO de la agencia internacional Internet Advantage, con sede en España y Holanda.
+Tras mi etapa como [consultor SEO](https://emirodgar.com/consultor-seo) en Traffic4U pasé a dirigir el departamento SEO de la agencia internacional Internet Advantage, con sede en España y Holanda.
 Actualmente, con más de 15 años en el sector, trabajo como Director SEO en la agencia de marketing digital [Smartup](https://www.smartupdigital.com), posicionando proyectos en España, Portugal, Colombia, Venezuela y México. 
 
 Compagino este trabajo dando clases en el programa **Big Data y Business Intelligence** de la [Universidad de Deusto](https://www.deusto.es), en el **Máster de Marketing Digital** de la [Universidad de Salamanca](https://www.usal.es), en el **Máster Universitario en Marketing Digital** de [UNIR](https://www.unir.net)  y como asesor homologado de **[ICEX España](https://www.icex.es)** (Instituto Español de Comercio Exterior).  

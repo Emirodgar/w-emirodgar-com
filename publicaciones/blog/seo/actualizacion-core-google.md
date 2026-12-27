@@ -1,5 +1,5 @@
 ---
-title: Goole Core Update - ¿Qué implica este cambio de algoritmo?
+title: Google Core Update - ¿Qué implica este cambio de algoritmo?
 description: ¿Qué es una actualización core del algoritmo de Google y qué implicaciones tiene?
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 layout: emirodgar_post
@@ -9,7 +9,7 @@ sitemap: 1
 feed: 1
 folder: seo
 date: 27/01/2022
-date_modified: 16/12/2026
+date_modified: 27/12/2026
 permalink: google-core-update
 primary_cluster: seo-strategy
 
@@ -88,7 +88,34 @@ Ese salto no se consigue durante la actualización, sino antes. Cuando Google ca
 
 Un caso de Gabe que me gusta porque desmonta la idea de que solo cuenta el texto: un sitio hundido en la core de diciembre de 2025, en buena parte por formatos de anuncios muy agresivos, quitó esos anuncios, arregló problemas de experiencia y contenido, y se recuperó con fuerza en esta. Tardó casi un año, que es lo que dice la tabla de arriba.
 
-Por último, Google ha preanunciado una core update para diciembre de 2026. Gabe lo relaciona con las obligaciones de aviso a los sitios del Reino Unido que impone la CMA desde mediados de diciembre. Si te ha tocado la de noviembre, no esperes ver el efecto de tus cambios en la de diciembre: no da tiempo.
+### La core update de diciembre de 2026
+
+Google la preanunció el 24 de noviembre, el mismo día que terminó la anterior. Gabe relaciona ese aviso previo con las obligaciones de información a los sitios del Reino Unido que impone la CMA desde mediados de diciembre. Empezó a desplegarse el 2 de diciembre, aunque Google no lo confirmó hasta el 16, y terminó el 18, según el [historial oficial de actualizaciones](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history).
+
+Google la describió con dos objetivos: entender y clasificar mejor el contenido relevante, también en preguntas largas y complejas, y mejorar los resultados personalizados de quienes tienen la personalización activada.
+
+Todavía es pronto para hablar de ganadores y perdedores. El dato más concreto que he encontrado es el de [Diib](https://diib.com/start/insights/google-december-2026-core-update-search-traffic/), con unos 17.500 sitios: entre el 16 y el 18 de diciembre, el 10,2 % había perdido al menos un 30 % de sus visitas orgánicas mientras las directas se mantenían. Una semana antes era el 4,2 %. La propia Diib avisa de que son pocos días y de que la búsqueda suele bajar antes de Navidad.
+
+Al mirar tus datos, ten en cuenta tres cosas:
+
+- **Compara con fechas limpias.** El despliegue va del 2 al 18 de diciembre. Si solo miraste la primera semana, vuelve a mirarlo.
+- **Hubo una spam update en medio**, el 8 y el 9 de diciembre. Una caída que empieza justo esos días puede venir de ahí.
+- **Descuenta la Navidad.** Compara también con las mismas semanas de 2025, sabiendo que entonces hubo otra core update, del 11 al 29 de diciembre.
+
+Si te tocó la de noviembre, no esperes haber visto en esta el efecto de tus cambios: entre el final de una y el inicio de la otra pasaron ocho días.
+
+### Qué se sabe de la core update de enero de 2027
+
+Google la preanunció el 16 de diciembre, con la anterior todavía en marcha. A 27 de diciembre solo ha dicho que llegará en enero, sin día concreto. Será la tercera en tres meses.
+
+Según el aviso, se centra en mejorar cómo evalúa el contenido, incluida su **actualidad**, sobre todo cuando la gente hace preguntas más largas y complejas. Se aplicará a todos los idiomas y países.
+
+Que Google mencione la actualidad no significa que baste con cambiar la fecha de publicación. Antes de que llegue, yo haría esto:
+
+- Revisar las páginas que más tráfico traen y corregir datos, precios, capturas y enlaces que se hayan quedado viejos.
+- Cambiar la fecha de actualización solo cuando el contenido haya cambiado de verdad.
+- Comprobar si la página responde también a las preguntas largas que ya aparecen en Search Console, no solo a la palabra clave principal.
+- Guardar ahora los datos de posiciones, impresiones y clics, para tener con qué comparar cuando empiece.
 
 ## ¿Cómo recuperar tráfico SEO tras una actualización Core?
 

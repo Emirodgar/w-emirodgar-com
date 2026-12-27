@@ -6,8 +6,10 @@ author: emirodgar
 sitemap: 1
 feed: 0
 date: 25/12/2026
+date_modified: 25/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
+seccion: sectores
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: seo-para-hoteles
 ---

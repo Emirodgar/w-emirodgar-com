@@ -1,0 +1,59 @@
+{%- comment -%} Estilos del texto, el índice lateral y la galería: emirodgar_servicio y emirodgar_articulo. {%- endcomment -%}
+<style>
+.cuerpo{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:88px;padding-top:24px;padding-bottom:104px}
+.texto{max-width:72ch;overflow-wrap:break-word}
+.texto>p:first-of-type{color:var(--tinta);font-size:21px;line-height:1.55}
+.texto p,.texto ul,.texto ol{margin:0 0 24px}
+.texto h1{margin:48px 0 18px;font-size:clamp(1.8rem,3.2vw,2.4rem);line-height:1.15;letter-spacing:-1px}
+.texto h2{margin:64px 0 18px;font-size:clamp(1.6rem,2.8vw,2.1rem);line-height:1.2;letter-spacing:-.9px}
+.texto h3{margin:40px 0 12px;font-size:22px;letter-spacing:-.4px}
+.texto h4{margin:32px 0 10px;color:var(--tinta);font-size:19px;letter-spacing:-.3px}
+.texto>h2:first-child{margin-top:0}
+.texto strong{color:var(--tinta);font-weight:600}
+.texto a:not([class]){font-weight:500;text-decoration:underline;text-decoration-color:var(--rosa);text-decoration-thickness:1.5px;text-underline-offset:3px;transition:color .2s}
+.texto a:not([class]):hover{color:var(--rosa-texto)}
+.texto ul>li{position:relative;margin-bottom:10px;padding-left:26px}
+.texto ul>li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--rosa)}
+.texto ul ul,.texto ol ul,.texto ul ol{margin:10px 0 0}
+.texto ol{counter-reset:paso;list-style:none;padding:0}
+.texto ol>li{counter-increment:paso;position:relative;margin-bottom:14px;padding-left:46px}
+.texto ol>li::before{content:counter(paso);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--gris);color:var(--tinta);font-size:15px;font-weight:600;line-height:30px;text-align:center}
+.texto li>p{margin-bottom:10px}
+.texto table{display:block;width:100%;margin:32px 0;border-collapse:collapse;font-size:16px;line-height:1.45;overflow-x:auto}
+.texto th,.texto td{min-width:7.5rem;padding:14px 18px;border:1px solid var(--linea);text-align:left;vertical-align:top}
+.texto th{background:var(--gris);color:var(--tinta);font-weight:600}
+.texto hr{height:1px;margin:56px 0;border:0;background:var(--linea)}
+.texto hr:has(+h2){display:none}
+.texto img{display:block;max-width:100%;height:auto;margin:32px 0;border-radius:16px}
+.texto img[style*="max-width"]{width:100%}
+.texto iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;margin:32px 0;border:0;border-radius:16px}
+.texto blockquote{margin:36px 0;padding:4px 0 4px 28px;border-left:4px solid var(--rosa);color:var(--tinta);font-size:19px;font-weight:500;line-height:1.55}
+.texto blockquote p:last-child{margin:0}
+.texto code{padding:2px 6px;border-radius:6px;background:var(--gris);color:var(--tinta);font-family:ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace;font-size:.875em;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.texto details{margin:0 0 12px;padding:2px 24px;border:1px solid var(--linea);border-radius:12px}
+.texto summary{padding:16px 0;color:var(--tinta);font-weight:500;cursor:pointer}
+.galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin:0 0 32px}
+.galeria figure{margin:0}
+.galeria .grande{grid-column:1/-1}
+.galeria figcaption{margin-top:10px;color:var(--suave);font-size:15px;line-height:1.45}
+.texto .galeria img{width:100%;margin:0;aspect-ratio:3/2;object-fit:cover}
+.texto .galeria .grande img{aspect-ratio:auto}
+
+.indice{position:sticky;top:104px;align-self:start;max-height:calc(100vh - 124px);padding:26px;border-radius:22px;background:var(--gris);font-size:15px;line-height:1.45;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--gris-2) transparent}
+.indice p,.indice summary{margin:0 0 8px;color:var(--tinta);font-size:17px;font-weight:600}
+.indice li{border-top:1px solid var(--gris-2)}
+.indice li a{display:block;padding:10px 0;color:var(--suave)}
+.indice li a:hover,.indice li a[aria-current]{color:var(--tinta)}
+.indice li a[aria-current]{font-weight:600}
+.indice .btn{display:flex;margin-top:16px;text-align:center}
+.banda a:not(.btn){color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:1100px){.cuerpo{grid-template-columns:minmax(0,1fr) 260px;gap:48px}}
+@media (max-width:900px){.cuerpo{grid-template-columns:minmax(0,1fr);padding-bottom:80px}}
+@media (max-width:640px){
+  .texto>p:first-of-type{font-size:18px}
+  .texto h2{margin-top:48px}
+  .texto blockquote{padding-left:20px;font-size:17px}
+  .galeria{gap:24px 12px}
+}
+</style>

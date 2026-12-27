@@ -7,7 +7,9 @@ feed: 1
 date: 26/10/2021
 date_modified: 25/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
+miga: false
+cierre: false
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: casos-exito-seo
 author: emirodgar

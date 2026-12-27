@@ -8,7 +8,7 @@ feed: 1
 date: 15/01/2019
 date_modified: 25/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: estrategia-seo
 primary_cluster: seo-strategy

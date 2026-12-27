@@ -2,14 +2,17 @@
 title: Contacto
 description: 
 lang: es_ES
-layout: emirodgar_post
+layout: emirodgar_servicio
+miga: false
+cta_text: Llámame al 923 015 199
+cta_url: "tel:+34923015199"
 author: Emirodgar
 sitemap: 1
 feed: 1
 folder: estrategicos
 category: marketing
 date: 27/01/2022
-date_modified: 11/09/2026
+date_modified: 25/12/2026
 image: https://emirodgar.com/cdn/images/og/marketing-digital.png
 permalink: contacto
 

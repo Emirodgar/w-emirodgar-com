@@ -1,0 +1,19 @@
+{%- comment -%}
+  Idioma de la página y su pareja en el otro idioma, según _data/idiomas.json.
+  Deja listas: ingles (true/false), con_par (true/false), url_es y url_en.
+{%- endcomment -%}
+{%- assign ingles = false -%}
+{%- if page.lang contains "en_" -%}{%- assign ingles = true -%}{%- endif -%}
+{%- assign con_par = false -%}
+{%- assign url_es = "https://emirodgar.com/" -%}
+{%- assign url_en = "https://emirodgar.com/en/" -%}
+{%- assign ruta = page.permalink | default: page.url | append: "" | remove: "index.html" -%}
+{%- assign primera = ruta | slice: 0, 1 -%}
+{%- if primera == "/" -%}{%- assign ruta = ruta | remove_first: "/" -%}{%- endif -%}
+{%- for par in site.data.idiomas -%}
+  {%- if par.es == ruta or par.en == ruta -%}
+    {%- assign con_par = true -%}
+    {%- assign url_es = "https://emirodgar.com/" | append: par.es -%}
+    {%- assign url_en = "https://emirodgar.com/" | append: par.en -%}
+  {%- endif -%}
+{%- endfor -%}

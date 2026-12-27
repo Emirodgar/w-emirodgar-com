@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html dir="ltr" lang="es">
+<html lang="es">
 <head>
    <meta charset="utf-8" />
     <title>{{ page.title }} | Análisis SEO | Emirodgar</title>
@@ -7,7 +7,9 @@
     <meta name="description" content="{{ page.description }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <link rel="icon" href="/cdn/images/hash.png" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="canonical" href="https://emirodgar.com{{ page.permalink }}" />
 
     <!-- Open Graph / Facebook -->
@@ -24,174 +26,41 @@
     <meta name="twitter:description" content="{{ page.description }}" />
     <meta name="twitter:image" content="{{ page.image | default: 'https://emirodgar.com/cdn/images/og/emirodgar.png' }}" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700|Roboto:300,400,500,700&display=swap" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="/cdn/css/style.css" type="text/css" />
-
     {% if page.jsonld_faq %}
     <script type="application/ld+json">
     {{ page.jsonld_faq }}
     </script>
     {% endif %}
-
-    <style>
-    .as-updated{display:inline-block;font-family:Roboto,sans-serif;font-size:12px;font-weight:700;color:#777;text-transform:uppercase;letter-spacing:.06em;border:1px solid #ccc;border-radius:20px;padding:4px 12px;margin:0 0 24px}
-    .as-lead{max-width:760px;font-family:Roboto,sans-serif;font-size:17px;color:#555;line-height:1.7;margin:0 0 40px}
-    .as-table-wrap{max-width:900px;overflow-x:auto;margin:0 0 48px}
-    .as-table{width:100%;border-collapse:collapse;font-family:Roboto,sans-serif;font-size:14px;min-width:560px}
-    .as-table caption{text-align:left;font-size:12px;color:#999;margin-bottom:8px}
-    .as-table th,.as-table td{padding:12px 16px;text-align:left;border-bottom:1px solid #e0e0e0}
-    .as-table thead th{background:#333;color:#fff;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
-    .as-table tbody th{font-weight:700;color:#333;white-space:nowrap}
-    .as-table td.num{text-align:right;font-variant-numeric:tabular-nums}
-    .as-winner{font-weight:700;color:#111}
-    .as-winner::after{content:" ✓";font-size:12px}
-    .as-trend-down{color:#b23b3b;font-weight:700}
-    .as-trend-up{color:#2f8f4e;font-weight:700}
-    .as-chart{max-width:900px;margin:0 0 12px}
-    .as-chart svg{width:100%;height:auto;display:block}
-    .as-img{max-width:900px;margin:0 0 12px;border:1px solid #e0e0e0;background:#fff}
-    .as-img img{width:100%;height:auto;display:block;filter:grayscale(1)}
-    .as-caption{max-width:760px;font-family:Roboto,sans-serif;font-size:13px;color:#777;line-height:1.6;margin:0 0 48px}
-    .as-legend{display:flex;flex-wrap:wrap;gap:16px 20px;margin-bottom:10px;font-family:Roboto,sans-serif;font-size:13px;color:#555}
-    .as-legend span{display:inline-flex;align-items:center;gap:6px}
-    .as-dot{width:10px;height:10px;border-radius:50%;display:inline-block}
-    .as-dot.c1{background:#111}
-    .as-dot.c2{background:#999}
-    .as-dot.c3{background:#c99a4a}
-    .as-dot.c4{background:#7a9ec9}
-    .as-dot.c5{background:#a35a7a}
-    .as-dot.c6{background:#5a9a7a}
-    .as-dot.c7{background:#d4693a}
-    .as-callout{max-width:760px;border-left:3px solid #111;background:#FAFAFA;padding:18px 22px;margin:0 0 40px;font-family:Roboto,sans-serif;font-size:14px;color:#555;line-height:1.7}
-    .as-callout b{color:#333}
-    .as-kwlist{columns:2;column-gap:32px;max-width:760px;font-family:Roboto,sans-serif;font-size:14px;color:#555;line-height:1.8}
-    .as-pill{display:inline-block;font-family:Roboto,sans-serif;font-size:12px;font-weight:700;color:#555;background:#f0f0f0;border-radius:20px;padding:4px 12px;margin:2px 6px 2px 0}
-    @media (max-width:600px){.as-kwlist{columns:1}}
-    </style>
-
+    {% include estilos-base.html %}
+    {% include estilos-texto.html %}
+    {% include estilos-fichas.html %}
 </head>
+<body>
+{% include cabecera.html %}
 
-<body class="stretched side-push-panel">
-    <div class="body-overlay"></div>
-    <div id="wrapper" class="clearfix">
-        <header id="header" class="full-header static-sticky" data-sticky-offset="0">
-            <div id="header-wrap">
-                <div class="container clearfix">
-                    <div id="logo"><a href="https://emirodgar.com" class="standard-logo"><b>EMIRODGAR</b><i style="font-size:19px;"> seo</i></a></div>
-                    <nav id="primary-menu">
-                        <ul class="one-page-menu" data-easing="easeInOutExpo" data-speed="1250" data-offset="65">
-                            <li>
-                                <a href="https://emirodgar.com">
-                                    <div>Sobre mí</div>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://emirodgar.com/servicios">
-                                    <div>Servicios</div>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://emirodgar.com/sectores">
-                                    <div>Sectores</div>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="https://emirodgar.com/proyectos">
-                                    <div>Proyectos</div>
-                                </a>
-                            </li>
-                            <li class="current">
-                                <a href="https://emirodgar.com/analisis-seo">
-                                    <div>Análisis SEO</div>
-                                </a>
-                            </li>
-                        </ul>
-                        <div id="side-panel-trigger" class="side-panel-trigger"><a href="#"><i name="Enlaces" class="icon-reorder"></i></a></div>
-                    </nav>
-                </div>
-            </div>
-        </header>
-        <section id="content">
-            <div class="content-wrap nopadding">
-                <div id="section-analisis-detail" class="page-section">
-                    <div class="section nomargin" style="padding:60px 0 0 0">
-                        <div class="container clearfix">
+<main id="contenido">
+<article>
+    <header class="hero"><div class="caja">
+        <p class="miga"><a href="https://emirodgar.com/analisis-seo">Análisis SEO</a></p>
+        <span class="antetitulo">{{ page.folder }} · {{ page.tag }}</span>
+        <h1>{{ page.title }}</h1>
+        <p class="hero-texto">{{ page.description }}</p>
+        {% if page.last_update %}<p class="hero-dato">Última actualización: {{ page.last_update }}</p>{% endif %}
+    </div></header>
 
-                            <a href="https://emirodgar.com/analisis-seo" class="pd-back">← Volver a análisis SEO</a>
+    <div class="caja"><div class="texto ficha">
 
-                            <span class="pd-eyebrow">{{ page.folder }} · {{ page.tag }}</span>
-                            <h1 class="pd-title">{{ page.title }}</h1>
-                            {% if page.last_update %}<span class="as-updated">Última actualización: {{ page.last_update }}</span>{% endif %}
-                            <p class="pd-desc">{{ page.description }}</p>
+{{ content }}
 
-                            {{ content }}
-
-                            <div class="pd-cta">
-                                <a href="https://emirodgar.com/analisis-seo" class="button button-border t500 button-circle">Ver todos los análisis</a>
-                                <a href="https://emirodgar.com/contacto" class="button button-border t500 button-circle">Pedir una auditoría así de tu web</a>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <footer id="footer" class="dark noborder">
-			<div class="container center">
-                <div class="footer-widgets-wrap">
-                    <div class="row divcenter clearfix">
-                        <div class="col-md-4">
-                            <div class="widget clearfix">
-                                <h4>Servicios</h4>
-                                <ul class="list-unstyled footer-site-links nobottommargin">
-                                    <li><a href="https://emirodgar.com/consultor-seo">Consultor SEO</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="widget clearfix">
-                                <h4>Explora</h4>
-                                <ul class="list-unstyled footer-site-links nobottommargin">
-                                    <li><a href="https://emirodgar.com/proyectos">Proyectos</a></li>
-                                    <li><a href="https://emirodgar.com/analisis-seo">Análisis SEO</a></li>
-                                    <li><a href="https://emirodgar.com/publicaciones">Publicaciones</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="widget clearfix">
-                                <h4>Contacto</h4>
-                                <p class="lead">C/ Segunda, 43 - 132
-                                    <br/>37188 Salamanca
-                                    <br/>(+34) 923 015 199</p>
-                                <div class="center topmargin-sm"><a id="btnLinkedIn" target="_blank" rel="noopener" href="https://es.linkedin.com/in/emirodgar" class="social-icon inline-block noborder si-small si-linkedin" title="LinkedIn"><i class="icon-linkedin"></i><i class="icon-linkedin"></i></a><a target="_blank" rel="noopener" id="btnTwitter" href="https://twitter.com/emirodgar" class="social-icon inline-block noborder si-small si-twitter" title="Twitter"><i class="icon-twitter"></i><i class="icon-twitter"></i></a><a target="_blank" rel="noopener" id="btnSlideShare" href="https://es.slideshare.net/emirodgar" class="social-icon inline-block noborder si-small si-linkedin" title="Slideshare"><i class="icon-user"></i><i class="icon-user"></i></a></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="center topmargin-sm">
-                        <a id="contactEmail" href="https://emirodgar.com/contacto" class="button button-circle" style="background-color:#f5f5f5;color:#222;border:2px solid #f5f5f5;text-shadow:none">Contacta conmigo</a>
-                        <a href="https://newsletter.chuletaseo.com/" target="_blank" rel="noopener" class="button button-circle" style="background-color:transparent;color:#f5f5f5;border:2px solid #f5f5f5;text-shadow:none">Suscríbete a mi newsletter</a>
-                    </div>
-                </div>
-            </div>
-            <div id="copyrights">
-                <div class="container center clearfix">Marketing Digital desde <b><a href="https://emirodgar.com/consultor-seo-salamanca">Salamanca</a></b> - <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a> / <a href="https://emirodgar.com/consultor-seo">SEO</a> / <span id="anno"></span></div>
-            </div>
-		</footer>
+    </div></div>
+    <div class="caja remate">
+        <a class="btn btn--rosa" href="https://emirodgar.com/contacto">Pedir una auditoría así de tu web</a>
+        <a class="pildora" href="https://emirodgar.com/analisis-seo">Ver todos los análisis</a>
     </div>
-    <div id="side-panel" class="dark">
-		<div id="side-panel-trigger-close" class="side-panel-trigger"><a href="#"><i class="icon-line-cross"></i></a></div>
-        <div id="side-panel-content" class="side-panel-wrap">
+</article>
+</main>
 
-		</div>
-	</div>
-    <div id="gotoTop" class="icon-angle-up"></div>
-	<script src="/cdn/js/jquery.js"></script>
-	<script src="/cdn/js/plugins.js"></script>
-	<script src="/cdn/js/functions.js"></script>
-	<script src="/cdn/js/emirodgar.js"></script>
+{% include pie.html %}
+{% include subir.html %}
 </body>
-
 </html>

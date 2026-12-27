@@ -1,0 +1,24 @@
+<footer class="pie">
+    <div class="caja">
+        <div>
+            <p><strong>Emilio Rodríguez García</strong></p>
+            <p>C/ Segunda, 43 - 132, 37188, Carbajosa, Salamanca{% if ingles %}, Spain{% endif %}</p>
+            <p><a href="tel:+34923015199">(+34) 923 015 199</a> · <a href="mailto:hola@emirodgar.com">hola@emirodgar.com</a></p>
+        </div>
+        <nav aria-label="{% if ingles %}Footer{% else %}Pie de página{% endif %}">
+            {% if ingles %}
+            <a href="https://emirodgar.com/en/international-seo-spain-latam">International SEO</a>
+            <a href="https://emirodgar.com/en/seo-migration-consultant">SEO migrations</a>
+            <a href="https://emirodgar.com/en/geo-consultant">GEO</a>
+            <a href="https://www.linkedin.com/in/emirodgar/">LinkedIn</a>
+            <a href="{{ url_es }}" lang="es" hreflang="es">Español</a>
+            {% else %}
+            <a href="https://emirodgar.com/consultor-seo">Consultor SEO</a>
+            <a href="https://emirodgar.com/analisis-seo">Análisis SEO</a>
+            <a href="https://newsletter.chuletaseo.com">Newsletter</a>
+            <a href="https://es.linkedin.com/in/emirodgar">LinkedIn</a>
+            <a href="https://twitter.com/emirodgar">Twitter</a>
+            {% endif %}
+        </nav>
+    </div>
+</footer>

@@ -1,0 +1,41 @@
+[
+  {
+    "archivo": "avila-2026-grupo", "ancho": 1200, "alto": 596, "grande": true, "portada": 3,
+    "alt": "Foto de grupo del foro de Tribuna Grupo en Ávila sobre el impacto de la IA en las empresas y las administraciones, con los expertos invitados y los consejeros de la Junta de Castilla y León y de la Comunidad de Madrid",
+    "pie": "Foro sobre inteligencia artificial de Tribuna Grupo. Ávila, noviembre de 2026",
+    "pie_largo": "Foro de Tribuna Grupo en Ávila (23 de noviembre de 2026), con los expertos invitados y los consejeros Cristina Sanchidrián Blázquez, consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León, y Miguel López-Valverde Argüeso, consejero de Digitalización de la Comunidad de Madrid.",
+    "alt_en": "Group photo of the speakers at the Tribuna Grupo forum on artificial intelligence in Ávila",
+    "pie_en": "Forum on artificial intelligence. Ávila, November 2026"
+  },
+  {
+    "archivo": "parque-cientifico-usal", "ancho": 814, "alto": 676, "portada": 1,
+    "alt": "Emilio Rodríguez en el Parque Científico de la Universidad de Salamanca",
+    "pie": "En el Parque Científico de la Universidad de Salamanca",
+    "alt_en": "Emilio Rodríguez at the Science Park of the University of Salamanca",
+    "pie_en": "At the University of Salamanca Science Park"
+  },
+  {
+    "archivo": "cylesmarketing-2024-ponentes", "ancho": 1200, "alto": 800, "portada": 2,
+    "alt": "Dos ponentes de la mesa redonda de SEO y SEM, sentados en el escenario del III Congreso #CyLesMarketing",
+    "pie": "Mesa redonda de SEO y SEM en CyLesMarketing. Salamanca, marzo de 2024",
+    "alt_en": "Two speakers on stage during the SEO and SEM panel at the CyLesMarketing conference",
+    "pie_en": "SEO and SEM panel at CyLesMarketing. Salamanca, March 2024"
+  },
+  {
+    "archivo": "avila-2026-mesa", "ancho": 1200, "alto": 612, "grande": true,
+    "alt": "Mesa redonda sobre inteligencia artificial en Ávila, con los ponentes y la moderadora sentados frente al público",
+    "pie": "Mesa redonda sobre el impacto de la IA en las empresas y las administraciones. Ávila, 23 de noviembre de 2026"
+  },
+  {
+    "archivo": "cylesmarketing-2024-mesa", "ancho": 1200, "alto": 800,
+    "alt": "Participantes de la mesa redonda de SEO y SEM en el escenario de la Cámara de Comercio de Salamanca",
+    "pie": "«SEO y SEM para Google», en la Cámara de Comercio de Salamanca. 19 de marzo de 2024"
+  },
+  {
+    "archivo": "cylesmarketing-2024-cierre", "ancho": 1200, "alto": 800, "portada": 4,
+    "alt": "Un ponente de pie habla al público y los demás participantes de la mesa le escuchan, en el III Congreso #CyLesMarketing",
+    "pie": "Cierre de la mesa redonda en CyLesMarketing. Salamanca, marzo de 2024",
+    "alt_en": "A speaker addresses the audience while the other panel members listen, at the CyLesMarketing conference",
+    "pie_en": "Closing of the panel at CyLesMarketing. Salamanca, March 2024"
+  }
+]

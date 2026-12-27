@@ -8,7 +8,7 @@ feed: 1
 date: 27/01/2022
 date_modified: 25/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: consultor-seo
 redirect_from:
@@ -33,7 +33,7 @@ Si buscas un **consultor SEO** que combine solvencia técnica, visión de negoci
   "@type": "ProfessionalService",
   "name": "Emilio Rodríguez - Consultor SEO",
   "alternateName": "Emirodgar",
-  "image": "https://emirodgar.com/assets/images/emirodgar.jpg",
+  "image": "https://emirodgar.com/assets/images/emirodgar-real.jpg",
   "@id": "https://emirodgar.com/consultor-seo",
   "url": "https://emirodgar.com/consultor-seo",
   "telephone": "+34923015199",

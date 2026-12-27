@@ -1,0 +1,192 @@
+{%- comment -%}
+  Plantilla de servicios y sectores.
+  Para usarla basta con "layout: emirodgar_servicio". Opciones del front matter:
+    seccion: sectores            (cambia la miga de pan, por defecto Servicios)
+    hero_text: "..."             (texto bajo el H1, por defecto la description)
+    cta_text: "..."              (texto de los botones, por defecto Cuéntame tu caso)
+    cta_url: "..."               (destino de los botones, por defecto la página de contacto)
+    miga: false                  (quita la miga de pan)
+    cierre: false                (la última sección se queda en el texto aunque enlace a contacto)
+{%- endcomment -%}
+{%- include idioma.html -%}
+{%- if ingles -%}
+  {%- assign cta = page.cta_text | default: "Tell me about your project" -%}
+  {%- assign cta_url = page.cta_url | default: "https://emirodgar.com/en/contact" -%}
+{%- else -%}
+  {%- assign cta = page.cta_text | default: "Cuéntame tu caso" -%}
+  {%- assign cta_url = page.cta_url | default: "https://emirodgar.com/contacto" -%}
+{%- endif -%}
+{%- assign intro = page.hero_text | default: page.description -%}
+{%- comment -%}
+  La última sección (h2) pasa a ser la llamada final a todo el ancho si enlaza a contacto.
+{%- endcomment -%}
+{%- assign cuerpo = content | replace: "👉 ", "" -%}
+{%- assign cierre = "" -%}
+{%- assign trozos = cuerpo | split: "<h2" -%}
+{%- assign ultimo = trozos | last -%}
+{%- if page.cierre != false and trozos.size > 1 and ultimo contains '/contact' -%}
+  {%- assign cierre = ultimo | prepend: "<h2" -%}
+  {%- assign cuerpo = cuerpo | replace: cierre, "" | strip -%}
+  {%- assign cola = cuerpo | slice: -6, 6 -%}
+  {%- if cola == "<hr />" -%}{%- assign largo = cuerpo.size | minus: 6 -%}{%- assign cuerpo = cuerpo | slice: 0, largo -%}{%- endif -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="{% if ingles %}en{% else %}es{% endif %}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    {% capture seo_tags %}{% seo %}{% endcapture %}
+    {% comment %} Un servicio no es un artículo: jekyll-seo-tag lo marca como BlogPosting por tener fecha. {% endcomment %}
+    {% assign seo_tags = seo_tags | replace: '"@type":"BlogPosting"', '"@type":"WebPage"' | replace: 'property="og:type" content="article"', 'property="og:type" content="website"' %}
+    {% if page.date_modified %}
+        {% capture seo_dm_old %}"dateModified":"{{ page.date | date_to_xmlschema }}"{% endcapture %}
+        {% capture seo_dm_new %}"dateModified":"{{ page.date_modified | date_to_xmlschema }}"{% endcapture %}
+        {% assign seo_tags = seo_tags | replace: seo_dm_old, seo_dm_new %}
+    {% endif %}
+    {{ seo_tags }}
+    {% include hreflang.html %}
+    {% unless page.image %}<meta property="og:image" content="https://emirodgar.com/cdn/images/og/emirodgar.png">{% endunless %}
+    {% comment %} La página personal ya trae sus propios datos estructurados. {% endcomment %}
+    {% unless page.permalink == "emilio-rodriguez" %}
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@graph": [{{ site.data.person | jsonify }}]}
+    </script>
+    {% endunless %}
+    {% include estilos-base.html %}
+    {% include estilos-texto.html %}
+    <style>
+    .aval{background:var(--verde-2);color:#cfe0da}
+    .aval ul{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;margin:0 auto;padding-top:26px;padding-bottom:28px}
+    .aval li{font-size:1rem;line-height:1.4}
+    .aval strong{display:block;margin-bottom:2px;color:#fff;font-size:1.125rem;font-weight:700;letter-spacing:-.01em}
+    /* Listas con fecha: cronología en lugar de marcas de verificación */
+    .texto ul>li:has(>code){margin:0;padding:.95rem 0;border-bottom:1px solid var(--linea);line-height:1.5}
+    .texto ul>li:has(>code)::before{content:none}
+    .texto li>code{padding:.15em .55em;background:#e6ece6;color:var(--verde);font-family:inherit;font-size:.9375rem;font-weight:600}
+    .texto .ct-alt{max-width:none;margin:2rem 0;font-size:1.25rem;color:inherit}
+    .texto .ct-alt li{margin:0;padding:1.1rem 0;border-bottom:1px solid var(--linea)}
+    .texto .ct-alt li:first-child{border-top:1px solid var(--linea)}
+    .texto .ct-alt li::before{content:none}
+    .texto .ct-alt a{color:var(--accion);font-weight:600}
+    .texto .bio-card{display:grid;grid-template-columns:112px 1fr;gap:22px 26px;margin:2.2rem 0;padding:30px 32px;border-radius:12px;background:#fff}
+    .texto .bio-card img{width:112px;height:112px;margin:0;border-radius:50%;object-fit:cover}
+    .texto .bio-card p{margin:0;font-size:1.0625rem;line-height:1.55}
+    .texto .bio-card .bio-card-title{margin:0 0 6px;font-size:1.375rem;font-weight:700;letter-spacing:-.015em}
+    .bio-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px 26px;margin:0;padding-top:22px;border-top:1px solid var(--linea)}
+    .bio-facts dt{color:var(--suave);font-size:.9375rem;line-height:1.4}
+    .bio-facts dd{margin:0;font-size:1.0313rem;font-weight:600;line-height:1.4}
+    .texto .bio-card .bio-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+    .bio-btn{padding:10px 18px;border:2px solid var(--verde);border-radius:8px;color:var(--verde);font-size:1rem;font-weight:700;line-height:1.3;text-decoration:none}
+    .bio-btn:hover{background:var(--verde);color:#fff}
+    .bio-btn-main{border-color:var(--oro);background:var(--oro)}
+    .bio-btn-main:hover{border-color:var(--oro-2);background:var(--oro-2);color:var(--verde)}
+    .texto .bio-cta{grid-template-columns:1fr;background:var(--verde);color:#d3e3dd}
+    .texto .bio-cta .bio-card-title,.bio-cta .bio-btn:not(.bio-btn-main){color:#fff}
+    .bio-cta .bio-btn:not(.bio-btn-main){border-color:#7fa598}
+    .texto .bio-cta p:not(.bio-actions) a{color:#fff}
+    .bio-toc{display:none}
+    .cierre{background:var(--verde-2);color:#e3ebe8}
+    .cierre .caja{padding-top:72px;padding-bottom:76px}
+    .cierre h2{color:#fff;max-width:18ch;margin:0 0 20px;font-size:clamp(1.9rem,3.8vw,2.9rem);font-weight:650;line-height:1.12;letter-spacing:-.028em;text-wrap:balance}
+    .cierre p{max-width:58ch;margin:0 0 22px;font-size:1.2rem;line-height:1.5}
+    .cierre ul{display:flex;flex-wrap:wrap;gap:8px 36px;list-style:none;margin:0 0 30px;padding:0;font-size:1.125rem}
+    .cierre a:not([href*="/contact"]){color:#fff}
+    .cierre img{display:block;max-width:100%;height:auto;margin:0 0 28px;border-radius:10px}
+    .cierre strong{color:#fff}
+    .cierre a[href*="/contact"] strong{color:inherit}
+    .cierre p:last-child{margin:0}
+    .cierre p>a:only-child[href*="/contact"]:hover{background:var(--oro-2)}
+    .cierre :focus-visible{outline-color:var(--oro)}
+    .opinion{background:#fff}
+    .opinion figure{max-width:1200px;margin:0 auto;padding:76px 32px 80px}
+    .opinion blockquote{max-width:32em;margin:0 0 30px;font-size:clamp(1.35rem,2.6vw,1.95rem);font-weight:500;line-height:1.45;letter-spacing:-.02em;text-wrap:pretty}
+    .opinion figcaption{display:flex;align-items:center;gap:16px;line-height:1.4;color:var(--suave)}
+    .opinion img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+    .opinion strong{display:block;color:var(--tinta);font-size:1.125rem}
+    @media (max-width:900px){
+      .aval ul{gap:20px}
+      .bio-toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 2rem;padding:16px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);font-size:1rem}
+    }
+    @media (max-width:640px){
+      .aval ul{grid-template-columns:1fr;gap:16px}
+      .texto .bio-card{grid-template-columns:1fr;padding:24px 20px}
+      .cierre .caja{padding-top:52px;padding-bottom:56px}
+      .opinion figure{padding:52px 20px 56px}
+    }
+    </style>
+</head>
+<body>
+{% include cabecera.html %}
+
+<main id="contenido">
+    <section class="hero">
+        <div class="caja">
+            <div class="hero-datos">
+                {% unless page.miga == false or ingles %}<p class="miga">{% if page.seccion == "sectores" %}<a href="https://emirodgar.com/sectores">Sectores</a>{% else %}<a href="https://emirodgar.com/servicios">Servicios</a>{% endif %}</p>{% endunless %}
+                <h1>{{ page.title }}</h1>
+                {% if intro and intro != "" %}<p class="hero-texto">{{ intro }}</p>{% endif %}
+                <p class="hero-acciones">
+                    <a class="btn" href="{{ cta_url }}">{{ cta }}</a>
+                    {% if ingles %}<a href="https://emirodgar.com/en/#section-works">See my clients</a>{% elsif page.permalink == "casos-exito-seo" %}<a href="https://emirodgar.com/emilio-rodriguez">Quién soy</a>{% else %}<a href="https://emirodgar.com/casos-exito-seo">Ver casos de éxito</a>{% endif %}
+                </p>
+            </div>
+            {% include persona.html %}
+        </div>
+    </section>
+
+    <div class="aval">
+        <ul class="caja">
+            {% if ingles %}
+            <li><strong>In SEO since 2007</strong>Technical SEO, GEO and web analytics</li>
+            <li><strong>University lecturer</strong>Salamanca, Deusto and UNIR</li>
+            <li><strong>Accredited by ICEX</strong>Spain’s export and investment agency</li>
+            {% else %}
+            <li><strong>SEO desde 2007</strong>SEO técnico, GEO y analítica web</li>
+            <li><strong>Profesor universitario</strong>Salamanca, Deusto y UNIR</li>
+            <li><strong>Homologado por ICEX</strong>Para proyectos internacionales</li>
+            {% endif %}
+        </ul>
+    </div>
+
+    <div class="caja cuerpo">
+        <div>
+            <div class="texto">
+{{ cuerpo }}
+            </div>
+            {% if page.primary_cluster %}{% include relacionados.html %}{% endif %}
+        </div>
+        <aside class="indice" aria-label="{% if ingles %}On this page{% else %}En esta página{% endif %}">
+            {% if trozos.size > 2 %}
+            <p>{% if ingles %}On this page{% else %}En esta página{% endif %}</p>
+            {% include toc.html html=content sanitize=true h_min=2 h_max=2 %}
+            {% endif %}
+            <a class="btn" href="{{ cta_url }}">{{ cta }}</a>
+        </aside>
+    </div>
+
+    {% if cierre != "" %}
+    <section class="cierre">
+        <div class="caja">
+{{ cierre }}
+        </div>
+    </section>
+    {% endif %}
+
+    <section class="opinion" aria-label="{% if ingles %}Client testimonial{% else %}Opinión de un cliente{% endif %}">
+        <figure>
+            <blockquote>{% if ingles %}An excellent professional with an absolute command of his field, combined with impeccable, easy and most pleasant personal attention.{% else %}Excelente profesional con un dominio absoluto de su área de especialización, combinado con una atención y un trato personal impecable, fácil y de lo más agradable.{% endif %}</blockquote>
+            <figcaption>
+                <img src="/cdn/images/testimonios/francisco.jfif" alt="" width="52" height="52" loading="lazy">
+                <span><strong>Francisco Portela Oviedo</strong>{% if ingles %}Business Development Director at Grupo COPE. Translated from Spanish{% else %}Director de Desarrollo de Negocio del Grupo COPE{% endif %}</span>
+            </figcaption>
+        </figure>
+    </section>
+</main>
+
+{% include pie.html %}
+{% include subir.html %}
+</body>
+</html>

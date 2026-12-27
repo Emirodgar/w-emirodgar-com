@@ -1,0 +1,6 @@
+{%- comment -%} Galería de Quién soy: todas las fotos de _data/fotos.json. {%- endcomment -%}
+<div class="galeria">
+{%- for f in site.data.fotos %}
+<figure{% if f.grande %} class="grande"{% endif %}><img src="/assets/images/fotos/{{ f.archivo }}-640.webp" srcset="/assets/images/fotos/{{ f.archivo }}-640.webp 640w, /assets/images/fotos/{{ f.archivo }}.webp {{ f.ancho }}w" sizes="(max-width: 640px) 100vw, {% if f.grande %}700px{% else %}340px{% endif %}" alt="{{ f.alt }}" width="{{ f.ancho }}" height="{{ f.alto }}" loading="lazy"><figcaption>{% if f.pie_largo %}{{ f.pie_largo }}{% else %}{{ f.pie }}{% endif %}</figcaption></figure>
+{%- endfor %}
+</div>

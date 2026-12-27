@@ -7,7 +7,7 @@ feed: 1
 date: 04/08/2025
 date_modified: 25/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: auditoria-seo
 author: emirodgar

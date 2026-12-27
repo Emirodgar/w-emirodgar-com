@@ -1,0 +1,221 @@
+{%- comment -%}
+  Plantilla de artículos del blog (en prueba). Para usarla basta con "layout: emirodgar_articulo".
+  Opciones del front matter:
+    indice: false                (quita el índice lateral)
+  El índice aparece solo si el artículo tiene tres apartados (h2) o más.
+{%- endcomment -%}
+{%- assign palabras = content | strip_html | number_of_words -%}
+{%- assign minutos = palabras | divided_by: 180 -%}
+{%- assign apartados = content | split: "<h2" | size | minus: 1 -%}
+{%- case page.folder -%}
+  {%- when "seo" -%}{%- assign tema = "SEO" -%}{%- assign tema_url = "/publicaciones-seo" -%}
+  {%- when "geo" -%}{%- assign tema = "GEO" -%}{%- assign tema_url = "/publicaciones-geo" -%}
+  {%- when "ia" -%}{%- assign tema = "Inteligencia Artificial" -%}{%- assign tema_url = "/publicaciones-ia" -%}
+  {%- when "analitica" -%}{%- assign tema = "Analítica" -%}{%- assign tema_url = "/publicaciones-analitica" -%}
+  {%- when "marketing" -%}{%- assign tema = "Marketing" -%}{%- assign tema_url = "/publicaciones-marketing" -%}
+  {%- when "programacion" -%}{%- assign tema = "Programación" -%}{%- assign tema_url = "/publicaciones-programacion" -%}
+  {%- when "tecnologia" -%}{%- assign tema = "Tecnología" -%}{%- assign tema_url = "/publicaciones-tecnologia" -%}
+  {%- when "estrategicos" -%}{%- assign tema = "Estratégicos" -%}{%- assign tema_url = "/publicaciones-estrategicas" -%}
+  {%- when "offtopic" -%}{%- assign tema = "Archivo personal" -%}{%- assign tema_url = "/publicaciones-offtopic" -%}
+{%- endcase -%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    {% capture seo_tags %}{% seo %}{% endcapture %}
+    {% if page.date_modified %}
+        {% capture seo_dm_old %}"dateModified":"{{ page.date | date_to_xmlschema }}"{% endcapture %}
+        {% capture seo_dm_new %}"dateModified":"{{ page.date_modified | date_to_xmlschema }}"{% endcapture %}
+        {% assign seo_tags = seo_tags | replace: seo_dm_old, seo_dm_new %}
+    {% endif %}
+    {{ seo_tags }}
+    {% unless page.image %}<meta property="og:image" content="https://emirodgar.com/cdn/images/og/emirodgar.png">{% endunless %}
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@graph": [{{ site.data.person | jsonify }}]}
+    </script>
+    {% include estilos-base.html %}
+    {% include estilos-texto.html %}
+    <style>
+    .hero-art .caja{display:block;padding-top:60px;padding-bottom:52px}
+    .hero-art h1{max-width:24ch;overflow-wrap:break-word;font-size:clamp(1.9rem,3.7vw,2.9rem)}
+    .hero-art .hero-texto{max-width:60ch;margin-bottom:32px}
+    .firma{display:flex;align-items:center;gap:16px;color:#c4e0d5;font-size:1rem;line-height:1.45}
+    .firma img{flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover}
+    .firma p{margin:0}
+    .firma a{color:#fff}
+    .firma-autor{font-size:1.0625rem;font-weight:700}
+    .firma-datos{display:flex;flex-wrap:wrap;gap:2px 20px}
+
+    .articulo{grid-template-columns:minmax(0,1fr) 288px;grid-template-areas:"texto indice"}
+    .articulo>div{grid-area:texto;min-width:0}
+    .articulo>.indice{grid-area:indice;max-height:calc(100vh - 150px);margin-top:4px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b9c4bd transparent}
+    .indice summary{margin:0 0 8px;font-size:1.125rem;font-weight:800;letter-spacing:-.01em;list-style:none}
+    .indice summary::-webkit-details-marker{display:none}
+    .indice ul{margin:0}
+    .indice li a[aria-current]{color:var(--verde);font-weight:700}
+
+    .texto>p:first-of-type{font-size:1.3125rem;line-height:1.5}
+    .texto h2{margin-top:3.75rem;font-size:clamp(1.6rem,2.7vw,2.05rem);line-height:1.2}
+    .texto h3{margin-top:2.5rem;padding-top:0;border:0;font-size:1.3125rem}
+    .texto h3+p{margin:.6rem 0 1.2rem}
+    .texto ul>li{margin-bottom:.7rem;padding-left:1.6rem}
+    .texto ul>li::before{top:.62em;left:.15em;width:.42em;height:.42em;border-radius:50%;-webkit-mask:none;mask:none}
+    .texto ol>li{padding:0 0 0 2.6rem;margin-bottom:.9rem;border:0}
+    .texto ol>li:last-child{border:0}
+    .texto ol>li::before{top:.08em;width:1.7rem;height:1.7rem;font-size:.9375rem;line-height:1.7rem}
+    .texto ol>li>strong:first-child{display:inline;font-size:inherit}
+    .texto code{padding:.14em .4em;background:#e3eae3;color:var(--verde);font-family:ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace;font-size:.875em;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+    .texto a code{color:inherit}
+    .texto blockquote code{background:#fff}
+    .bloque{position:relative;margin:1.6rem 0 2rem}
+    .texto pre{margin:1.6rem 0 2rem;padding:22px 24px;border-radius:10px;background:var(--verde);color:#e9f2ee;font-size:.9375rem;line-height:1.6;overflow-x:auto;tab-size:2}
+    .bloque pre{margin:0;padding-right:104px}
+    .texto pre code{padding:0;background:none;color:inherit;font-size:inherit;overflow-wrap:normal}
+    .copiar{position:absolute;top:12px;right:12px;padding:6px 13px;border:1px solid #4d7a6e;border-radius:6px;background:var(--verde);color:#fff;font-family:inherit;font-size:.9375rem;font-weight:600;line-height:1.35;cursor:pointer;transition:background-color .2s}
+    .copiar:hover{background:var(--verde-2)}
+    .copiar:focus-visible{outline-color:var(--oro)}
+    /* Colores del código */
+    .highlight .nt,.highlight .k,.highlight .kd,.highlight .kn,.highlight .kc,.highlight .ow{color:#e8c67c}
+    .highlight .na,.highlight .nf,.highlight .nx,.highlight .nb,.highlight .nc{color:#a9d8c6}
+    .highlight .s,.highlight .s1,.highlight .s2,.highlight .mi,.highlight .m{color:#f0dcae}
+    .highlight .c,.highlight .c1,.highlight .cm,.highlight .cp{color:#9dbbb0;font-style:italic}
+
+    .autor{display:flex;gap:22px;align-items:flex-start;max-width:68ch;margin:3.5rem 0 0;padding:32px 0 0;border-top:1px solid var(--linea);line-height:1.55}
+    .autor img{flex:none;width:80px;height:80px;border-radius:50%;object-fit:cover}
+    .autor p{margin:0 0 .4rem;color:var(--suave)}
+    .autor .autor-nombre{color:var(--tinta);font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+    .cuerpo .rel{margin-top:4rem}
+    .cta-art{max-width:68ch;margin:3.5rem 0 0;padding:28px 32px 32px;border-radius:12px;background:var(--verde);color:#d3e3dd}
+    .cta-art h2{margin:0 0 10px;color:#fff;font-size:1.5rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
+    .cta-art p{margin:0 0 20px}
+    .cta-art .btn:focus-visible{outline-color:var(--oro)}
+
+    @media (min-width:901px){.indice summary{pointer-events:none}}
+    @media (max-width:1100px){.articulo{grid-template-columns:minmax(0,1fr) 250px}}
+    @media (max-width:900px){
+      .hero-art .caja{padding-top:32px;padding-bottom:36px}
+      .hero-art h1{font-size:clamp(1.625rem,8vw,2.4rem)}
+      .articulo{grid-template-columns:minmax(0,1fr);grid-template-areas:"indice" "texto";gap:36px;padding-top:28px}
+      .articulo>.indice{display:block;position:static;max-height:none;margin:0;border-bottom:1px solid var(--linea);overflow:visible}
+      .indice summary{display:flex;justify-content:space-between;align-items:center;margin:0;padding:14px 0;cursor:pointer}
+      .indice summary::after{content:"";width:.6em;height:.6em;margin-right:.3em;border:solid var(--accion);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-.1em,-.1em)}
+      .indice details[open] summary::after{transform:rotate(225deg)}
+      .indice li{border-top:1px solid var(--linea);border-bottom:0}
+    }
+    @media (max-width:640px){
+      .texto>p:first-of-type{font-size:1.1875rem}
+      .texto h2{margin-top:3rem}
+      .texto ol>li{padding-left:2.4rem}
+      .texto blockquote{padding:22px 20px}
+      .texto pre{padding:18px;font-size:.875rem}
+      .bloque pre{padding-top:58px;padding-right:18px}
+      .autor{gap:16px}
+      .autor img{width:60px;height:60px}
+      .cta-art{padding:24px 20px 26px}
+    }
+    @media (prefers-reduced-motion:reduce){.copiar{transition:none}}
+    </style>
+</head>
+<body>
+{% include cabecera.html %}
+
+<main id="contenido">
+<article>
+    <header class="hero hero-art">
+        <div class="caja">
+            <h1>{{ page.title }}</h1>
+            {% if page.description and page.description != "" %}<p class="hero-texto">{{ page.description }}</p>{% endif %}
+            <div class="firma">
+                <img src="/assets/images/emirodgar-real.jpg" alt="" width="52" height="52">
+                <div>
+                    <p class="firma-autor"><a rel="author" href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a></p>
+                    <p class="firma-datos">
+                        {% if page.date_modified %}<span>Actualizado el {{ page.date_modified | date: "%d/%m/%Y" }}</span>{% elsif page.date %}<span>Publicado el {{ page.date | date: "%d/%m/%Y" }}</span>{% endif %}
+                        <span>{% if minutos < 2 %}1 minuto{% else %}{{ minutos }} minutos{% endif %} de lectura</span>
+                        {% if tema %}<a href="https://emirodgar.com{{ tema_url }}">{{ tema }}</a>{% endif %}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="caja cuerpo articulo">
+        {% if page.indice != false and apartados > 2 %}
+        <aside class="indice" aria-label="En este artículo">
+            <details open>
+                <summary>En este artículo</summary>
+                {% include toc.html html=content sanitize=true h_min=2 h_max=2 %}
+            </details>
+        </aside>
+        <script>if (matchMedia('(max-width:900px)').matches) document.querySelector('.indice details').open = false;</script>
+        {% endif %}
+        <div>
+            <div class="texto">
+{{ content }}
+            </div>
+
+            <aside class="autor" aria-label="Sobre el autor">
+                <img src="/assets/images/emirodgar-real.jpg" alt="Emilio Rodríguez García" width="80" height="80" loading="lazy">
+                <div>
+                    <p class="autor-nombre">Escrito por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a></p>
+                    <p>Director SEO y analítica web en <a href="https://www.smartupdigital.com">Smartup</a>, con más de 15 años de experiencia en SEO técnico y GEO. Profesor en la Universidad de Salamanca, Deusto y UNIR, y asesor homologado por ICEX España. <a href="https://emirodgar.com/emilio-rodriguez">Conoce mi trayectoria, ponencias y apariciones en medios</a>.</p>
+                </div>
+            </aside>
+
+            {% if page.primary_cluster %}{% include relacionados.html %}{% endif %}
+            {% assign con_servicio = site.data.clusters[page.primary_cluster].service %}
+            {% unless con_servicio %}
+            <aside class="cta-art">
+                {% if page.folder == "seo" %}
+                <h2>¿Tienes problemas de rastreo o indexación?</h2>
+                <p>Reviso qué URLs rastrea e indexa Google en tu web, qué debería quedarse fuera y cómo corregirlo sin perder visibilidad.</p>
+                <a class="btn" href="https://emirodgar.com/contacto">Revisemos tu web</a>
+                {% else %}
+                <h2>¿Lo vemos en tu proyecto?</h2>
+                <a class="btn" href="https://emirodgar.com/contacto">Cuéntame tu caso</a>
+                {% endif %}
+            </aside>
+            {% endunless %}
+        </div>
+    </div>
+</article>
+</main>
+
+{% include pie.html %}
+{% include subir.html %}
+<script>
+(function () {
+  // Botón de copiar en los bloques de código
+  if (navigator.clipboard) document.querySelectorAll('.texto pre').forEach(function (pre) {
+    if (pre.closest('.bloque')) return;
+    var caja = document.createElement('div'), b = document.createElement('button');
+    caja.className = 'bloque'; b.className = 'copiar'; b.type = 'button'; b.textContent = 'Copiar';
+    b.setAttribute('aria-live', 'polite');
+    pre.parentNode.insertBefore(caja, pre); caja.appendChild(pre); caja.appendChild(b);
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(pre.innerText.replace(/\n$/, '')).then(function () { b.textContent = 'Copiado'; }, function () { b.textContent = 'No se pudo copiar'; })
+        .then(function () { setTimeout(function () { b.textContent = 'Copiar'; }, 2000); });
+    });
+  });
+  // Marca en el índice el apartado que se está leyendo
+  var enlaces = [].slice.call(document.querySelectorAll('.indice a[href^="#"]')), actual;
+  var titulos = enlaces.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });
+  if (!enlaces.length) return;
+  function marca() {
+    var n = -1;
+    titulos.forEach(function (t, i) { if (t && t.getBoundingClientRect().top < 180) n = i; });
+    if (n === actual) return;
+    if (enlaces[actual]) enlaces[actual].removeAttribute('aria-current');
+    if (enlaces[n]) enlaces[n].setAttribute('aria-current', 'true');
+    actual = n;
+  }
+  addEventListener('scroll', marca, { passive: true });
+  marca();
+})();
+</script>
+</body>
+</html>

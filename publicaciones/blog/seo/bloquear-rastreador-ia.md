@@ -2,13 +2,13 @@
 title: Cómo bloquear el rastreador de las inteligencias artificiales
 description: Evita que las IA utilicen tu contenido para generar respuestas de los chatbots.
 image: https://emirodgar.com/cdn/images/og/auditoria.png
-layout: emirodgar_post
+layout: emirodgar_articulo
 sitemap: 1
 feed: 1
 folder: geo
 author: Emirodgar
 date: 06/11/2023
-date_modified: 09/12/2026
+date_modified: 26/12/2026
 permalink: bloquear-rastreador-ia
 primary_cluster: ai-technical-seo
 

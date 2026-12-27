@@ -1,0 +1,204 @@
+{%- comment -%}
+  Plantilla de artículos del blog y de sus listados. emirodgar_post la usa como base.
+  Las páginas sin "folder" (listados, mapa web) salen a todo el ancho y sin autor ni llamada final.
+  Opciones del front matter:
+    indice: false                (quita el índice lateral)
+  El índice aparece solo si el artículo tiene tres apartados (h2) o más.
+{%- endcomment -%}
+{%- assign palabras = content | strip_html | number_of_words -%}
+{%- assign minutos = palabras | divided_by: 180 -%}
+{%- assign apartados = content | split: "<h2" | size | minus: 1 -%}
+{%- case page.folder -%}
+  {%- when "seo" -%}{%- assign tema = "SEO" -%}{%- assign tema_url = "/publicaciones-seo" -%}
+  {%- when "geo" -%}{%- assign tema = "GEO" -%}{%- assign tema_url = "/publicaciones-geo" -%}
+  {%- when "ia" -%}{%- assign tema = "Inteligencia Artificial" -%}{%- assign tema_url = "/publicaciones-ia" -%}
+  {%- when "analitica" -%}{%- assign tema = "Analítica" -%}{%- assign tema_url = "/publicaciones-analitica" -%}
+  {%- when "marketing" -%}{%- assign tema = "Marketing" -%}{%- assign tema_url = "/publicaciones-marketing" -%}
+  {%- when "programacion" -%}{%- assign tema = "Programación" -%}{%- assign tema_url = "/publicaciones-programacion" -%}
+  {%- when "tecnologia" -%}{%- assign tema = "Tecnología" -%}{%- assign tema_url = "/publicaciones-tecnologia" -%}
+  {%- when "estrategicos" -%}{%- assign tema = "Estratégicos" -%}{%- assign tema_url = "/publicaciones-estrategicas" -%}
+  {%- when "offtopic" -%}{%- assign tema = "Archivo personal" -%}{%- assign tema_url = "/publicaciones-offtopic" -%}
+{%- endcase -%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Emilio Rodríguez - Emirodgar">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    {% capture seo_tags %}{% seo %}{% endcapture %}
+    {% if page.date_modified %}
+        {% capture seo_dm_old %}"dateModified":"{{ page.date | date_to_xmlschema }}"{% endcapture %}
+        {% capture seo_dm_new %}"dateModified":"{{ page.date_modified | date_to_xmlschema }}"{% endcapture %}
+        {% assign seo_tags = seo_tags | replace: seo_dm_old, seo_dm_new %}
+    {% endif %}
+    {{ seo_tags }}
+    {% unless page.image %}<meta property="og:image" content="https://emirodgar.com/cdn/images/og/emirodgar.png">{% endunless %}
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@graph": [{{ site.data.person | jsonify }}]}
+    </script>
+    {% include estilos-base.html %}
+    {% include estilos-texto.html %}
+    <style>
+.hero{padding:48px 0 40px}
+.hero h1{max-width:22ch;overflow-wrap:break-word;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.08;letter-spacing:-.03em}
+.hero-texto{max-width:62ch;margin-top:20px;color:var(--suave);font-size:20px;line-height:1.5}
+.autoria{display:flex;align-items:center;gap:14px;margin-top:28px;color:var(--suave);font-size:15px;line-height:1.45}
+.autoria img{flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover}
+.autoria-nombre{font-size:16px;font-weight:600}
+.autoria-datos{display:flex;flex-wrap:wrap;gap:2px 18px}
+.autoria-datos a{font-weight:500;text-decoration:underline;text-decoration-color:var(--rosa);text-underline-offset:3px}
+
+.articulo{grid-template-areas:"texto indice"}
+.articulo.sin-indice{grid-template:"texto" auto/minmax(0,1fr)}
+.articulo>div{grid-area:texto;min-width:0}
+.articulo>.indice{grid-area:indice}
+.indice summary{list-style:none}
+.indice summary::-webkit-details-marker{display:none}
+.listado .texto{max-width:none}
+.listado .texto>:is(p,ul,ol){max-width:78ch}
+
+.bloque{position:relative;margin:28px 0 32px}
+.texto pre{margin:28px 0 32px;padding:24px;border-radius:16px;background:var(--oscuro);color:#e7e9ee;font-size:15px;line-height:1.6;letter-spacing:0;overflow-x:auto;tab-size:2}
+.bloque pre{margin:0;padding-right:112px}
+.texto pre code{padding:0;background:none;color:inherit;font-size:inherit;overflow-wrap:normal}
+.copiar{position:absolute;top:14px;right:14px;padding:6px 14px;border:0;border-radius:60px;background:#30343d;color:#fff;font-family:inherit;font-size:14px;font-weight:500;line-height:1.4;cursor:pointer;transition:background .2s}
+.copiar:hover{background:var(--rosa-btn)}
+/* Colores del código */
+.highlight .nt,.highlight .k,.highlight .kd,.highlight .kn,.highlight .kc,.highlight .ow{color:#f59ac0}
+.highlight .na,.highlight .nf,.highlight .nx,.highlight .nb,.highlight .nc{color:#a9c3ff}
+.highlight .s,.highlight .s1,.highlight .s2,.highlight .mi,.highlight .m{color:#ffd97a}
+.highlight .c,.highlight .c1,.highlight .cm,.highlight .cp{color:#a3a9b5;font-style:italic}
+
+.autor{display:flex;gap:20px;align-items:flex-start;max-width:72ch;margin:64px 0 0;padding:28px;border-radius:22px;background:var(--gris);font-size:16px;line-height:1.55}
+.autor img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
+.autor p{color:var(--suave)}
+.autor .autor-nombre{margin-bottom:6px;color:var(--tinta);font-size:19px;font-weight:600;letter-spacing:-.3px}
+.autor a{font-weight:500;text-decoration:underline;text-decoration-color:var(--rosa);text-underline-offset:3px}
+.cuerpo :is(.rel,.rel-cta){max-width:72ch}
+.cta-art{max-width:72ch;margin:64px 0 0;padding:36px;border-radius:22px;background:var(--oscuro);color:#cfd1d6}
+.cta-art h2{color:#fff;font-size:26px}
+.cta-art p{margin-top:12px}
+.cta-art .btn{margin-top:22px}
+
+@media (min-width:901px){.indice summary{pointer-events:none}}
+@media (max-width:900px){
+  .articulo{grid-template-areas:"indice" "texto";gap:36px;padding-top:0}
+  .articulo>.indice{position:static;max-height:none;padding:4px 22px;border-radius:16px;overflow:visible}
+  .indice summary{display:flex;justify-content:space-between;align-items:center;margin:0;padding:14px 0;cursor:pointer}
+  .indice summary::after{content:"";width:9px;height:9px;margin:0 4px 4px 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .indice details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+}
+@media (max-width:640px){
+  .hero{padding:28px 0}
+  .hero-texto{font-size:18px}
+  .texto pre{padding:20px;font-size:14px}
+  .bloque pre{padding-top:60px;padding-right:20px}
+  .autor{gap:16px;padding:22px 20px}
+  .autor img{width:56px;height:56px}
+  .cta-art{padding:28px 22px}
+}
+</style>
+</head>
+<body>
+{% include cabecera.html %}
+
+<main id="contenido">
+<article>
+    <header class="hero">
+        <div class="caja">
+            <h1>{{ page.title }}</h1>
+            {% if page.description and page.description != "" %}<p class="hero-texto">{{ page.description }}</p>{% endif %}
+            {% if page.folder %}<div class="autoria">
+                <img src="/assets/images/emirodgar-real.jpg" alt="" width="52" height="52">
+                <div>
+                    <p class="autoria-nombre"><a rel="author" href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a></p>
+                    <p class="autoria-datos">
+                        {% if page.date_modified %}<span>Actualizado el {{ page.date_modified | date: "%d/%m/%Y" }}</span>{% elsif page.date %}<span>Publicado el {{ page.date | date: "%d/%m/%Y" }}</span>{% endif %}
+                        <span>{% if minutos < 2 %}1 minuto{% else %}{{ minutos }} minutos{% endif %} de lectura</span>
+                        {% if tema %}<a href="https://emirodgar.com{{ tema_url }}">{{ tema }}</a>{% endif %}
+                    </p>
+                </div>
+            </div>{% endif %}
+        </div>
+    </header>
+
+    {% assign con_indice = false %}{% if page.indice != false and apartados > 2 %}{% assign con_indice = true %}{% endif %}
+    <div class="caja cuerpo articulo{% unless page.folder %} listado{% endunless %}{% unless con_indice %} sin-indice{% endunless %}">
+        {% if con_indice %}
+        <aside class="indice" aria-label="En este artículo">
+            <details open>
+                <summary>En este artículo</summary>
+                {% include toc.html html=content sanitize=true h_min=2 h_max=2 %}
+            </details>
+        </aside>
+        <script>if (matchMedia('(max-width:900px)').matches) document.querySelector('.indice details').open = false;</script>
+        {% endif %}
+        <div>
+            <div class="texto">
+{{ content }}
+            </div>
+
+            {% if page.folder %}<aside class="autor" aria-label="Sobre el autor">
+                <img src="/assets/images/emirodgar-real.jpg" alt="Emilio Rodríguez García" width="80" height="80" loading="lazy">
+                <div>
+                    <p class="autor-nombre">Escrito por <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a></p>
+                    <p>Director SEO y analítica web en <a href="https://www.smartupdigital.com">Smartup</a>, con más de 15 años de experiencia en SEO técnico y GEO. Profesor en la Universidad de Salamanca, Deusto y UNIR, y asesor homologado por ICEX España. <a href="https://emirodgar.com/emilio-rodriguez">Conoce mi trayectoria, ponencias y apariciones en medios</a>.</p>
+                </div>
+            </aside>{% endif %}
+
+            {% if page.primary_cluster %}{% include relacionados.html %}{% endif %}
+            {% assign con_servicio = site.data.clusters[page.primary_cluster].service %}
+            {% if page.folder and con_servicio == nil %}
+            <aside class="cta-art">
+                {% if page.folder == "seo" %}
+                <h2>¿Tienes problemas de rastreo o indexación?</h2>
+                <p>Reviso qué URLs rastrea e indexa Google en tu web, qué debería quedarse fuera y cómo corregirlo sin perder visibilidad.</p>
+                <a class="btn btn--rosa" href="https://emirodgar.com/contacto">Revisemos tu web</a>
+                {% else %}
+                <h2>¿Lo vemos en tu proyecto?</h2>
+                <a class="btn btn--rosa" href="https://emirodgar.com/contacto">Cuéntame tu caso</a>
+                {% endif %}
+            </aside>
+            {% endif %}
+        </div>
+    </div>
+</article>
+</main>
+
+{% include pie.html %}
+{% include subir.html %}
+<script>
+(function () {
+  // Botón de copiar en los bloques de código
+  if (navigator.clipboard) document.querySelectorAll('.texto pre').forEach(function (pre) {
+    if (pre.closest('.bloque')) return;
+    var caja = document.createElement('div'), b = document.createElement('button');
+    caja.className = 'bloque'; b.className = 'copiar'; b.type = 'button'; b.textContent = 'Copiar';
+    b.setAttribute('aria-live', 'polite');
+    pre.parentNode.insertBefore(caja, pre); caja.appendChild(pre); caja.appendChild(b);
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(pre.innerText.replace(/\n$/, '')).then(function () { b.textContent = 'Copiado'; }, function () { b.textContent = 'No se pudo copiar'; })
+        .then(function () { setTimeout(function () { b.textContent = 'Copiar'; }, 2000); });
+    });
+  });
+  // Marca en el índice el apartado que se está leyendo
+  var enlaces = [].slice.call(document.querySelectorAll('.indice a[href^="#"]')), actual;
+  var titulos = enlaces.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });
+  if (!enlaces.length) return;
+  function marca() {
+    var n = -1;
+    titulos.forEach(function (t, i) { if (t && t.getBoundingClientRect().top < 180) n = i; });
+    if (n === actual) return;
+    if (enlaces[actual]) enlaces[actual].removeAttribute('aria-current');
+    if (enlaces[n]) enlaces[n].setAttribute('aria-current', 'true');
+    actual = n;
+  }
+  addEventListener('scroll', marca, { passive: true });
+  marca();
+})();
+</script>
+</body>
+</html>

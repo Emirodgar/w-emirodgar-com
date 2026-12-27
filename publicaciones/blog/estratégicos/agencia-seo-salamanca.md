@@ -8,7 +8,7 @@ feed: 1
 date: 11/09/2026
 date_modified: 25/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: agencia-seo-salamanca
 
@@ -21,7 +21,7 @@ permalink: agencia-seo-salamanca
   "@type": "ProfessionalService",
   "name": "Emilio Rodríguez - SEO en Salamanca",
   "alternateName": "Emirodgar",
-  "image": "https://emirodgar.com/assets/images/emirodgar.jpg",
+  "image": "https://emirodgar.com/assets/images/emirodgar-real.jpg",
   "@id": "https://emirodgar.com/agencia-seo-salamanca",
   "url": "https://emirodgar.com/agencia-seo-salamanca",
   "telephone": "+34923015199",

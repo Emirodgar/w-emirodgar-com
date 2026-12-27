@@ -8,7 +8,7 @@ feed: 1
 date: 12/11/2026
 date_modified: 25/12/2026
 folder: estrategicos
-layout: emirodgar_post
+layout: emirodgar_servicio
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: consultor-seo-colombia
 

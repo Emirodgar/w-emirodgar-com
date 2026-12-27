@@ -1,0 +1,31 @@
+{%- comment -%} Flechas del carrusel de eventos. Sin JavaScript se desliza igual con el dedo o la barra. {%- endcomment -%}
+<script>
+(function () {
+  var pista = document.getElementById('eventos-pista'), flechas = document.querySelectorAll('.flechas button');
+  if (!pista || !flechas.length) return;
+  var destino = null, espera;
+  function estado() {
+    var fin = pista.scrollWidth - pista.clientWidth;
+    flechas[0].disabled = pista.scrollLeft < 4;
+    flechas[1].disabled = pista.scrollLeft > fin - 4;
+    flechas[0].parentNode.hidden = fin < 4;
+  }
+  flechas.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      var paso = pista.children[1].offsetLeft - pista.children[0].offsetLeft;
+      var suave = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // Parte del destino pendiente, para que dos clics seguidos avancen dos tarjetas
+      var desde = destino === null ? pista.scrollLeft : destino;
+      destino = Math.max(0, Math.min(pista.scrollWidth - pista.clientWidth, (Math.round(desde / paso) + (i ? 1 : -1)) * paso));
+      pista.scrollTo({ left: destino, behavior: suave ? 'smooth' : 'auto' });
+    });
+  });
+  pista.addEventListener('scroll', function () {
+    estado();
+    clearTimeout(espera);
+    espera = setTimeout(function () { destino = null; }, 150);
+  }, { passive: true });
+  addEventListener('resize', estado);
+  estado();
+})();
+</script>

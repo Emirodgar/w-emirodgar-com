@@ -1,90 +1,82 @@
+---
+---
 <!DOCTYPE html>
-<html lang="en" >
-
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <title>Carrera profesional digital - Emirodgar</title>
         <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TMZX7P8');</script>
       <meta name="description" content="Experto SEO con más de 15 años de experiencia en múltiples agencias, países y proyectos. Hablemos, es gratis.">
       <meta name="author" content="Emirodgar" />
-      <link rel="icon" href="https://emirodgar.com/cdn/images/hash.png" />
-      <link href="http://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700|Roboto:300,400,700" rel="stylesheet" type="text/css" />
+      <link rel="icon" href="/favicon.ico" sizes="48x48">
+      <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+      <link rel="apple-touch-icon" href="/apple-touch-icon.png">
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <meta property="og:title" content="Consultor SEO - Emirodgar" />
-      <meta property="og:description"content="Experto SEO con más de 15 años de experiencia en múltiples agencias, países y proyectos. Hablemos, es gratis." />
+      <meta property="og:description" content="Experto SEO con más de 15 años de experiencia en múltiples agencias, países y proyectos. Hablemos, es gratis." />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://emirodgar.com/carrera-profesional/" />
       <meta property="og:image" content="https://emirodgar.com/cdn/images/author/yo.jpg" />
-      
-  <link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700|Merriweather:300i,400,400i,700" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
-
-  <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css'>
-<link rel='stylesheet' href='http://cdn.rawgit.com/noelboss/featherlight/1.7.0/release/featherlight.min.css'>
-
-      <link rel="stylesheet" href="css/style.css">
-
-  
+    {% include estilos-base.html %}
+    {% include estilos-texto.html %}
+    {% include estilos-fichas.html %}
+    <style>
+    .muestras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+    .muestras img{display:block;width:100%;aspect-ratio:7/5;object-fit:cover;border-radius:12px;background:var(--gris)}
+    .tareas .tarjeta ul{margin:0;padding-left:18px;list-style:disc}
+    .tareas .tarjeta li{margin-bottom:8px}
+    </style>
 </head>
-
 <body>
+{% include cabecera.html %}
 
-  <div id="app"></div>
-  
-   <div class="container"><h2>Tareas que realizo actualmente</h2><hr>
-	<div class="work-history"><strong>Jefe de Proyecto</strong>
-		<ul>
-			<li>Planificación y estimación de tareas</li>
-			<li>Definición y consecución de objetivos</li>
-			<li>Establecer equipo, cargas y presupuestos</li>
-			<li>Establecer KPIs y cuadros de mando para medir el rendimiento y evolución del proyecto</li>
-		</ul>
-		<hr>
-	</div>
-	<div class="work-history"><strong>SEO</strong>
-		<ul>
-			<li>Auditorías SEO Onpage y SEO Offpage</li>
-			<li>Análisis sectoriales y de mercado para identificar nuevas oportunidades</li>
-			<li>Mejora de procesos internos y desarrollo de proyectos de innovación SEO</li>
-		</ul>
-		<hr>
-	</div>
-	<div class="work-history"><strong>Programación</strong>
-		<ul>
-			<li>Aplicaciones en PHP</li>
-			<li>Aplicaciones en Python</li>
-		</ul>
-		<hr>
-	</div>
-  </div>
-  
-  <div id="wrapper">
-	<div id="cookie-banner">
-		<div>
-			Me quedan <strong><span id="jub"></span> años</strong> para jubilarme. Si quieres que hablemos, envíame un email y te diré cómo puedo ayudarte.
-		</div>
-	<div id="cta">
-		<a id="ctaCarreraPro" href="mailto:hola@emirodgar.com">hola@emirodgar.com</a>
-	</div>
-</div>
-	</div>
+<main id="contenido">
+<header class="hero"><div class="caja">
+        <span class="antetitulo">SEO / Programador / Analista</span>
+        <h1>Emilio Rodríguez</h1>
+        <p class="hero-texto">Mejor una solución aproximada a un problema correcto que una solución correcta a un problema aproximado - John Tukey.</p>
+        <p class="hero-acciones"><a class="pildora" href="https://emirodgar.com">emirodgar.com</a><a class="pildora" href="https://es.linkedin.com/in/emirodgar">linkedin.com</a><a class="pildora" href="https://twitter.com/emirodgar">twitter.com</a></p>
+    </div></header>
+    <section class="caja apartado">
+        <h2>{{ site.time | date: "%Y" | minus: 2005 }} años trabajando en el mundo digital</h2>
+        <ul class="linea-tiempo">
+            <li><p class="linea-fecha">2018 - actual</p><div><h3>Director SEO y analítica web / Smartup</h3><p>Posicionando proyectos en España, Portugal, Colombia, Venezuela y México.</p></div></li>
+            <li><p class="linea-fecha">2012 - 2018</p><div><h3>Consultor SEO y, desde 2015, Director SEO / Internet Advantage</h3><p>Liderando el equipo SEO formado por siete consultores. Búsqueda de soluciones estratégicas para los diferentes clientes.</p></div></li>
+            <li><p class="linea-fecha">2009 - 2012</p><div><h3>Consultor SEO / Traffic4U</h3><p>Desarrollo y ejecución de estrategias de marketing digital para el mercado español e internacional.</p></div></li>
+            <li><p class="linea-fecha">2005 - 2009</p><div><h3>Programador web / Indra</h3><p>Diseño y desarrollo de una plataforma web para la gestión de servicios internos de Renfe.</p></div></li>
+        </ul>
+    </section>
+    <section class="caja apartado">
+        <h2>Experiencia digital</h2>
+        <ul class="linea-tiempo">
+            <li><p class="linea-fecha">SEO Onpage / SEO offpage</p><div><h3>Proyectos SEO</h3><p>Incremento del tráfico orgánico de calidad. Auditorías técnicas y de contenido.</p>
+                <div class="muestras"><a href="https://i.imgur.com/T8eWelh.jpg" target="_blank" rel="noopener"><img src="https://i.imgur.com/T8eWelh.jpg" alt="Proyectos SEO, muestra 1" loading="lazy"></a><a href="https://i.imgur.com/eZvnW5Y.jpg" target="_blank" rel="noopener"><img src="https://i.imgur.com/eZvnW5Y.jpg" alt="Proyectos SEO, muestra 2" loading="lazy"></a><a href="https://i.imgur.com/kWKsmIF.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/kWKsmIF.png" alt="Proyectos SEO, muestra 3" loading="lazy"></a></div></div></li>
+            <li><p class="linea-fecha">CRO / CLV / Analítica</p><div><h3>Ecommerce</h3><p>Análisis orientados a la captación de leads y posterior conversión.</p>
+                <div class="muestras"><a href="https://i.imgur.com/muJBoB9.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/muJBoB9.png" alt="Ecommerce, muestra 1" loading="lazy"></a><a href="https://i.imgur.com/h7XaS7S.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/h7XaS7S.png" alt="Ecommerce, muestra 2" loading="lazy"></a><a href="https://i.imgur.com/tnpykL1.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/tnpykL1.png" alt="Ecommerce, muestra 3" loading="lazy"></a></div></div></li>
+            <li><p class="linea-fecha">MBA / Máster digital / Big Data</p><div><h3>Profesor</h3><p>Colaboro como docente en diferentes empresas e instituciones.</p>
+                <div class="muestras"><a href="https://i.imgur.com/c4hb5Aq.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/c4hb5Aq.png" alt="Profesor, muestra 1" loading="lazy"></a><a href="https://i.imgur.com/oVemzE7.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/oVemzE7.png" alt="Profesor, muestra 2" loading="lazy"></a><a href="https://i.imgur.com/gnIHN1b.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/gnIHN1b.png" alt="Profesor, muestra 3" loading="lazy"></a></div></div></li>
+            <li><p class="linea-fecha">PHP / FireHTML / Inbound</p><div><h3>Desarrollos propios</h3><p>Growth Hacking para obtener el máximo rendimiento a mis estrategias.</p>
+                <div class="muestras"><a href="https://i.imgur.com/AdMmG1F.jpg" target="_blank" rel="noopener"><img src="https://i.imgur.com/AdMmG1F.jpg" alt="Desarrollos propios, muestra 1" loading="lazy"></a><a href="https://i.imgur.com/TforndA.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/TforndA.png" alt="Desarrollos propios, muestra 2" loading="lazy"></a><a href="https://i.imgur.com/Fj9mkyn.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/Fj9mkyn.png" alt="Desarrollos propios, muestra 3" loading="lazy"></a></div></div></li>
+            <li><p class="linea-fecha">Hubspot / Google / Webtrekk</p><div><h3>Certificaciones</h3><p>Me he certificado en diferentes aplicaciones e instituciones.</p>
+                <div class="muestras"><a href="https://i.imgur.com/aQCILvy.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/aQCILvy.png" alt="Certificaciones, muestra 1" loading="lazy"></a><a href="https://i.imgur.com/pPPlNew.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/pPPlNew.png" alt="Certificaciones, muestra 2" loading="lazy"></a><a href="https://i.imgur.com/UnLFs14.png" target="_blank" rel="noopener"><img src="https://i.imgur.com/UnLFs14.png" alt="Certificaciones, muestra 3" loading="lazy"></a></div></div></li>
+        </ul>
+    </section>
+    <section class="caja apartado tareas">
+        <h2>Tareas que realizo actualmente</h2>
+        <div class="tarjetas">
+            <div class="tarjeta"><h3>Dirección</h3><ul><li>Planificación y estimación de tareas</li><li>Definición y consecución de objetivos</li><li>Establecer equipo, cargas y presupuestos</li><li>Establecer KPIs y cuadros de mando para medir el rendimiento y evolución del proyecto</li></ul></div>
+            <div class="tarjeta"><h3>SEO</h3><ul><li>Auditorías SEO Onpage y SEO Offpage</li><li>Análisis sectoriales y de mercado para identificar nuevas oportunidades</li><li>Mejora de procesos internos y desarrollo de proyectos de innovación SEO</li></ul></div>
+            <div class="tarjeta"><h3>Programación</h3><ul><li>Aplicaciones en PHP</li><li>Aplicaciones en Python</li></ul></div>
+        </div>
+    </section>
+    <section class="caja apartado"><div class="banda">
+        <h2>Me quedan {{ site.time | date: "%Y" | times: -1 | plus: 2049 }} años para jubilarme</h2>
+        <p>Si quieres que hablemos, envíame un email y te diré cómo puedo ayudarte.</p>
+        <a class="btn btn--rosa" id="ctaCarreraPro" href="mailto:hola@emirodgar.com">hola@emirodgar.com</a>
+    </div></section>
+</main>
 
-  
-  
-  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js'></script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/featherlight/1.5.0/featherlight.min.js'></script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/react/15.3.1/react.min.js'></script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/react/15.3.1/react-dom.min.js'></script>
-<script src='http://cdn.rawgit.com/noelboss/featherlight/1.7.0/release/featherlight.gallery.min.js'></script>
-
-  
-
-    <script  src="js/index.js"></script>
-
-
-
-
+{% include pie.html %}
+{% include subir.html %}
 </body>
-
 </html>

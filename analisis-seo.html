@@ -1,5 +1,7 @@
+---
+---
 <!DOCTYPE html>
-<html dir="ltr" lang="es">
+<html lang="es">
 <head>
    <meta charset="utf-8" />
     <title>Análisis SEO y visibilidad en IA por sectores | Emirodgar Research Lab</title>
@@ -7,7 +9,9 @@
     <meta name="description" content="Observatorio de visibilidad SEO y en IA por sectores. Estudios con URL permanente, metodología explicada, histórico de ediciones y correcciones." />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <link rel="icon" href="cdn/images/hash.png" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="canonical" href="https://emirodgar.com/analisis-seo" />
 
     <!-- Open Graph / Facebook -->
@@ -23,278 +27,173 @@
     <meta name="twitter:title" content="Análisis SEO y visibilidad en IA por sectores - Emirodgar Research Lab" />
     <meta name="twitter:description" content="Observatorio de visibilidad SEO y en IA por sectores. Estudios con URL permanente, metodología explicada, histórico de ediciones y correcciones." />
     <meta name="twitter:image" content="https://emirodgar.com/cdn/images/og/emirodgar.png" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700|Roboto:300,400,500,700&display=swap" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="cdn/css/style.css" type="text/css" />
-
+    {% include estilos-base.html %}
+    {% include estilos-texto.html %}
+    {% include estilos-fichas.html %}
     <style>
-    .lab-nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;font-family:Roboto,sans-serif;font-size:15px}
-    .lab-nav a,.lab-serv a,.lab-text a{color:#333;text-decoration:underline !important}
-    .lab-h2{margin:56px 0 20px;font-size:28px;font-weight:600;scroll-margin-top:90px}
-    .lab-serv{margin:16px 0 0;font-family:Roboto,sans-serif;font-size:15px;color:#555}
-    .lab-text{max-width:760px;margin:0 auto;padding-bottom:60px;font-family:Roboto,sans-serif;font-size:16px;line-height:1.6;color:#444}
-    .lab-text h3{margin:28px 0 8px;font-size:19px}
-    .lab-text p{margin-bottom:14px}
-    .lab-text ul{margin:0 0 16px 20px}
-    .lab-scroll{overflow-x:auto;margin-bottom:14px}
-    .lab-table{width:100%;border-collapse:collapse;font-size:15px}
-    .lab-table th,.lab-table td{padding:8px 10px;border-bottom:1px solid #ddd;text-align:left;vertical-align:top}
-    .lab-table .g th{padding-top:22px}
-    .lab-table .g small{font-weight:400;color:#666;white-space:nowrap}
-    @media (max-width:767px){.lab-table{font-size:13px}.lab-table th,.lab-table td{padding:8px 4px}.lab-table td:first-child{overflow-wrap:anywhere}}
-    .lab-table .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .apartado{padding-bottom:56px}
+    .relacionado{margin-top:18px;font-size:16px}
+    .relacionado a{font-weight:500;text-decoration:underline;text-decoration-color:var(--rosa);text-underline-offset:3px}
+    .ficha>h2{scroll-margin-top:96px}
+    .ficha .grupo th{padding-top:22px}
+    .ficha .grupo small{color:var(--suave);font-weight:400}
+    .laboratorio{padding-bottom:88px}
+    @media (max-width:640px){.texto .as-table{min-width:0;font-size:14px}.texto .as-table :is(th,td){padding:10px 6px}.as-table td:first-child{overflow-wrap:anywhere}}
     </style>
-<style>@media (min-width:992px) and (max-width:1199px){#primary-menu .nav-inicio{display:none}}</style>
 </head>
+<body>
+{% include cabecera.html %}
 
-<body class="stretched side-push-panel">
-    <div class="body-overlay"></div>
-    <div id="wrapper" class="clearfix">
-        <header id="header" class="full-header static-sticky" data-sticky-offset="0">
-            <div id="header-wrap">
-                <div class="container clearfix">
-                    <div id="logo"><a href="https://emirodgar.com" class="standard-logo"><b>EMIRODGAR</b><i style="font-size:19px;"> seo</i></a></div>
-                    <nav id="primary-menu">
-                        <ul class="one-page-menu" data-easing="easeInOutExpo" data-speed="1250" data-offset="65">
-                            <li class="nav-inicio">
-                                <a href="/#section-about">
-                                    <div>Sobre mí</div>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="/#section-works">
-                                    <div>Clientes</div>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="/servicios">
-                                    <div>Servicios</div>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="/sectores">
-                                    <div>Sectores</div>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="/proyectos">
-                                    <div>Proyectos</div>
-                                </a>
-                            </li>
-                            <li class="current">
-                                <a href="/analisis-seo">
-                                    <div>Análisis SEO</div>
-                                </a>
-                            </li>
-                        </ul>
-                        <div id="side-panel-trigger" class="side-panel-trigger"><a href="#"><i name="Enlaces" class="icon-reorder"></i></a></div>
-                    </nav>
-                </div>
-            </div>
-        </header>
-        <section id="content">
-            <div class="content-wrap nopadding">
-                <div id="section-analisis" class="page-section">
-                    <div class="section nomargin" style="padding:60px 0 0 0">
-                        <div class="container clearfix">
-                            <div class="divcenter center proj-header">
-                                <h1 class="nobottommargin t300 ls1 proj-page-title">Emirodgar Research Lab</h1>
-                                <p class="proj-intro divcenter center">Análisis SEO y de visibilidad en IA por sectores. Comparo webs que compiten por las mismas búsquedas, explico cómo lo mido y guardo lo que cambia entre una edición y la siguiente. Cada estudio mantiene su URL.</p>
-                            </div>
-                            <nav class="lab-nav" aria-label="Secciones del observatorio"><a href="#automocion">Automoción y movilidad</a><a href="#turismo">Turismo y hoteles</a><a href="#educacion">Educación</a><a href="#marcas">Marcas y grandes empresas</a><a href="#administraciones">Administraciones públicas</a><a href="#sector-seo">Sector SEO</a><a href="#metodologia">Metodología</a><a href="#historico">Histórico</a><a href="#datos">Datos</a></nav>
+<main id="contenido">
+<header class="hero"><div class="caja">
+        <h1>Emirodgar Research Lab</h1>
+        <p class="hero-texto">Análisis SEO y de visibilidad en IA por sectores. Comparo webs que compiten por las mismas búsquedas, explico cómo lo mido y guardo lo que cambia entre una edición y la siguiente. Cada estudio mantiene su URL.</p>
+        <div class="hero-acciones"><nav class="pildoras" aria-label="Secciones del observatorio"><a class="pildora" href="#automocion">Automoción y movilidad</a><a class="pildora" href="#turismo">Turismo y hoteles</a><a class="pildora" href="#educacion">Educación</a><a class="pildora" href="#marcas">Marcas y grandes empresas</a><a class="pildora" href="#administraciones">Administraciones públicas</a><a class="pildora" href="#sector-seo">Sector SEO</a><a class="pildora" href="#metodologia">Metodología</a><a class="pildora" href="#historico">Histórico</a><a class="pildora" href="#datos">Datos</a></nav></div>
+    </div></header>
 
-                            <h2 class="lab-h2" id="automocion">Automoción y movilidad</h2>
-                            <div class="proj-grid">
-                                <a class="proj-card" href="/analisis-seo/coches-de-renting">
-                                    <span class="proj-eyebrow">25 nov. 2026 <span class="proj-date">· 5 ediciones</span></span>
-                                    <h3 class="proj-title">Coches de renting</h3>
-                                    <p class="proj-desc">Arval, BBVA Autorenting, Ayvens, DriveRevel, Coches.net y Yomovo: quién ocupa hoy el SERP para "coches de renting" y quién se está moviendo de verdad.</p>
-                                </a>
-                                <a class="proj-card" href="/analisis-seo/renting-premium">
-                                    <span class="proj-eyebrow">28 nov. 2026 <span class="proj-date">· 1 edición</span></span>
-                                    <h3 class="proj-title">Renting premium</h3>
-                                    <p class="proj-desc">BMW, Audi, Mercedes-Benz y Porsche: qué URL responde a su búsqueda de renting, cómo aparecen en los AI Overviews de Google y qué demanda genérica no ocupan.</p>
-                                </a>
-                            </div>
-                            <p class="lab-serv">Servicio relacionado: <a href="https://emirodgar.com/seo-para-renting">SEO para renting</a> · <a href="https://emirodgar.com/consultor-seo-automocion">SEO para automoción</a></p>
+    <section class="caja apartado">
+        <h2 id="automocion">Automoción y movilidad</h2>
+        <div class="tarjetas">
+          <a class="tarjeta" href="/analisis-seo/coches-de-renting">
+            <span>25 nov. 2026 <span>· 5 ediciones</span></span>
+            <h3>Coches de renting</h3>
+            <p>Arval, BBVA Autorenting, Ayvens, DriveRevel, Coches.net y Yomovo: quién ocupa hoy el SERP para "coches de renting" y quién se está moviendo de verdad.</p>
+          </a>
+          <a class="tarjeta" href="/analisis-seo/renting-premium">
+            <span>28 nov. 2026 <span>· 1 edición</span></span>
+            <h3>Renting premium</h3>
+            <p>BMW, Audi, Mercedes-Benz y Porsche: qué URL responde a su búsqueda de renting, cómo aparecen en los AI Overviews de Google y qué demanda genérica no ocupan.</p>
+          </a>
+        </div>
+        <p class="relacionado">Servicio relacionado: <a href="https://emirodgar.com/seo-para-renting">SEO para renting</a> · <a href="https://emirodgar.com/consultor-seo-automocion">SEO para automoción</a></p>
+    </section>
+    <section class="caja apartado">
+        <h2 id="turismo">Turismo y hoteles</h2>
+        <div class="tarjetas">
+          <a class="tarjeta" href="/analisis-seo/cadenas-hoteleras-espana">
+            <span>11 sep. 2026 <span>· 1 edición</span></span>
+            <h3>Cadenas hoteleras en España</h3>
+            <p>RIU, Meliá, Barceló, NH Hotels, Iberostar y Eurostars: quién domina en volumen, quién mejora de verdad y dónde las métricas se contradicen.</p>
+          </a>
+          <a class="tarjeta" href="/analisis-seo/hoteles-costa-del-sol">
+            <span>14 sep. 2026 <span>· 1 edición</span></span>
+            <h3>Hoteles en la Costa del Sol</h3>
+            <p>Barceló, Gran Hotel Costa del Sol, MedPlaya, Best Hotels e IdiliQ: los 5 hoteles y cadenas que posicionan hoy, y por qué casi ninguno vende Costa del Sol de verdad.</p>
+          </a>
+        </div>
+        <p class="relacionado">Servicio relacionado: <a href="https://emirodgar.com/seo-para-hoteles">SEO para hoteles</a></p>
+    </section>
+    <section class="caja apartado">
+        <h2 id="educacion">Educación</h2>
+        <div class="tarjetas">
+          <a class="tarjeta" href="/analisis-seo/upsa-usal">
+            <span>10 sep. 2026 <span>· 1 edición</span></span>
+            <h3>UPSA vs USAL</h3>
+            <p>Comparativa de visibilidad SEO entre la Universidad Pontificia de Salamanca y la Universidad de Salamanca: tráfico, keywords, autoridad de enlaces y quién gana la carrera de fondo.</p>
+          </a>
+        </div>
+        <p class="relacionado">Servicio relacionado: <a href="https://emirodgar.com/seo-para-universidades">SEO para universidades</a></p>
+    </section>
+    <section class="caja apartado">
+        <h2 id="marcas">Marcas y grandes empresas</h2>
+        <div class="tarjetas">
+          <a class="tarjeta" href="/analisis-seo/caida-de-nike">
+            <span>12 oct. 2026 <span>· 1 edición</span></span>
+            <h3>La caída de Nike</h3>
+            <p>Nike frente a Adidas, Puma, New Balance, On, Hoka y Asics: tráfico orgánico de sus dominios y búsquedas de su nombre de marca desde 2021, y qué dicen de por qué Nike pierde demanda.</p>
+          </a>
+        </div>
+        <p class="relacionado">Servicio relacionado: <a href="https://emirodgar.com/consultor-seo-ecommerce">SEO para ecommerce</a></p>
+    </section>
+    <section class="caja apartado">
+        <h2 id="administraciones">Administraciones públicas</h2>
+        <div class="tarjetas">
+          <a class="tarjeta" href="/analisis-seo/ayuntamientos-castilla-y-leon">
+            <span>8 oct. 2026 <span>· 2 ediciones</span></span>
+            <h3>Ayuntamientos de Castilla y León</h3>
+            <p>Salamanca, Valladolid, Ávila, Zamora y Segovia: por qué el tamaño de la ciudad no predice quién gestiona mejor su SEO institucional, y cuáles tienen portal de datos abiertos.</p>
+          </a>
+        </div>
+        <p class="relacionado">Servicio relacionado: <a href="https://emirodgar.com/auditoria-seo">Auditoría SEO</a></p>
+    </section>
+    <section class="caja apartado">
+        <h2 id="sector-seo">Sector SEO</h2>
+        <div class="tarjetas">
+          <a class="tarjeta" href="/analisis-seo/consultor-seo-salamanca">
+            <span>8 oct. 2026 <span>· 2 ediciones</span></span>
+            <h3>Consultor SEO Salamanca</h3>
+            <p>Segundo autoanálisis: emirodgar.com frente a Saúl Sánchez, Jesús López SEO, Erwin Salas, Morgan Media y ExpertoSEO en el SERP de "consultor SEO Salamanca".</p>
+          </a>
+          <a class="tarjeta" href="/analisis-seo/agencia-seo-salamanca">
+            <span>11 sep. 2026 <span>· 1 edición</span></span>
+            <h3>Agencia SEO Salamanca</h3>
+            <p>Un autoanálisis sin filtros: dónde queda emirodgar.com frente a Oorganika, Saúl Sánchez Agency, Coco Solution, Morgan Media y Posicionamiento-web-salamanca.com.</p>
+          </a>
+        </div>
+        <p class="relacionado">Servicio relacionado: <a href="https://emirodgar.com/consultor-seo">Consultor SEO</a></p>
 
-                            <h2 class="lab-h2" id="turismo">Turismo y hoteles</h2>
-                            <div class="proj-grid">
-                                <a class="proj-card" href="/analisis-seo/cadenas-hoteleras-espana">
-                                    <span class="proj-eyebrow">11 sep. 2026 <span class="proj-date">· 1 edición</span></span>
-                                    <h3 class="proj-title">Cadenas hoteleras en España</h3>
-                                    <p class="proj-desc">RIU, Meliá, Barceló, NH Hotels, Iberostar y Eurostars: quién domina en volumen, quién mejora de verdad y dónde las métricas se contradicen.</p>
-                                </a>
-                                <a class="proj-card" href="/analisis-seo/hoteles-costa-del-sol">
-                                    <span class="proj-eyebrow">14 sep. 2026 <span class="proj-date">· 1 edición</span></span>
-                                    <h3 class="proj-title">Hoteles en la Costa del Sol</h3>
-                                    <p class="proj-desc">Barceló, Gran Hotel Costa del Sol, MedPlaya, Best Hotels e IdiliQ: los 5 hoteles y cadenas que posicionan hoy, y por qué casi ninguno vende Costa del Sol de verdad.</p>
-                                </a>
-                            </div>
-                            <p class="lab-serv">Servicio relacionado: <a href="https://emirodgar.com/seo-para-hoteles">SEO para hoteles</a></p>
+        
+    </section>
+    <div class="caja laboratorio"><div class="texto ficha">
 
-                            <h2 class="lab-h2" id="educacion">Educación</h2>
-                            <div class="proj-grid">
-                                <a class="proj-card" href="/analisis-seo/upsa-usal">
-                                    <span class="proj-eyebrow">10 sep. 2026 <span class="proj-date">· 1 edición</span></span>
-                                    <h3 class="proj-title">UPSA vs USAL</h3>
-                                    <p class="proj-desc">Comparativa de visibilidad SEO entre la Universidad Pontificia de Salamanca y la Universidad de Salamanca: tráfico, keywords, autoridad de enlaces y quién gana la carrera de fondo.</p>
-                                </a>
-                            </div>
-                            <p class="lab-serv">Servicio relacionado: <a href="https://emirodgar.com/seo-para-universidades">SEO para universidades</a></p>
+        <h2 id="metodologia">Metodología</h2>
+        <h3>De dónde salen los datos</h3>
+        <p>La fuente principal es Semrush, con la base de datos de España y Google.es. El estudio de Nike usa la de Estados Unidos. Cada estudio indica la fecha de consulta y el mes al que corresponden los datos.</p>
+        <p>El tráfico es una <b>estimación</b>, calculada con posiciones y volúmenes de búsqueda. No es la analítica de ninguna web. Sirve para comparar y ver tendencias, no para medir negocio.</p>
+        <h3>Qué comparo</h3>
+        <ul>
+          <li><b>Tráfico orgánico y palabras clave en el Top 10,</b> las dos métricas en las que más me apoyo.</li>
+          <li><b>Total de palabras clave y enlaces,</b> con cautela, porque cambian cuando la herramienta amplía o recalcula su base de datos.</li>
+          <li><b>Resultados de Google</b> para la búsqueda principal, en la fecha de consulta.</li>
+          <li><b>AI Overviews de Google,</b> en los estudios de renting. Cuento si la web aparece enlazada. Todavía no mido ChatGPT, Gemini ni Perplexity.</li>
+        </ul>
+        <h3>Qué mido de cada web</h3>
+        <p>El dominio completo o solo la carpeta que compite, según el caso, y cada estudio lo indica. Si el ámbito cambia entre ediciones, lo indico y no comparo las cifras.</p>
+        <h3>Cuando un dato no cuadra</h3>
+        <p>Si todas las webs suben o bajan a la vez y el tráfico no se mueve, lo más probable es que haya cambiado la herramienta. Muestro el dato, aviso y no saco conclusiones de él. Si me equivoco, lo corrijo en el mismo estudio y lo cuento.</p>
+        <h3>Mi propio sitio</h3>
+        <p>En los dos estudios del sector SEO aparece emirodgar.com, así que soy juez y parte. Uso las mismas métricas para todos y no salgo primero.</p>
 
-                            <h2 class="lab-h2" id="marcas">Marcas y grandes empresas</h2>
-                            <div class="proj-grid">
-                                <a class="proj-card" href="/analisis-seo/caida-de-nike">
-                                    <span class="proj-eyebrow">12 oct. 2026 <span class="proj-date">· 1 edición</span></span>
-                                    <h3 class="proj-title">La caída de Nike</h3>
-                                    <p class="proj-desc">Nike frente a Adidas, Puma, New Balance, On, Hoka y Asics: tráfico orgánico de sus dominios y búsquedas de su nombre de marca desde 2021, y qué dicen de por qué Nike pierde demanda.</p>
-                                </a>
-                            </div>
-                            <p class="lab-serv">Servicio relacionado: <a href="https://emirodgar.com/consultor-seo-ecommerce">SEO para ecommerce</a></p>
+        <h2 id="historico">Histórico de resultados</h2>
+        <p>Tráfico orgánico mensual estimado en la primera y en la última edición. Solo incluyo los estudios que ya tienen más de una.</p>
+        <div class="as-table-wrap" tabindex="0" role="region" aria-label="Tabla del histórico de resultados">
+          <table class="as-table">
+            <thead><tr><th>Web</th><th class="num">Primera</th><th class="num">Última</th><th class="num">Cambio</th></tr></thead>
+            <tbody>
+              <tr class="grupo"><th scope="colgroup" colspan="4"><a href="/analisis-seo/ayuntamientos-castilla-y-leon">Ayuntamientos de Castilla y León</a> <small>14 sep. 2026 → 8 oct. 2026</small></th></tr>
+              <tr><td>valladolid.es</td><td class="num">156.677</td><td class="num">161.874</td><td class="num">+3,3%</td></tr>
+              <tr><td>aytosalamanca.es</td><td class="num">82.164</td><td class="num">89.809</td><td class="num">+9,3%</td></tr>
+              <tr><td>segovia.es</td><td class="num">40.658</td><td class="num">31.860</td><td class="num">−21,6%</td></tr>
+              <tr><td>avila.es</td><td class="num">23.538</td><td class="num">27.267</td><td class="num">+15,8%</td></tr>
+              <tr><td>zamora.es</td><td class="num">17.673</td><td class="num">16.613</td><td class="num">−6,0%</td></tr>
+              <tr class="grupo"><th scope="colgroup" colspan="4"><a href="/analisis-seo/coches-de-renting">Coches de renting</a> <small>11 sep. 2026 → 25 nov. 2026</small></th></tr>
+              <tr><td>arval.es</td><td class="num">154.622</td><td class="num">138.688</td><td class="num">−10,3%</td></tr>
+              <tr><td>driverevel.com/coches</td><td class="num">51.582</td><td class="num">32.739</td><td class="num">−36,5%</td></tr>
+              <tr><td>bbvaautorenting.com</td><td class="num">42.489</td><td class="num">33.674</td><td class="num">−20,7%</td></tr>
+              <tr><td>coches.net/renting</td><td class="num">30.956</td><td class="num">30.297</td><td class="num">−2,1%</td></tr>
+              <tr><td>yomovo.es/renting</td><td class="num">7.369</td><td class="num">754</td><td class="num">−89,8%</td></tr>
+              <tr class="grupo"><th scope="colgroup" colspan="4"><a href="/analisis-seo/consultor-seo-salamanca">Consultor SEO Salamanca</a> <small>11 sep. 2026 → 8 oct. 2026</small></th></tr>
+              <tr><td>morganmedia.es</td><td class="num">2.310</td><td class="num">3.043</td><td class="num">+31,7%</td></tr>
+              <tr><td>expertoseo.com</td><td class="num">1.821</td><td class="num">1.656</td><td class="num">−9,1%</td></tr>
+              <tr><td>saulsanchez.agency</td><td class="num">1.143</td><td class="num">1.461</td><td class="num">+27,8%</td></tr>
+              <tr><td>emirodgar.com</td><td class="num">119</td><td class="num">306</td><td class="num">+157,1%</td></tr>
+              <tr><td>jesuslopezseo.com</td><td class="num">118</td><td class="num">159</td><td class="num">+34,7%</td></tr>
+              <tr><td>erwinsalas.com</td><td class="num">56</td><td class="num">57</td><td class="num">+1,8%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><small>Fuente: Semrush, estimaciones. ayvens.es no aparece porque en noviembre pasé a medir el dominio completo en lugar de un subdominio. Con dos o tres meses de diferencia, buena parte del cambio puede ser estacional.</small></p>
 
-                            <h2 class="lab-h2" id="administraciones">Administraciones públicas</h2>
-                            <div class="proj-grid">
-                                <a class="proj-card" href="/analisis-seo/ayuntamientos-castilla-y-leon">
-                                    <span class="proj-eyebrow">8 oct. 2026 <span class="proj-date">· 2 ediciones</span></span>
-                                    <h3 class="proj-title">Ayuntamientos de Castilla y León</h3>
-                                    <p class="proj-desc">Salamanca, Valladolid, Ávila, Zamora y Segovia: por qué el tamaño de la ciudad no predice quién gestiona mejor su SEO institucional, y cuáles tienen portal de datos abiertos.</p>
-                                </a>
-                            </div>
-                            <p class="lab-serv">Servicio relacionado: <a href="https://emirodgar.com/auditoria-seo">Auditoría SEO</a></p>
+        <h2 id="datos">Datos para descargar</h2>
+        <ul>
+          <li><a href="/cdn/datasets/experimento-relevancia-2026-12.csv" download>Experimento de relevancia, diciembre de 2026</a> (CSV). Son 40 consultas sobre 175 artículos de este blog, con la posición del artículo correcto en tres métodos de búsqueda. La explicación está en <a href="https://emirodgar.com/ingenieria-relevancia">ingeniería de relevancia</a>.</li>
+        </ul>
+        <p>Solo ofrezco como descarga datos que he generado yo. Los que vienen de herramientas de terceros se consultan en cada estudio.</p>
+        <p>¿Quieres ver tu sector o has encontrado un error? <a href="https://emirodgar.com/contacto">Escríbeme</a>.</p>
+    </div></div>
+</main>
 
-                            <h2 class="lab-h2" id="sector-seo">Sector SEO</h2>
-                            <div class="proj-grid">
-                                <a class="proj-card" href="/analisis-seo/consultor-seo-salamanca">
-                                    <span class="proj-eyebrow">8 oct. 2026 <span class="proj-date">· 2 ediciones</span></span>
-                                    <h3 class="proj-title">Consultor SEO Salamanca</h3>
-                                    <p class="proj-desc">Segundo autoanálisis: emirodgar.com frente a Saúl Sánchez, Jesús López SEO, Erwin Salas, Morgan Media y ExpertoSEO en el SERP de "consultor SEO Salamanca".</p>
-                                </a>
-                                <a class="proj-card" href="/analisis-seo/agencia-seo-salamanca">
-                                    <span class="proj-eyebrow">11 sep. 2026 <span class="proj-date">· 1 edición</span></span>
-                                    <h3 class="proj-title">Agencia SEO Salamanca</h3>
-                                    <p class="proj-desc">Un autoanálisis sin filtros: dónde queda emirodgar.com frente a Oorganika, Saúl Sánchez Agency, Coco Solution, Morgan Media y Posicionamiento-web-salamanca.com.</p>
-                                </a>
-                            </div>
-                            <p class="lab-serv">Servicio relacionado: <a href="https://emirodgar.com/consultor-seo">Consultor SEO</a></p>
-
-                            <div class="lab-text">
-                            <h2 class="lab-h2" id="metodologia">Metodología</h2>
-                            <h3>De dónde salen los datos</h3>
-                            <p>La fuente principal es Semrush, con la base de datos de España y Google.es. El estudio de Nike usa la de Estados Unidos. Cada estudio indica la fecha de consulta y el mes al que corresponden los datos.</p>
-                            <p>El tráfico es una <b>estimación</b>, calculada con posiciones y volúmenes de búsqueda. No es la analítica de ninguna web. Sirve para comparar y ver tendencias, no para medir negocio.</p>
-                            <h3>Qué comparo</h3>
-                            <ul>
-                                <li><b>Tráfico orgánico y palabras clave en el Top 10,</b> las dos métricas en las que más me apoyo.</li>
-                                <li><b>Total de palabras clave y enlaces,</b> con cautela, porque cambian cuando la herramienta amplía o recalcula su base de datos.</li>
-                                <li><b>Resultados de Google</b> para la búsqueda principal, en la fecha de consulta.</li>
-                                <li><b>AI Overviews de Google,</b> en los estudios de renting. Cuento si la web aparece enlazada. Todavía no mido ChatGPT, Gemini ni Perplexity.</li>
-                            </ul>
-                            <h3>Qué mido de cada web</h3>
-                            <p>El dominio completo o solo la carpeta que compite, según el caso, y cada estudio lo indica. Si el ámbito cambia entre ediciones, lo indico y no comparo las cifras.</p>
-                            <h3>Cuando un dato no cuadra</h3>
-                            <p>Si todas las webs suben o bajan a la vez y el tráfico no se mueve, lo más probable es que haya cambiado la herramienta. Muestro el dato, aviso y no saco conclusiones de él. Si me equivoco, lo corrijo en el mismo estudio y lo cuento.</p>
-                            <h3>Mi propio sitio</h3>
-                            <p>En los dos estudios del sector SEO aparece emirodgar.com, así que soy juez y parte. Uso las mismas métricas para todos y no salgo primero.</p>
-
-                            <h2 class="lab-h2" id="historico">Histórico de resultados</h2>
-                            <p>Tráfico orgánico mensual estimado en la primera y en la última edición. Solo incluyo los estudios que ya tienen más de una.</p>
-                            <div class="lab-scroll" tabindex="0" role="region" aria-label="Tabla del histórico de resultados">
-                                <table class="lab-table">
-                                    <thead><tr><th>Web</th><th class="n">Primera</th><th class="n">Última</th><th class="n">Cambio</th></tr></thead>
-                                    <tbody>
-                                        <tr class="g"><th scope="colgroup" colspan="4"><a href="/analisis-seo/ayuntamientos-castilla-y-leon">Ayuntamientos de Castilla y León</a> <small>14 sep. 2026 → 8 oct. 2026</small></th></tr>
-                                        <tr><td>valladolid.es</td><td class="n">156.677</td><td class="n">161.874</td><td class="n">+3,3%</td></tr>
-                                        <tr><td>aytosalamanca.es</td><td class="n">82.164</td><td class="n">89.809</td><td class="n">+9,3%</td></tr>
-                                        <tr><td>segovia.es</td><td class="n">40.658</td><td class="n">31.860</td><td class="n">−21,6%</td></tr>
-                                        <tr><td>avila.es</td><td class="n">23.538</td><td class="n">27.267</td><td class="n">+15,8%</td></tr>
-                                        <tr><td>zamora.es</td><td class="n">17.673</td><td class="n">16.613</td><td class="n">−6,0%</td></tr>
-                                        <tr class="g"><th scope="colgroup" colspan="4"><a href="/analisis-seo/coches-de-renting">Coches de renting</a> <small>11 sep. 2026 → 25 nov. 2026</small></th></tr>
-                                        <tr><td>arval.es</td><td class="n">154.622</td><td class="n">138.688</td><td class="n">−10,3%</td></tr>
-                                        <tr><td>driverevel.com/coches</td><td class="n">51.582</td><td class="n">32.739</td><td class="n">−36,5%</td></tr>
-                                        <tr><td>bbvaautorenting.com</td><td class="n">42.489</td><td class="n">33.674</td><td class="n">−20,7%</td></tr>
-                                        <tr><td>coches.net/renting</td><td class="n">30.956</td><td class="n">30.297</td><td class="n">−2,1%</td></tr>
-                                        <tr><td>yomovo.es/renting</td><td class="n">7.369</td><td class="n">754</td><td class="n">−89,8%</td></tr>
-                                        <tr class="g"><th scope="colgroup" colspan="4"><a href="/analisis-seo/consultor-seo-salamanca">Consultor SEO Salamanca</a> <small>11 sep. 2026 → 8 oct. 2026</small></th></tr>
-                                        <tr><td>morganmedia.es</td><td class="n">2.310</td><td class="n">3.043</td><td class="n">+31,7%</td></tr>
-                                        <tr><td>expertoseo.com</td><td class="n">1.821</td><td class="n">1.656</td><td class="n">−9,1%</td></tr>
-                                        <tr><td>saulsanchez.agency</td><td class="n">1.143</td><td class="n">1.461</td><td class="n">+27,8%</td></tr>
-                                        <tr><td>emirodgar.com</td><td class="n">119</td><td class="n">306</td><td class="n">+157,1%</td></tr>
-                                        <tr><td>jesuslopezseo.com</td><td class="n">118</td><td class="n">159</td><td class="n">+34,7%</td></tr>
-                                        <tr><td>erwinsalas.com</td><td class="n">56</td><td class="n">57</td><td class="n">+1,8%</td></tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                            <p><small>Fuente: Semrush, estimaciones. ayvens.es no aparece porque en noviembre pasé a medir el dominio completo en lugar de un subdominio. Con dos o tres meses de diferencia, buena parte del cambio puede ser estacional.</small></p>
-
-                            <h2 class="lab-h2" id="datos">Datos para descargar</h2>
-                            <ul>
-                                <li><a href="cdn/datasets/experimento-relevancia-2026-12.csv" download>Experimento de relevancia, diciembre de 2026</a> (CSV). Son 40 consultas sobre 175 artículos de este blog, con la posición del artículo correcto en tres métodos de búsqueda. La explicación está en <a href="https://emirodgar.com/ingenieria-relevancia">ingeniería de relevancia</a>.</li>
-                            </ul>
-                            <p>Solo ofrezco como descarga datos que he generado yo. Los que vienen de herramientas de terceros se consultan en cada estudio.</p>
-                            <p>¿Quieres ver tu sector o has encontrado un error? <a href="https://emirodgar.com/contacto">Escríbeme</a>.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <footer id="footer" class="dark noborder">
-			<div class="container center">
-                <div class="footer-widgets-wrap">
-                    <div class="row divcenter clearfix">
-                        <div class="col-md-4">
-                            <div class="widget clearfix">
-                                <h4>Servicios</h4>
-                                <ul class="list-unstyled footer-site-links nobottommargin">
-                                    <li><a href="https://emirodgar.com/consultor-seo">Consultor SEO</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="widget clearfix">
-                                <h4>Explora</h4>
-                                <ul class="list-unstyled footer-site-links nobottommargin">
-                                    <li><a href="https://emirodgar.com/proyectos">Proyectos</a></li>
-                                    <li><a href="https://emirodgar.com/analisis-seo">Análisis SEO</a></li>
-                                    <li><a href="https://emirodgar.com/publicaciones">Publicaciones</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="widget clearfix">
-                                <h4>Contacto</h4>
-                                <p class="lead">C/ Segunda, 43 - 132
-                                    <br/>37188 Salamanca
-                                    <br/>(+34) 923 015 199</p>
-                                <div class="center topmargin-sm"><a id="btnLinkedIn" target="_blank" rel="noopener" href="https://es.linkedin.com/in/emirodgar" class="social-icon inline-block noborder si-small si-linkedin" title="LinkedIn"><i class="icon-linkedin"></i><i class="icon-linkedin"></i></a><a target="_blank" rel="noopener" id="btnTwitter" href="https://twitter.com/emirodgar" class="social-icon inline-block noborder si-small si-twitter" title="Twitter"><i class="icon-twitter"></i><i class="icon-twitter"></i></a><a target="_blank" rel="noopener" id="btnSlideShare" href="https://es.slideshare.net/emirodgar" class="social-icon inline-block noborder si-small si-linkedin" title="Slideshare"><i class="icon-user"></i><i class="icon-user"></i></a></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="center topmargin-sm">
-                        <a id="contactEmail" href="https://emirodgar.com/contacto" class="button button-circle" style="background-color:#f5f5f5;color:#222;border:2px solid #f5f5f5;text-shadow:none">Contacta conmigo</a>
-                        <a href="https://newsletter.chuletaseo.com/" target="_blank" rel="noopener" class="button button-circle" style="background-color:transparent;color:#f5f5f5;border:2px solid #f5f5f5;text-shadow:none">Suscríbete a mi newsletter</a>
-                    </div>
-                </div>
-            </div>
-            <div id="copyrights">
-                <div class="container center clearfix">Marketing Digital desde <b><a href="https://emirodgar.com/consultor-seo-salamanca">Salamanca</a></b> - <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García</a> / <a href="https://emirodgar.com/consultor-seo">SEO</a> / <span id="anno"></span></div>
-            </div>
-		</footer>
-    </div>
-    <div id="side-panel" class="dark">
-		<div id="side-panel-trigger-close" class="side-panel-trigger"><a href="#"><i class="icon-line-cross"></i></a></div>
-        <div id="side-panel-content" class="side-panel-wrap">
-
-		</div>
-	</div>
-    <div id="gotoTop" class="icon-angle-up"></div>
-	<script src="cdn/js/jquery.js"></script>
-	<script src="cdn/js/plugins.js"></script>
-	<script src="cdn/js/functions.js"></script>
-	<script src="cdn/js/emirodgar.js"></script>
+{% include pie.html %}
+{% include subir.html %}
 </body>
-
 </html>

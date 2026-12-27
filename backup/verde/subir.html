@@ -1,0 +1,8 @@
+<a class="subir" href="#top" aria-label="{% if ingles %}Back to top{% else %}Volver arriba{% endif %}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+<script>
+(function () {
+  var b = document.querySelector('.subir'), h = document.querySelector('.hero');
+  if (!h || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (e) { b.classList.toggle('oculto', e[0].isIntersecting); }).observe(h);
+})();
+</script>

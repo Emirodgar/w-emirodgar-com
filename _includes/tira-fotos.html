@@ -1,0 +1,7 @@
+{%- comment -%} Tira de fotos de la portada. Salen las de _data/fotos.json que llevan "portada", en ese orden. {%- endcomment -%}
+{%- include idioma.html -%}
+<ul class="tira" tabindex="0" aria-label="{% if ingles %}Photos of Emilio Rodríguez at events{% else %}Fotos de Emilio Rodríguez en eventos{% endif %}">
+{%- for n in (1..5) -%}{%- for f in site.data.fotos -%}{%- if f.portada == n %}
+<li><figure><img src="/assets/images/fotos/{{ f.archivo }}-640.webp" alt="{% if ingles %}{{ f.alt_en }}{% else %}{{ f.alt }}{% endif %}" width="{{ f.ancho }}" height="{{ f.alto }}" loading="lazy"><figcaption>{% if ingles %}{{ f.pie_en }}{% else %}{{ f.pie }}{% endif %}</figcaption></figure></li>
+{%- endif -%}{%- endfor -%}{%- endfor %}
+</ul>

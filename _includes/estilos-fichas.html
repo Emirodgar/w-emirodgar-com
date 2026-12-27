@@ -1,0 +1,131 @@
+{%- comment -%} Estilos de análisis, proyectos, 404 y páginas sueltas. Va después de estilos-base y estilos-texto. {%- endcomment -%}
+<style>
+.hero{padding:40px 0 48px}
+.hero h1{max-width:24ch;overflow-wrap:break-word;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.08;letter-spacing:-.03em}
+.hero-texto{max-width:66ch;margin-top:20px;color:var(--suave);font-size:20px;line-height:1.5}
+.hero-acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-acciones .pildora{flex:0 1 auto}
+.hero-dato{margin-top:18px;color:var(--suave);font-size:15px;font-weight:500}
+.miga{margin-bottom:18px;font-size:15px;font-weight:500}
+.miga a{display:inline-block;padding:6px 16px;border-radius:60px;background:var(--gris);transition:background .2s}
+.miga a:hover{background:var(--gris-2)}
+.antetitulo{display:block;margin-bottom:12px;color:var(--rosa-texto);font-size:16px;font-weight:600}
+.antetitulo::first-letter{text-transform:uppercase}
+.apartado{padding-bottom:88px}
+.apartado>h2{margin-bottom:28px;scroll-margin-top:96px}
+.pildoras{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+
+/* Tarjetas de proyectos y análisis */
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px}
+.tarjetas--4{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.tarjeta{display:block;padding:28px;border-radius:22px;background:var(--gris);color:var(--suave);font-size:16px;line-height:1.5;transition:transform .3s ease}
+a.tarjeta:hover{transform:translateY(-4px)}
+.tarjeta span{display:block;margin-bottom:10px;font-size:14px;font-weight:500}
+.tarjeta span span{display:inline;margin:0}
+.tarjeta h2,.tarjeta h3{margin:0 0 10px;color:var(--tinta);font-size:22px;line-height:1.25;letter-spacing:-.4px}
+.tarjeta p{margin:0}
+.tarjeta--img{padding:0;overflow:hidden}
+.tarjeta--img>a{display:block;overflow:hidden}
+.tarjeta--img img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top}
+.tarjeta--img div{padding:24px 28px 28px}
+
+/* Lista con fecha a la izquierda */
+.linea-tiempo{margin:0;padding:0;list-style:none}
+.linea-tiempo li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--linea)}
+.linea-tiempo h3{margin:0 0 8px;font-size:20px;letter-spacing:-.3px}
+.linea-tiempo p{max-width:70ch;margin:0}
+.linea-fecha{color:var(--suave);font-size:16px}
+.linea-fecha b{display:table;margin-top:8px;padding:4px 12px;border-radius:60px;background:var(--gris);color:var(--tinta);font-size:14px;font-weight:500}
+
+/* Informe de análisis y ficha de proyecto */
+.ficha{max-width:900px;padding-bottom:0}
+.ficha>p:first-of-type{color:inherit;font-size:inherit;line-height:inherit}
+.ficha :is(p,ul){max-width:74ch}
+.ficha .pd-section{margin:0 0 56px}
+.ficha h2.pd-section-title{margin:0 0 18px}
+.ficha h3.pd-section-title{margin:36px 0 12px;font-size:21px!important}
+.pd-stack-label,.pd-video-label,.pd-gallery-label{display:block;margin-bottom:10px;color:var(--tinta);font-size:16px;font-weight:600}
+.pd-stack{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:52px}
+.pd-stack-tag,.as-pill{display:inline-block;padding:6px 16px;border-radius:60px;background:var(--gris);color:var(--tinta);font-size:15px;font-weight:500;line-height:1.5}
+.as-pill{margin:2px 6px 2px 0}
+.texto .as-lead{margin-bottom:28px}
+.as-table-wrap{margin:0 0 20px;overflow-x:auto}
+.texto .as-table{display:table;min-width:560px;margin:0;font-size:15px}
+.as-table caption{margin-bottom:10px;color:var(--suave);font-size:14px;text-align:left}
+.texto .as-table :is(th,td){min-width:0;padding:12px 14px}
+.texto .as-table tbody th{background:none}
+.texto .as-table .num{text-align:right;font-variant-numeric:tabular-nums}
+.as-winner{color:var(--tinta);font-weight:700}
+.as-winner::after{content:" ✓";font-size:.85em}
+.as-trend-up{color:var(--sube);font-weight:600}
+.as-trend-down{color:var(--baja);font-weight:600}
+:root{--sube:#24733f;--baja:#b03535;--g3:#b98632;--g4:#5f8ac0;--g5:#a35a7a;--g6:#4c8f6d;--g7:#d4693a;--g2:#8b919c}
+:root[dark]{--sube:#6fce91;--baja:#f28b8b;--g3:#d9aa5c;--g4:#8db4e2;--g5:#cf86a8;--g6:#74bd98;--g7:#ee8b60;--g2:#8b919c}
+.as-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:12px;font-size:15px}
+.as-legend span{display:inline-flex;align-items:center;gap:7px}
+.as-dot{flex:none;width:11px;height:11px;border-radius:50%}
+.as-dot.c1{background:var(--tinta)}.as-dot.c2{background:var(--g2)}.as-dot.c3{background:var(--g3)}.as-dot.c4{background:var(--g4)}
+.as-dot.c5{background:var(--g5)}.as-dot.c6{background:var(--g6)}.as-dot.c7{background:var(--g7)}
+.as-chart{margin:0 0 14px;overflow-x:auto}
+.as-chart svg{display:block;stroke:none;stroke-width:1;width:100%;min-width:560px;height:auto}
+.as-chart text{font-family:inherit}
+/* Los gráficos llevan el color escrito en el SVG, aquí se traduce a los de la web */
+.as-chart :is([fill="#999"],[fill="#bbb"],[fill="#555"]){fill:var(--suave)}
+.as-chart :is([stroke="#e0e0e0"],[stroke="#f0f0f0"],[stroke="#e8e8e8"]){stroke:var(--linea)}
+.as-chart [fill="#111111"]{fill:var(--tinta)}.as-chart [stroke="#111111"]{stroke:var(--tinta)}
+.as-chart [fill="#999999"]{fill:var(--g2)}.as-chart [stroke="#999999"]{stroke:var(--g2)}
+.as-chart [fill="#c99a4a"]{fill:var(--g3)}.as-chart [stroke="#c99a4a"]{stroke:var(--g3)}
+.as-chart [fill="#7a9ec9"]{fill:var(--g4)}.as-chart [stroke="#7a9ec9"]{stroke:var(--g4)}
+.as-chart [fill="#a35a7a"]{fill:var(--g5)}.as-chart [stroke="#a35a7a"]{stroke:var(--g5)}
+.as-chart [stroke="#5a9a7a"]{stroke:var(--g6)}.as-chart [stroke="#d4693a"]{stroke:var(--g7)}
+.as-chart [fill="#f3efe6"]{fill:var(--gris)}.as-chart [fill="#a08a55"]{fill:var(--suave)}
+.as-img{margin:0 0 14px}
+.texto .as-img img{width:100%;margin:0;border:1px solid var(--linea)}
+.texto .as-caption,.texto .pd-video-caption{margin-bottom:36px;color:var(--suave);font-size:15px;line-height:1.55}
+.as-callout{margin:0 0 32px;padding:24px 28px;border-radius:16px;background:var(--gris);font-size:17px}
+.as-callout>:last-child{margin-bottom:0}
+.as-callout b,.texto b{color:var(--tinta);font-weight:600}
+.texto .as-kwlist{columns:2;column-gap:40px;font-size:16px}
+.as-kwlist li{break-inside:avoid}
+.pd-video-frame{aspect-ratio:16/9;margin-bottom:14px}
+.texto .pd-video-frame iframe{height:100%;margin:0}
+.pd-gallery-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory}
+.pd-gallery-slide{flex:0 0 min(82%,560px);margin:0;scroll-snap-align:start}
+.texto .pd-gallery-img{width:100%;margin:0 0 10px}
+.pd-gallery-caption{color:var(--suave);font-size:15px}
+.pd-gallery-arrow{display:none}
+.remate{display:flex;flex-wrap:wrap;gap:12px;padding-top:12px;padding-bottom:104px}
+
+/* Tablas con buscador y filtros */
+.buscador{width:100%;margin:20px 0 10px;padding:16px 22px;border:1px solid transparent;border-radius:12px;background:var(--gris);color:var(--tinta);font:inherit;font-size:16px}
+.buscador:focus{outline:none;border-color:var(--tinta);background:var(--fondo)}
+.recuento{color:var(--suave);font-size:14px}
+.pildora[aria-pressed="true"]{background:var(--btn);color:#fff}
+.tabla{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}
+.tabla th,.tabla td{padding:14px 16px 14px 0;border-bottom:1px solid var(--linea);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+#listado td:nth-child(n+3):nth-child(-n+5){overflow-wrap:normal}
+.tabla th{color:var(--suave);font-size:14px;font-weight:500;white-space:nowrap}
+.tabla th button{padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.tabla th[aria-sort] button{color:var(--tinta);font-weight:600}
+.tabla th[aria-sort=ascending] button::after{content:" ↑"}
+.tabla th[aria-sort=descending] button::after{content:" ↓"}
+.tabla td:first-child{color:var(--tinta);font-weight:500}
+.tabla td a{font-weight:500;text-decoration:underline;text-decoration-color:var(--rosa);text-underline-offset:3px}
+.tabla .n{text-align:right;font-variant-numeric:tabular-nums}
+.bien{color:var(--sube)}.mal{color:var(--baja)}
+
+@media (max-width:700px){
+  .hero{padding:24px 0 32px}
+  .hero-texto{font-size:18px}
+  .apartado{padding-bottom:64px}
+  .tarjeta{padding:24px 22px}
+  .tarjeta--img{padding:0}
+  .linea-tiempo li{grid-template-columns:1fr}
+  .linea-fecha b{display:inline-block;margin:0 0 0 8px}
+  .texto .as-kwlist{columns:1}
+  .tabla--fichas thead{display:none}
+  .tabla--fichas,.tabla--fichas tbody,.tabla--fichas tr,.tabla--fichas td{display:block}
+  .tabla--fichas tr{padding:16px 0;border-bottom:1px solid var(--linea)}
+  .tabla--fichas td{padding:2px 0;border:0}
+}
+</style>

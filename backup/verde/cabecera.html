@@ -1,0 +1,46 @@
+{% include idioma.html %}
+<a class="saltar" href="#contenido">{% if ingles %}Skip to content{% else %}Saltar al contenido{% endif %}</a>
+
+<header class="cab">
+    <div class="caja">
+        {% include logo.html %}
+        <nav class="menu" aria-label="{% if ingles %}Main{% else %}Principal{% endif %}">
+            {% if ingles %}
+            <a href="https://emirodgar.com/en/international-seo-spain-latam">International SEO</a>
+            <a href="https://emirodgar.com/en/seo-migration-consultant">SEO migrations</a>
+            <a href="https://emirodgar.com/en/geo-consultant">GEO</a>
+            <a href="https://emirodgar.com/en/#section-works">Clients</a>
+            <a href="https://emirodgar.com/en/#section-about">Why me</a>
+            <a class="idioma" href="{{ url_es }}" lang="es" hreflang="es" title="Versión en español">ES</a>
+            {% else %}
+            <a href="https://emirodgar.com/servicios">Servicios</a>
+            <a href="https://emirodgar.com/sectores">Sectores</a>
+            <a href="https://emirodgar.com/casos-exito-seo">Casos de éxito</a>
+            <a href="https://emirodgar.com/publicaciones">Publicaciones</a>
+            <a href="https://emirodgar.com/emilio-rodriguez">Quién soy</a>
+            <a class="idioma" href="{{ url_en }}" lang="en" hreflang="en" title="English version">EN</a>
+            {% endif %}
+        </nav>
+        <a class="btn" href="https://emirodgar.com/{% if ingles %}en/contact{% else %}contacto{% endif %}">{% if ingles %}Contact{% else %}Contacto{% endif %}</a>
+        <details class="menu-movil">
+            <summary>{% if ingles %}Menu{% else %}Menú{% endif %}</summary>
+            <nav aria-label="{% if ingles %}Main, mobile{% else %}Principal en móvil{% endif %}">
+                {% if ingles %}
+                <a href="https://emirodgar.com/en/international-seo-spain-latam">International SEO</a>
+                <a href="https://emirodgar.com/en/seo-migration-consultant">SEO migrations</a>
+                <a href="https://emirodgar.com/en/geo-consultant">GEO</a>
+                <a href="https://emirodgar.com/en/#section-works">Clients</a>
+                <a href="https://emirodgar.com/en/#section-about">Why me</a>
+                <a href="{{ url_es }}" lang="es" hreflang="es">Español</a>
+                {% else %}
+                <a href="https://emirodgar.com/servicios">Servicios</a>
+                <a href="https://emirodgar.com/sectores">Sectores</a>
+                <a href="https://emirodgar.com/casos-exito-seo">Casos de éxito</a>
+                <a href="https://emirodgar.com/publicaciones">Publicaciones</a>
+                <a href="https://emirodgar.com/emilio-rodriguez">Quién soy</a>
+                <a href="{{ url_en }}" lang="en" hreflang="en">English</a>
+                {% endif %}
+            </nav>
+        </details>
+    </div>
+</header>
