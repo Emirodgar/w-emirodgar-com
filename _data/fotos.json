@@ -47,9 +47,12 @@
     "pie": "Formación de SEO técnico en IE University. Junio de 2019"
   },
   {
-    "archivo": "encuentro-ia-google", "ancho": 639, "alto": 426,
+    "archivo": "encuentro-ia-google", "ancho": 639, "alto": 426, "portada": 4,
     "alt": "Mesa de un encuentro sobre inteligencia artificial, con los carteles de Luis Collado y Emilio Rodríguez juntos",
-    "pie": "Encuentro para hablar de inteligencia artificial con Google, junto a Luis Collado. Ávila, noviembre de 2026"
+    "pie": "Encuentro sobre IA con Google, junto a Luis Collado. Ávila, noviembre de 2026",
+    "pie_largo": "Encuentro para hablar de inteligencia artificial con Google, junto a Luis Collado. Ávila, noviembre de 2026",
+    "alt_en": "Table at a meeting on artificial intelligence, with the name cards of Luis Collado and Emilio Rodríguez side by side",
+    "pie_en": "Meeting on AI with Google, next to Luis Collado. Ávila, November 2026"
   },
   {
     "archivo": "pase-tech-show-2025", "ancho": 857, "alto": 857, "foco": "50% 88%",
@@ -92,7 +95,7 @@
     "pie": "«SEO y SEM para Google», en la Cámara de Comercio de Salamanca. 19 de marzo de 2024"
   },
   {
-    "archivo": "cylesmarketing-2024-cierre", "ancho": 1200, "alto": 800, "grande": true, "portada": 4,
+    "archivo": "cylesmarketing-2024-cierre", "ancho": 1200, "alto": 800, "grande": true,
     "alt": "Un ponente de pie habla al público y los demás participantes de la mesa le escuchan, en el III Congreso #CyLesMarketing",
     "pie": "Cierre de la mesa redonda en CyLesMarketing. Salamanca, marzo de 2024",
     "alt_en": "A speaker addresses the audience while the other panel members listen, at the CyLesMarketing conference",
