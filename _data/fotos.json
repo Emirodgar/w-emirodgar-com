@@ -8,14 +8,26 @@
     "pie_en": "Forum on artificial intelligence. Ávila, November 2026"
   },
   {
+    "archivo": "formacion-medios-digitales-2025", "ancho": 792, "alto": 608, "foco": "50% 85%",
+    "alt": "Emilio Rodríguez, con micrófono, explica una diapositiva titulada ¿Dónde está nuestra audiencia? ante varios asistentes",
+    "pie": "Formación para medios digitales. Marzo de 2025"
+  },
+  {
+    "archivo": "formacion-geo-eitb-2025", "ancho": 792, "alto": 528,
+    "alt": "Redacción de EiTB vista desde arriba, con el logotipo de la cadena en la pared del fondo",
+    "pie": "Visita a EiTB para una formación GEO. Diciembre de 2025"
+  },
+  {
     "archivo": "smartup-tech-show-2025", "ancho": 958, "alto": 850, "foco": "50% 80%",
     "alt": "Equipo de Smartup en su mesa del Tech Show Madrid",
     "pie": "Con el equipo de Smartup en el Tech Show Madrid de 2025"
   },
   {
-    "archivo": "ie-university-2021", "ancho": 910, "alto": 903, "foco": "50% 90%",
-    "alt": "Emilio Rodríguez en la terraza del edificio de IE University, con Madrid al fondo",
-    "pie": "IE University, cliente SEO y GEO"
+    "archivo": "cylesmarketing-2024-ponentes", "ancho": 1200, "alto": 800, "portada": 2,
+    "alt": "Dos ponentes de la mesa redonda de SEO y SEM, sentados en el escenario del III Congreso #CyLesMarketing",
+    "pie": "Mesa redonda de SEO y SEM en CyLesMarketing. Salamanca, marzo de 2024",
+    "alt_en": "Two speakers on stage during the SEO and SEM panel at the CyLesMarketing conference",
+    "pie_en": "SEO and SEM panel at CyLesMarketing. Salamanca, March 2024"
   },
   {
     "archivo": "parque-cientifico-usal", "ancho": 814, "alto": 676, "portada": 1,
@@ -25,11 +37,34 @@
     "pie_en": "At the University of Salamanca Science Park"
   },
   {
-    "archivo": "cylesmarketing-2024-ponentes", "ancho": 1200, "alto": 800, "portada": 2,
-    "alt": "Dos ponentes de la mesa redonda de SEO y SEM, sentados en el escenario del III Congreso #CyLesMarketing",
-    "pie": "Mesa redonda de SEO y SEM en CyLesMarketing. Salamanca, marzo de 2024",
-    "alt_en": "Two speakers on stage during the SEO and SEM panel at the CyLesMarketing conference",
-    "pie_en": "SEO and SEM panel at CyLesMarketing. Salamanca, March 2024"
+    "archivo": "ie-university-2021", "ancho": 910, "alto": 903, "foco": "50% 90%",
+    "alt": "Emilio Rodríguez en la terraza del edificio de IE University, con Madrid al fondo",
+    "pie": "IE University, cliente SEO y GEO"
+  },
+  {
+    "archivo": "formacion-seo-tecnico-ie-2019", "ancho": 1116, "alto": 744, "grande": true,
+    "alt": "Aula de IE University con la presentación Formación, SEO técnico en la pantalla",
+    "pie": "Formación de SEO técnico en IE University. Junio de 2019"
+  },
+  {
+    "archivo": "pase-tech-show-2025", "ancho": 857, "alto": 857, "foco": "50% 88%",
+    "alt": "Acreditación VIP de Emilio Rodríguez para el Tech Show Madrid, sobre una mesa",
+    "pie": "Mi pase VIP del Tech Show Madrid. Octubre de 2025"
+  },
+  {
+    "archivo": "premios-legado-2025", "ancho": 552, "alto": 368,
+    "alt": "Butaca reservada con el nombre de Emilio Rodríguez en los Premios Legado",
+    "pie": "Asistente a los Premios Legado. Ávila, 2025"
+  },
+  {
+    "archivo": "stand-smartup-eshow-2019", "ancho": 854, "alto": 860, "foco": "50% 35%",
+    "alt": "Stand de Smartup en el eShow, con un cortador de jamón y varios platos servidos sobre el mostrador",
+    "pie": "Las buenas conversaciones empiezan alrededor de una mesa. Stand de Smartup en el eShow de 2019"
+  },
+  {
+    "archivo": "publicidad-datos-2018", "ancho": 643, "alto": 888, "foco": "50% 23%",
+    "alt": "Panel publicitario con la foto de Emilio Rodríguez y una frase sobre la gestión de los datos",
+    "pie": "«La gestión de los datos no es una moda, es una ventaja competitiva». Mi mensaje para un evento de marketing en Madrid, en 2018"
   },
   {
     "archivo": "internet-advantage-2014", "ancho": 936, "alto": 620,
