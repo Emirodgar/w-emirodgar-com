@@ -8,6 +8,16 @@
     "pie_en": "Forum on artificial intelligence. Ávila, November 2026"
   },
   {
+    "archivo": "smartup-tech-show-2025", "ancho": 958, "alto": 850, "foco": "50% 80%",
+    "alt": "Equipo de Smartup en su mesa del Tech Show Madrid",
+    "pie": "Con el equipo de Smartup en el Tech Show Madrid de 2025"
+  },
+  {
+    "archivo": "ie-university-2021", "ancho": 910, "alto": 903, "foco": "50% 90%",
+    "alt": "Emilio Rodríguez en la terraza del edificio de IE University, con Madrid al fondo",
+    "pie": "En el edificio de IE University, cliente mío desde 2009. Madrid, 2021"
+  },
+  {
     "archivo": "parque-cientifico-usal", "ancho": 814, "alto": 676, "portada": 1,
     "alt": "Emilio Rodríguez en el Parque Científico de la Universidad de Salamanca",
     "pie": "En el Parque Científico de la Universidad de Salamanca",
@@ -20,6 +30,21 @@
     "pie": "Mesa redonda de SEO y SEM en CyLesMarketing. Salamanca, marzo de 2024",
     "alt_en": "Two speakers on stage during the SEO and SEM panel at the CyLesMarketing conference",
     "pie_en": "SEO and SEM panel at CyLesMarketing. Salamanca, March 2024"
+  },
+  {
+    "archivo": "smartup-navidad-2026", "ancho": 870, "alto": 641, "grande": true,
+    "alt": "Equipo de Smartup posando junto en una sala durante la celebración de Navidad",
+    "pie": "Celebrando la Navidad de 2026 con el equipo de Smartup"
+  },
+  {
+    "archivo": "internet-advantage-2014", "ancho": 936, "alto": 620,
+    "alt": "Equipo de Internet Advantage en la Plaza Mayor de Salamanca",
+    "pie": "Con el equipo de Internet Advantage. Salamanca, 2014"
+  },
+  {
+    "archivo": "javi-nieves-2010", "ancho": 682, "alto": 909, "foco": "50% 30%",
+    "alt": "Emilio Rodríguez y Javi Nieves sonríen a la cámara en una oficina",
+    "pie": "Con Javi Nieves en 2010, en mi época de COPE y Cadena 100"
   },
   {
     "archivo": "avila-2026-mesa", "ancho": 1200, "alto": 612, "grande": true,
