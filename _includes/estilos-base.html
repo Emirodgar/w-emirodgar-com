@@ -45,12 +45,16 @@ svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-l
 .marca:hover .marca-nombre i,.marca:focus-visible .marca-nombre i{transform:scale(1.35)}
 .marca:hover .marca-apellido,.marca:focus-visible .marca-apellido{clip-path:inset(-4px 0 -4px 0);transform:none}
 .menu{display:flex;gap:22px}
-.menu a,.idioma,.tema{font-size:16px;font-weight:500;line-height:1;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-color .2s}
-.menu a,.idioma{padding:12px 0}
-.menu a:hover,.idioma:hover,.tema:hover{text-decoration-color:currentColor}
-.idioma{margin-left:10px}
-.tema{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0;border:0;background:none;font-family:inherit;letter-spacing:inherit;color:var(--tinta);cursor:pointer}
-.tema svg{width:18px;height:18px;stroke-width:2}
+.menu a{font-size:16px;font-weight:500;line-height:1;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-color .2s}
+.menu a{padding:12px 0}
+.menu a:hover{text-decoration-color:currentColor}
+/* Idioma y modo oscuro cambian la página, no llevan a otra: van como controles con borde, no como enlaces */
+.idioma,.tema{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:40px;padding:0 14px;border:1px solid var(--gris-2);border-radius:60px;background:none;color:var(--tinta);font-family:inherit;font-size:15px;font-weight:500;line-height:1;letter-spacing:inherit;cursor:pointer;transition:background .2s,border-color .2s}
+.idioma:hover,.tema:hover{border-color:var(--suave);background:var(--gris)}
+.idioma{margin-left:6px}
+.idioma+.tema{margin-left:-14px}
+.menu-movil nav .otro-idioma{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.idioma svg,.tema svg,.otro-idioma svg{width:18px;height:18px;stroke-width:2}
 .tema .luna svg{fill:currentColor;stroke:none}
 .tema>span{display:inline-flex;align-items:center;gap:8px}
 :root:not([dark]) .tema .sol,[dark] .tema .luna{display:none}
@@ -109,7 +113,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-l
   .cab-fila{gap:12px;padding:10px 20px}
   .marca{font-size:24px}
   .marca-apellido,.tema span span{display:none}
-  .tema{width:40px;justify-content:center}
+  .tema{flex:none;width:40px;padding:0}
   .cab .btn{padding:4px 16px}
   .pie-fila{grid-template-columns:1fr 1fr;gap:36px 24px;padding-top:48px;padding-bottom:40px}
   .pie-datos{grid-column:1/-1}

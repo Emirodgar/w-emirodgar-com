@@ -19,7 +19,7 @@
             <a href="https://emirodgar.com/emilio-rodriguez">Quién soy</a>
             {% endif %}
         </nav>
-        {% if ingles %}<a class="idioma" href="{{ url_es }}" lang="es" hreflang="es" title="Versión en español">ES</a>{% else %}<a class="idioma" href="{{ url_en }}" lang="en" hreflang="en" title="English version">EN</a>{% endif %}
+        {% if ingles %}<a class="idioma" href="{{ url_es }}" lang="es" hreflang="es" title="Versión en español"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg>ES</a>{% else %}<a class="idioma" href="{{ url_en }}" lang="en" hreflang="en" title="English version"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg>EN</a>{% endif %}
         <button class="tema" type="button" aria-label="{% if ingles %}Switch to dark mode{% else %}Activar modo oscuro{% endif %}"><span class="luna"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.2A9 9 0 1 1 10.8 3a7 7 0 0 0 10.2 10.2z"/></svg><span>{% if ingles %}Dark{% else %}Oscuro{% endif %}</span></span><span class="sol"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg><span>{% if ingles %}Light{% else %}Claro{% endif %}</span></span></button>
         <a class="btn" href="https://emirodgar.com/{% if ingles %}en/contact{% else %}contacto{% endif %}">{% if ingles %}Contact{% else %}Contacto{% endif %}</a>
         <details class="menu-movil">
@@ -31,14 +31,14 @@
                 <a href="https://emirodgar.com/en/geo-consultant">GEO</a>
                 <a href="https://emirodgar.com/en/#section-works">Clients</a>
                 <a href="https://emirodgar.com/en/#section-about">Why me</a>
-                <a href="{{ url_es }}" lang="es" hreflang="es">Español</a>
+                <a class="otro-idioma" href="{{ url_es }}" lang="es" hreflang="es"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg>Español</a>
                 {% else %}
                 <a href="https://emirodgar.com/servicios">Servicios</a>
                 <a href="https://emirodgar.com/sectores">Sectores</a>
                 <a href="https://emirodgar.com/casos-exito-seo">Casos de éxito</a>
                 <a href="https://emirodgar.com/publicaciones">Publicaciones</a>
                 <a href="https://emirodgar.com/emilio-rodriguez">Quién soy</a>
-                <a href="{{ url_en }}" lang="en" hreflang="en">English</a>
+                <a class="otro-idioma" href="{{ url_en }}" lang="en" hreflang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg>English</a>
                 {% endif %}
             </nav>
         </details>

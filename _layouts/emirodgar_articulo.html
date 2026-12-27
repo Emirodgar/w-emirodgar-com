@@ -48,7 +48,9 @@
 .autoria{display:flex;align-items:center;gap:14px;margin-top:28px;color:var(--suave);font-size:15px;line-height:1.45}
 .autoria img{flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover}
 .autoria-nombre{font-size:16px;font-weight:600}
-.autoria-datos{display:flex;flex-wrap:wrap;gap:2px 18px}
+/* Punto entre dato y dato: el que quedaría al empezar cada línea se recorta */
+.autoria-datos{display:flex;flex-wrap:wrap;row-gap:2px;margin-left:-24px;clip-path:inset(0 0 0 24px)}
+.autoria-datos>*::before{content:"";display:inline-block;width:4px;height:4px;margin:0 10px;border-radius:50%;background:var(--suave);opacity:.6;vertical-align:middle}
 .autoria-datos a{font-weight:500;text-decoration:underline;text-decoration-color:var(--rosa);text-underline-offset:3px}
 
 .articulo{grid-template-areas:"texto indice"}
@@ -76,7 +78,8 @@
 .autor img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
 .autor p{color:var(--suave)}
 .autor .autor-nombre{margin-bottom:6px;color:var(--tinta);font-size:19px;font-weight:600;letter-spacing:-.3px}
-.autor a{font-weight:500;text-decoration:underline;text-decoration-color:var(--rosa);text-underline-offset:3px}
+.autor a{color:var(--tinta);font-weight:600;transition:color .2s}
+.autor a:hover{color:var(--rosa)}
 .cuerpo :is(.rel,.rel-cta){max-width:72ch}
 .cta-art{max-width:72ch;margin:64px 0 0;padding:36px;border-radius:22px;background:var(--oscuro);color:#cfd1d6}
 .cta-art h2{color:#fff;font-size:26px}

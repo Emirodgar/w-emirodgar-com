@@ -1,0 +1,190 @@
+{
+  "personas": {
+    "francisco": {
+      "nombre": "Francisco Portela Oviedo",
+      "foto": "francisco.jfif",
+      "cargo": "Director de Desarrollo de Negocio del Grupo COPE",
+      "cargo_en": "Business Development Director at Grupo COPE"
+    },
+    "albertop": {
+      "nombre": "Alberto Palazuelos",
+      "foto": "albertop.jpg",
+      "cargo": "SEO Freelance"
+    },
+    "carlosg": {
+      "nombre": "Carlos González",
+      "foto": "carlosg.jpg",
+      "cargo": "Consultor SEO/GEO Freelance"
+    },
+    "carlosv": {
+      "nombre": "Carlos Velázquez Aguilar",
+      "foto": "carlosv.jpg",
+      "cargo": "CTO @ Reurbano",
+      "cargo_en": "CTO @ Reurbano"
+    },
+    "beatriz": {
+      "nombre": "Beatriz Mateos",
+      "foto": "beatriz.png",
+      "cargo": "Business Development Manager en Smartup España"
+    },
+    "chris": {
+      "nombre": "Chris Curme",
+      "foto": "chris.jfif",
+      "cargo": "Digital Marketing Lead at Oxford's Said BS",
+      "cargo_en": "Digital Marketing Lead at Oxford's Said BS"
+    },
+    "alberto": {
+      "nombre": "Alberto Blanco Pérez",
+      "foto": "alberto.jfif",
+      "cargo": "Director SEO en AB+",
+      "cargo_en": "SEO Director at AB+"
+    },
+    "paqui": {
+      "nombre": "Paqui Martín",
+      "foto": "paqui.jfif",
+      "cargo": "Consultora SEM Freelance"
+    },
+    "esteve": {
+      "nombre": "Esteve Castells Calpe",
+      "foto": "esteve.jpg",
+      "cargo": "Co-fundador y Co-CEO de LLM Pulse",
+      "cargo_en": "Co-founder and Co-CEO of LLM Pulse"
+    },
+    "pablo": {
+      "nombre": "Pablo Pérez Tejedor",
+      "foto": "pablo.jfif",
+      "cargo": "Gerente Centros Comerciales Castilla y Leon"
+    },
+    "carlossd": {
+      "nombre": "Carlos Manuel Sánchez Donate",
+      "foto": "carlossd.jpg",
+      "cargo": "SEO Freelance"
+    }
+  },
+  "paginas": {
+    "seo-para-medios": {
+      "de": "francisco",
+      "texto": "Excelente profesional con un dominio absoluto de su área de especialización, combinado con una atención y un trato personal impecable, fácil y de lo más agradable."
+    },
+    "emilio-rodriguez": {
+      "de": "albertop",
+      "texto": "He tenido el privilegio de aprender mucho de él."
+    },
+    "consultor-seo": {
+      "de": "albertop",
+      "texto": "Emilio es uno de esos dinosaurios del SEO que llevan aquí desde casi antes de que existiera Google."
+    },
+    "estrategia-seo": {
+      "de": "albertop",
+      "texto": "Ya cuando empecé en el sector leía su newsletter de Chuleta SEO."
+    },
+    "consultor-seo-freelance": {
+      "de": "carlosg",
+      "texto": "Emilio es un gran profesional del sector del SEO, he colaborado con él en algunas ocasiones y es un gustazo!"
+    },
+    "sectores": {
+      "de": "carlosg",
+      "texto": "…es de estas personas a las que hay que seguir en redes, sí o sí, porque el conocimiento que comparte es oro!"
+    },
+    "seo-para-marketplaces": {
+      "de": "carlosv",
+      "texto": "Trabajar con Emilio ha sido un verdadero placer. Es un profesionista con un enorme conocimiento técnico, esto me ayudó a elegir correctamente las iniciativas adecuadas para nuestro proyecto y tener discusiones profundas y enriquecedoras sobre la estrategia de SEO de propiedades.com."
+    },
+    "consultor-seo-mexico": {
+      "de": "carlosv",
+      "texto": "Recomiendo ampliamente su trabajo, he tenido oportunidad de colaborar con diferentes expertos y sin duda con Emilio es con el que me he sentido más cómodo y mejor acompañado."
+    },
+    "servicios": {
+      "de": "beatriz",
+      "texto": "Trabajar día a día con Emilio en varios proyectos es una tranquilidad absoluta."
+    },
+    "consultor-geo": {
+      "de": "beatriz",
+      "texto": "No solo controla al milímetro el SEO más técnico y la optimización de contenidos, sino que está a la vanguardia real en AEO y la evolución de los LLMs, adelantándose siempre a lo que viene."
+    },
+    "contacto": {
+      "de": "beatriz",
+      "texto": "Es de esos profesionales rápidos, súper atentos y con una capacidad brutal para dar respuestas sencillas a retos complejos."
+    },
+    "como-elegir-agencia-seo": {
+      "de": "beatriz",
+      "texto": "Tenerle en el equipo es sinónimo de confianza y resultados."
+    },
+    "seo-para-universidades": {
+      "de": "chris",
+      "texto": "Un experto del marketing digital, en particular el SEO y analítica web, y con los conocimientos técnicos para llevarlo a cabo, Emilio es capaz de cerrar la brecha entre el marketing digital y la implantación técnica."
+    },
+    "consultoria-migraciones-seo": {
+      "de": "chris",
+      "texto": "Puede \"desatascar\" cuellos de botella técnicos, algo muy poco común y de gran valor en cualquier proyecto digital."
+    },
+    "consultor-seo-internacional": {
+      "de": "chris",
+      "texto": "Es organizado, eficiente, y es un placer trabajar con él."
+    },
+    "agencia-seo-salamanca": {
+      "de": "alberto",
+      "texto": "He trabajado con Emilio tanto con clientes compartidos como bajo su \"mando\" y para mi siempre ha sido un referente, mentor y amigo."
+    },
+    "contratar-consultor-seo": {
+      "de": "alberto",
+      "texto": "No sólo es de los mejores en lo suyo, que no lo digo fácilmente, sino que es alguien del que siempre tienes algo que aprender y en quien apoyarte cuando tienes dificultades, dudas o necesitas una segunda opinión."
+    },
+    "consultor-seo-ecommerce": {
+      "de": "paqui",
+      "texto": "Emilio es un gran compañero y un excelente profesional del SEO."
+    },
+    "auditoria-seo": {
+      "de": "paqui",
+      "texto": "Su experiencia técnica le permite profundizar en los detalles de un sitio web sin perder de vista al usuario ni a los motores de búsqueda."
+    },
+    "presupuesto-seo": {
+      "de": "paqui",
+      "texto": "Es un trabajador en equipo, orientado a la eficiencia y con excelentes habilidades de comunicación, capaz de explicar estrategias complejas de forma sencilla."
+    },
+    "casos-exito-seo": {
+      "de": "esteve",
+      "texto": "Emilio es un gran profesional, una persona con mucha integridad, y siempre sabe crear las estrategias necesarias para que sus clientes lleguen a buen puerto."
+    },
+    "auditoria-geo": {
+      "de": "esteve",
+      "texto": "…está muy al día en todas las vertientes del SEO y el posicionamiento en IA, con lo que le permite tener una ventaja competitiva sobre el resto de personas que he visto que dan recomendaciones en base a conocimiento desfasado."
+    },
+    "consultor-seo-automocion": {
+      "de": "pablo",
+      "texto": "Emilio es una persona muy minuciosa y perfeccionista en todas y cada una de las tareas que ha de llevar a cabo, además de ser un gran compañero, siempre dispuesto a ayudar para que los objetivos sean alcanzados en el tiempo previsto."
+    },
+    "seo-para-renting": {
+      "de": "pablo",
+      "texto": "Es una persona con gran capacidad de trabajo y enormes aptitudes para el trabajo en equipo."
+    },
+    "consultor-seo-salamanca": {
+      "de": "pablo",
+      "texto": "Fue una gran suerte poder contar con él a mi lado durante mi estancia en Traffic4u."
+    },
+    "seo-para-hoteles": {
+      "de": "carlossd",
+      "texto": "Emilio es un SEO experimentado desde 2009, ingeniero informático y con amplia experiencia en áreas técnicas y de negocio."
+    },
+    "consultor-seo-colombia": {
+      "de": "carlossd",
+      "texto": "…un compañero de sector con una gran reputación, pasión por lo que hace y en quien se puede confiar."
+    },
+    "en/contact": {
+      "de": "francisco",
+      "texto": "An excellent professional with an absolute command of his field, combined with impeccable, easy and most pleasant personal attention."
+    },
+    "en/geo-consultant": {
+      "de": "esteve",
+      "texto": "He is also very up to date on every side of SEO and AI search, which gives him a competitive advantage over other people I have seen giving recommendations based on outdated knowledge."
+    },
+    "en/international-seo-spain-latam": {
+      "de": "carlosv",
+      "texto": "I highly recommend his work. I have had the chance to collaborate with different experts, and Emilio is without doubt the one I have felt most comfortable and best supported with."
+    },
+    "en/seo-migration-consultant": {
+      "de": "chris",
+      "texto": "He can “unblock” technical bottlenecks, which is very rare and of great value in any digital project."
+    }
+  }
+}

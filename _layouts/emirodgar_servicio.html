@@ -182,15 +182,20 @@
     </section>
     {% endif %}
 
-    <section class="caja opinion" aria-label="{% if ingles %}Client testimonial{% else %}Opinión de un cliente{% endif %}">
+    {% comment %} Cada página tiene su testimonio en _data/testimonios.json, por permalink. Sin testimonio asignado, no sale el bloque. {% endcomment %}
+    {% assign opinion = site.data.testimonios.paginas[page.permalink] %}
+    {% if opinion %}
+    {% assign quien = site.data.testimonios.personas[opinion.de] %}
+    <section class="caja opinion" aria-label="{% if ingles %}Testimonial{% else %}Testimonio{% endif %}">
         <figure>
-            <blockquote>{% if ingles %}An excellent professional with an absolute command of his field, combined with impeccable, easy and most pleasant personal attention.{% else %}Excelente profesional con un dominio absoluto de su área de especialización, combinado con una atención y un trato personal impecable, fácil y de lo más agradable.{% endif %}</blockquote>
+            <blockquote>{{ opinion.texto }}</blockquote>
             <figcaption>
-                <img src="/cdn/images/testimonios/francisco.jfif" alt="" width="52" height="52" loading="lazy">
-                <span><strong>Francisco Portela Oviedo</strong>{% if ingles %}Business Development Director at Grupo COPE. Translated from Spanish{% else %}Director de Desarrollo de Negocio del Grupo COPE{% endif %}</span>
+                <img src="/cdn/images/testimonios/{{ quien.foto }}" alt="" width="52" height="52" loading="lazy">
+                <span><strong>{{ quien.nombre }}</strong>{% if ingles %}{{ quien.cargo_en }}. Translated from Spanish{% else %}{{ quien.cargo }}{% endif %}</span>
             </figcaption>
         </figure>
     </section>
+    {% endif %}
 </main>
 
 {% include pie.html %}
