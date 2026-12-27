@@ -47,6 +47,11 @@
     "pie": "Formación de SEO técnico en IE University. Junio de 2019"
   },
   {
+    "archivo": "encuentro-ia-google", "ancho": 639, "alto": 426,
+    "alt": "Mesa de un encuentro sobre inteligencia artificial, con los carteles de Luis Collado y Emilio Rodríguez juntos",
+    "pie": "Encuentro para hablar de inteligencia artificial con Google, junto a Luis Collado"
+  },
+  {
     "archivo": "pase-tech-show-2025", "ancho": 857, "alto": 857, "foco": "50% 88%",
     "alt": "Acreditación VIP de Emilio Rodríguez para el Tech Show Madrid, sobre una mesa",
     "pie": "Mi pase VIP del Tech Show Madrid. Octubre de 2025"
@@ -72,14 +77,14 @@
     "pie": "Con el equipo de Internet Advantage. Salamanca, 2014"
   },
   {
-    "archivo": "javi-nieves-2010", "ancho": 682, "alto": 909, "foco": "50% 30%",
-    "alt": "Emilio Rodríguez y Javi Nieves sonríen a la cámara en una oficina",
-    "pie": "Con Javi Nieves en 2010, en mi época de COPE y Cadena 100"
-  },
-  {
     "archivo": "avila-2026-mesa", "ancho": 1200, "alto": 612, "grande": true,
     "alt": "Mesa redonda sobre inteligencia artificial en Ávila, con los ponentes y la moderadora sentados frente al público",
     "pie": "Mesa redonda sobre el impacto de la IA en las empresas y las administraciones. Ávila, 23 de noviembre de 2026"
+  },
+  {
+    "archivo": "javi-nieves-2010", "ancho": 682, "alto": 909, "foco": "50% 30%",
+    "alt": "Emilio Rodríguez y Javi Nieves sonríen a la cámara en una oficina",
+    "pie": "Con Javi Nieves en 2010, en mi época de COPE y Cadena 100"
   },
   {
     "archivo": "cylesmarketing-2024-mesa", "ancho": 1200, "alto": 800,
@@ -87,7 +92,7 @@
     "pie": "«SEO y SEM para Google», en la Cámara de Comercio de Salamanca. 19 de marzo de 2024"
   },
   {
-    "archivo": "cylesmarketing-2024-cierre", "ancho": 1200, "alto": 800, "portada": 4,
+    "archivo": "cylesmarketing-2024-cierre", "ancho": 1200, "alto": 800, "grande": true, "portada": 4,
     "alt": "Un ponente de pie habla al público y los demás participantes de la mesa le escuchan, en el III Congreso #CyLesMarketing",
     "pie": "Cierre de la mesa redonda en CyLesMarketing. Salamanca, marzo de 2024",
     "alt_en": "A speaker addresses the audience while the other panel members listen, at the CyLesMarketing conference",
